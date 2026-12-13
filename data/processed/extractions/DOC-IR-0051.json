@@ -1,0 +1,162 @@
+{
+ "doc_id": "DOC-IR-0051",
+ "type": "incident_report",
+ "sha256": "fbd121e3c4bc248b6c4b0ac90e3d1ce234176a28030f898e30b77f1eaa1fe4cb",
+ "prompt_version": "extract_incident.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Report No.": "IR-0051",
+  "Date/Time": "2026-07-12 21:52",
+  "Location": "Food Court 1E, L1 East",
+  "Reported by": "S. Rahman (Facilities Night Shift)",
+  "Severity": "Medium"
+ },
+ "header_chunk": "DOC-IR-0051#c0",
+ "chunks": [
+  "DOC-IR-0051#c0",
+  "DOC-IR-0051#c1",
+  "DOC-IR-0051#c2"
+ ],
+ "title": "Chilled Water Valve Leak-By Overcooling Food Court",
+ "summary": "The L1 east AHU supplied overcooled air and made Food Court 1E cold because its chilled water valve leaked by about 40% when commanded shut.",
+ "asset_mentions": [
+  {
+   "text": "the L1 east AHU",
+   "chunk_id": "DOC-IR-0051#c0",
+   "role": "affected",
+   "confidence": 0.9,
+   "span_start": 345,
+   "span_end": 360,
+   "span_match": 1.0
+  },
+  {
+   "text": "the unit",
+   "chunk_id": "DOC-IR-0051#c0",
+   "role": "affected",
+   "confidence": 0.5,
+   "span_start": 373,
+   "span_end": 381,
+   "span_match": 1.0
+  },
+  {
+   "text": "The chilled water valve",
+   "chunk_id": "DOC-IR-0051#c2",
+   "role": "affected",
+   "confidence": 0.8,
+   "span_start": 14,
+   "span_end": 37,
+   "span_match": 1.0
+  },
+  {
+   "text": "the CHW valve",
+   "chunk_id": "DOC-IR-0051#c1",
+   "role": "affected",
+   "confidence": 0.7,
+   "span_start": 135,
+   "span_end": 148,
+   "span_match": 1.0
+  }
+ ],
+ "symptoms": [
+  {
+   "symptom_id": "SYM-ZONE-COLD",
+   "text": "complaints of cold air",
+   "chunk_id": "DOC-IR-0051#c0",
+   "confidence": 0.9,
+   "span_start": 272,
+   "span_end": 294,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-SAT-LOW",
+   "text": "the SAT pulled down to about 50\u00b0F",
+   "chunk_id": "DOC-IR-0051#c0",
+   "confidence": 0.9,
+   "span_start": 308,
+   "span_end": 341,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-ENERGY",
+   "text": "abnormal coil water consumption overnight trend",
+   "chunk_id": "DOC-IR-0051#c0",
+   "confidence": 0.8,
+   "span_start": 518,
+   "span_end": 565,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-ZONE-COLD",
+   "text": "Zone temps dropped to around 66\u00b0F",
+   "chunk_id": "DOC-IR-0051#c0",
+   "confidence": 0.8,
+   "span_start": 411,
+   "span_end": 444,
+   "span_match": 1.0
+  }
+ ],
+ "root_cause": {
+  "status": "stated",
+  "failure_mode_id": "FM-CCV-LEAK",
+  "text": "The chilled water valve was passing about 40% leak-by when commanded shut, so the coil kept cooling the air.",
+  "chunk_id": "DOC-IR-0051#c2",
+  "confidence": 0.97,
+  "span_start": 14,
+  "span_end": 122,
+  "span_match": 1.0
+ },
+ "wo_references": [
+  {
+   "wo_id": "WO-10236",
+   "text": "WO-10236",
+   "chunk_id": "DOC-IR-0051#c2",
+   "span_start": 159,
+   "span_end": 167,
+   "span_match": 1.0
+  }
+ ],
+ "actions": [
+  {
+   "text": "Acknowledged the alarm and recorded valve command, feedback and coil entering/leaving air temperatures.",
+   "chunk_id": "DOC-IR-0051#c1",
+   "span_start": 19,
+   "span_end": 122,
+   "span_match": 1.0
+  },
+  {
+   "text": "Commanded the CHW valve to 0% and measured the air temperature drop across the coil.",
+   "chunk_id": "DOC-IR-0051#c1",
+   "span_start": 125,
+   "span_end": 209,
+   "span_match": 1.0
+  },
+  {
+   "text": "Isolated the coil using the manual isolation valves since the drop exceeded 3\u00b0F with the valve closed.",
+   "chunk_id": "DOC-IR-0051#c1",
+   "span_start": 212,
+   "span_end": 314,
+   "span_match": 1.0
+  },
+  {
+   "text": "Inspected and rebuilt the valve seat or replaced the valve body.",
+   "chunk_id": "DOC-IR-0051#c1",
+   "span_start": 317,
+   "span_end": 381,
+   "span_match": 1.0
+  },
+  {
+   "text": "Restored the coil and confirmed no temperature drop at 0% command.",
+   "chunk_id": "DOC-IR-0051#c1",
+   "span_start": 384,
+   "span_end": 450,
+   "span_match": 1.0
+  },
+  {
+   "text": "Raised a CM work order and closed the incident.",
+   "chunk_id": "DOC-IR-0051#c1",
+   "span_start": 453,
+   "span_end": 500,
+   "span_match": 1.0
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "doc_id": "DOC-IR-0015",
+ "type": "incident_report",
+ "sha256": "655d8bfd0af8a0d885779273bd59b7f887e5072189f2c50e5d219d4864723f85",
+ "prompt_version": "extract_incident.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Report No.": "IR-0015",
+  "Date/Time": "2025-05-17 15:13",
+  "Location": "Level 2 - North side",
+  "Reported by": "S. Rahman (BMS Operator)",
+  "Severity": "Medium"
+ },
+ "header_chunk": "DOC-IR-0015#c0",
+ "chunks": [
+  "DOC-IR-0015#c0",
+  "DOC-IR-0015#c1"
+ ],
+ "title": "AHU 3 Economiser Overcooling from OAT Sensor Bias",
+ "summary": "An BMS alarm on A.H.U. 3 revealed the economiser misbehaving and overcooling the Level 2 North gate area, caused by an outdoor air temperature sensor reading about 4\u00b0C high.",
+ "asset_mentions": [
+  {
+   "text": "A.H.U. 3",
+   "chunk_id": "DOC-IR-0015#c0",
+   "role": "affected",
+   "confidence": 0.95,
+   "span_start": 264,
+   "span_end": 272,
+   "span_match": 1.0
+  },
+  {
+   "text": "the economiser",
+   "chunk_id": "DOC-IR-0015#c0",
+   "role": "affected",
+   "confidence": 0.6,
+   "span_start": 298,
+   "span_end": 312,
+   "span_match": 1.0
+  }
+ ],
+ "symptoms": [
+  {
+   "symptom_id": "SYM-ECON",
+   "text": "the economiser was not behaving as expected",
+   "chunk_id": "DOC-IR-0015#c0",
+   "confidence": 0.9,
+   "span_start": 298,
+   "span_end": 341,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-ZONE-COLD",
+   "text": "zone temps dropped to around 66\u00b0F, noticeably cool for waiting passengers at the gate",
+   "chunk_id": "DOC-IR-0015#c0",
+   "confidence": 0.9,
+   "span_start": 418,
+   "span_end": 503,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-SENSOR",
+   "text": "The outdoor air temperature sensor was reading about 4\u00b0C high",
+   "chunk_id": "DOC-IR-0015#c1",
+   "confidence": 0.6,
+   "span_start": 661,
+   "span_end": 722,
+   "span_match": 1.0
+  }
+ ],
+ "root_cause": {
+  "status": "stated",
+  "failure_mode_id": "FM-OAT-BIAS",
+  "text": "The outdoor air temperature sensor was reading about 4\u00b0C high (sensor bias), which misled the economiser logic.",
+  "chunk_id": "DOC-IR-0015#c1",
+  "confidence": 0.97,
+  "span_start": 661,
+  "span_end": 772,
+  "span_match": 1.0
+ },
+ "wo_references": [],
+ "actions": [
+  {
+   "text": "Acknowledged the BMS alarm and recorded OA temperature, mixed air temperature and damper positions.",
+   "chunk_id": "DOC-IR-0015#c1",
+   "span_start": 19,
+   "span_end": 118,
+   "span_match": 1.0
+  },
+  {
+   "text": "Compared the BMS OA temperature with the site weather station or a calibrated handheld probe.",
+   "chunk_id": "DOC-IR-0015#c1",
+   "span_start": 121,
+   "span_end": 214,
+   "span_match": 1.0
+  },
+  {
+   "text": "Placed the economiser in fixed minimum-OA mode because the difference exceeded 1.5\u00b0C.",
+   "chunk_id": "DOC-IR-0015#c1",
+   "span_start": 217,
+   "span_end": 302,
+   "span_match": 1.0
+  },
+  {
+   "text": "Inspected sensor wiring, housing and radiation shield for damage or direct sun exposure.",
+   "chunk_id": "DOC-IR-0015#c1",
+   "span_start": 305,
+   "span_end": 393,
+   "span_match": 1.0
+  },
+  {
+   "text": "Recalibrated or replaced the sensor and recorded the as-found and as-left readings.",
+   "chunk_id": "DOC-IR-0015#c1",
+   "span_start": 396,
+   "span_end": 479,
+   "span_match": 1.0
+  },
+  {
+   "text": "Returned the economiser to auto and verified mixed air temperature control for 30 minutes.",
+   "chunk_id": "DOC-IR-0015#c1",
+   "span_start": 482,
+   "span_end": 572,
+   "span_match": 1.0
+  },
+  {
+   "text": "Raised a CM work order and closed the incident with readings attached.",
+   "chunk_id": "DOC-IR-0015#c1",
+   "span_start": 575,
+   "span_end": 645,
+   "span_match": 1.0
+  }
+ ]
+}

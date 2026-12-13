@@ -1,0 +1,152 @@
+{
+ "doc_id": "DOC-IR-0029",
+ "type": "incident_report",
+ "sha256": "e5fc085cbbeec7c5bcc7a60d2ba6c87d3cae5ae8dc0796531b6b4c10a1ced715",
+ "prompt_version": "extract_incident.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Report No.": "IR-0029",
+  "Date/Time": "2025-10-29 16:51",
+  "Location": "Restrooms 2E, L2 East",
+  "Reported by": "M. Okafor (BMS Operator)",
+  "Severity": "Medium"
+ },
+ "header_chunk": "DOC-IR-0029#c0",
+ "chunks": [
+  "DOC-IR-0029#c0",
+  "DOC-IR-0029#c1"
+ ],
+ "title": "Simultaneous Heating and Cooling on AHU 3",
+ "summary": "Occupants in Level 2 East restrooms reported a warm zone, and air handler #3 was found heating and cooling simultaneously because the HW valve appeared to leak at a 0% command.",
+ "asset_mentions": [
+  {
+   "text": "air handler #3",
+   "chunk_id": "DOC-IR-0029#c0",
+   "role": "affected",
+   "confidence": 0.95,
+   "span_start": 305,
+   "span_end": 319,
+   "span_match": 1.0
+  },
+  {
+   "text": "HW valve",
+   "chunk_id": "DOC-IR-0029#c0",
+   "role": "other",
+   "confidence": 0.6,
+   "span_start": 441,
+   "span_end": 449,
+   "span_match": 1.0
+  },
+  {
+   "text": "heating coil",
+   "chunk_id": "DOC-IR-0029#c0",
+   "role": "other",
+   "confidence": 0.6,
+   "span_start": 494,
+   "span_end": 506,
+   "span_match": 1.0
+  },
+  {
+   "text": "HW valve",
+   "chunk_id": "DOC-IR-0029#c1",
+   "role": "other",
+   "confidence": 0.6,
+   "span_start": 127,
+   "span_end": 135,
+   "span_match": 1.0
+  },
+  {
+   "text": "heating coil",
+   "chunk_id": "DOC-IR-0029#c1",
+   "role": "other",
+   "confidence": 0.6,
+   "span_start": 188,
+   "span_end": 200,
+   "span_match": 1.0
+  }
+ ],
+ "symptoms": [
+  {
+   "symptom_id": "SYM-ZONE-HOT",
+   "text": "Occupants complained it was too warm",
+   "chunk_id": "DOC-IR-0029#c0",
+   "confidence": 0.95,
+   "span_start": 253,
+   "span_end": 289,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-SIMUL",
+   "text": "heating and cooling were both active at the same time",
+   "chunk_id": "DOC-IR-0029#c0",
+   "confidence": 0.95,
+   "span_start": 354,
+   "span_end": 407,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-SAT-HIGH",
+   "text": "the air leaving the heating coil was still warm",
+   "chunk_id": "DOC-IR-0029#c0",
+   "confidence": 0.5,
+   "span_start": 474,
+   "span_end": 521,
+   "span_match": 1.0
+  }
+ ],
+ "root_cause": {
+  "status": "implied",
+  "failure_mode_id": "FM-HCV-LEAK",
+  "text": "HW valve was commanded to 0% but the air leaving the heating coil was still warm",
+  "chunk_id": "DOC-IR-0029#c0",
+  "confidence": 0.7,
+  "span_start": 441,
+  "span_end": 521,
+  "span_match": 1.0
+ },
+ "wo_references": [],
+ "actions": [
+  {
+   "text": "Acknowledged the alarm and recorded heating valve command and coil leaving air temperature.",
+   "chunk_id": "DOC-IR-0029#c1",
+   "span_start": 19,
+   "span_end": 110,
+   "span_match": 1.0
+  },
+  {
+   "text": "Commanded the HW valve to 0% and checked for a temperature rise across the heating coil.",
+   "chunk_id": "DOC-IR-0029#c1",
+   "span_start": 113,
+   "span_end": 201,
+   "span_match": 1.0
+  },
+  {
+   "text": "Isolated the heating coil because the rise exceeded 3\u00b0F.",
+   "chunk_id": "DOC-IR-0029#c1",
+   "span_start": 204,
+   "span_end": 260,
+   "span_match": 1.0
+  },
+  {
+   "text": "Rebuilt the valve seat or replaced the valve.",
+   "chunk_id": "DOC-IR-0029#c1",
+   "span_start": 263,
+   "span_end": 308,
+   "span_match": 1.0
+  },
+  {
+   "text": "Confirmed no temperature rise at 0% command and no simultaneous heating and cooling.",
+   "chunk_id": "DOC-IR-0029#c1",
+   "span_start": 311,
+   "span_end": 395,
+   "span_match": 1.0
+  },
+  {
+   "text": "Raised a CM work order and closed the incident.",
+   "chunk_id": "DOC-IR-0029#c1",
+   "span_start": 398,
+   "span_end": 445,
+   "span_match": 1.0
+  }
+ ]
+}

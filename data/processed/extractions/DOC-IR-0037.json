@@ -1,0 +1,173 @@
+{
+ "doc_id": "DOC-IR-0037",
+ "type": "incident_report",
+ "sha256": "bcd36933c770f6c1a8c58d60029203c3090b34dee48263ba69ecdd1398731e81",
+ "prompt_version": "extract_incident.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Report No.": "IR-0037",
+  "Date/Time": "2026-01-19 08:54",
+  "Location": "Level 2 - West side",
+  "Reported by": "P. Haddad (Facilities Day Shift)",
+  "Severity": "Critical",
+  "Equipment": "the air handler serving L2 west"
+ },
+ "header_chunk": "DOC-IR-0037#c0",
+ "chunks": [
+  "DOC-IR-0037#c0",
+  "DOC-IR-0037#c1",
+  "DOC-IR-0037#c2"
+ ],
+ "title": "AHU 04 outside air damper stuck",
+ "summary": "AHU 04 serving Lounge 2W had an economiser fault with elevated CO2 because a seized linkage left the outside air damper stuck at about 25% open.",
+ "asset_mentions": [
+  {
+   "text": "the air handler serving L2 west",
+   "chunk_id": "DOC-IR-0037#c0",
+   "role": "affected",
+   "confidence": 1.0,
+   "from": "header",
+   "span_start": 205,
+   "span_end": 236,
+   "span_match": 1.0
+  },
+  {
+   "text": "AHU 04",
+   "chunk_id": "DOC-IR-0037#c1",
+   "role": "affected",
+   "confidence": 0.97,
+   "span_start": 49,
+   "span_end": 55,
+   "span_match": 1.0
+  },
+  {
+   "text": "the unit",
+   "chunk_id": "DOC-IR-0037#c1",
+   "role": "affected",
+   "confidence": 0.6,
+   "span_start": 434,
+   "span_end": 442,
+   "span_match": 1.0
+  },
+  {
+   "text": "the OA damper",
+   "chunk_id": "DOC-IR-0037#c2",
+   "role": "affected",
+   "confidence": 0.85,
+   "span_start": 94,
+   "span_end": 107,
+   "span_match": 1.0
+  },
+  {
+   "text": "the AHU",
+   "chunk_id": "DOC-IR-0037#c2",
+   "role": "affected",
+   "confidence": 0.8,
+   "span_start": 183,
+   "span_end": 190,
+   "span_match": 1.0
+  },
+  {
+   "text": "The outside air damper",
+   "chunk_id": "DOC-IR-0037#c2",
+   "role": "affected",
+   "confidence": 0.85,
+   "span_start": 445,
+   "span_end": 467,
+   "span_match": 1.0
+  }
+ ],
+ "symptoms": [
+  {
+   "symptom_id": "SYM-ECON",
+   "text": "the economiser was not behaving as expected",
+   "chunk_id": "DOC-IR-0037#c1",
+   "confidence": 0.92,
+   "span_start": 100,
+   "span_end": 143,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-ECON",
+   "text": "It showed a command to open for free cooling but the mixed air readings did not follow",
+   "chunk_id": "DOC-IR-0037#c1",
+   "confidence": 0.85,
+   "span_start": 145,
+   "span_end": 231,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-CO2",
+   "text": "CO2 was elevated in the holdroom compared with the other lounges on the floor",
+   "chunk_id": "DOC-IR-0037#c1",
+   "confidence": 0.92,
+   "span_start": 280,
+   "span_end": 357,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-CO2",
+   "text": "it felt stuffy",
+   "chunk_id": "DOC-IR-0037#c1",
+   "confidence": 0.6,
+   "span_start": 260,
+   "span_end": 274,
+   "span_match": 1.0
+  }
+ ],
+ "root_cause": {
+  "status": "stated",
+  "failure_mode_id": "FM-OAD-STUCK",
+  "text": "The outside air damper linkage had seized, leaving the damper stuck at about 25% open.",
+  "chunk_id": "DOC-IR-0037#c2",
+  "confidence": 0.97,
+  "span_start": 445,
+  "span_end": 531,
+  "span_match": 1.0
+ },
+ "wo_references": [],
+ "actions": [
+  {
+   "text": "Acknowledged the alarm and recorded damper command and feedback.",
+   "chunk_id": "DOC-IR-0037#c2",
+   "span_start": 19,
+   "span_end": 83,
+   "span_match": 1.0
+  },
+  {
+   "text": "Stroked the OA damper 0-100% from the BMS and observed the feedback.",
+   "chunk_id": "DOC-IR-0037#c2",
+   "span_start": 86,
+   "span_end": 154,
+   "span_match": 1.0
+  },
+  {
+   "text": "Applied lockout/tagout on the AHU before accessing the damper.",
+   "chunk_id": "DOC-IR-0037#c2",
+   "span_start": 157,
+   "span_end": 219,
+   "span_match": 1.0
+  },
+  {
+   "text": "Inspected actuator, linkage and blades; freed and lubricated the linkage where possible.",
+   "chunk_id": "DOC-IR-0037#c2",
+   "span_start": 222,
+   "span_end": 310,
+   "span_match": 1.0
+  },
+  {
+   "text": "Replaced the actuator where it did not respond to a direct signal.",
+   "chunk_id": "DOC-IR-0037#c2",
+   "span_start": 313,
+   "span_end": 379,
+   "span_match": 1.0
+  },
+  {
+   "text": "Raised a CM work order and closed the incident.",
+   "chunk_id": "DOC-IR-0037#c2",
+   "span_start": 382,
+   "span_end": 429,
+   "span_match": 1.0
+  }
+ ]
+}

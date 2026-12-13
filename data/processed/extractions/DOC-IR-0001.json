@@ -1,0 +1,146 @@
+{
+ "doc_id": "DOC-IR-0001",
+ "type": "incident_report",
+ "sha256": "9567af5eb19f662d74603b6c62dca690ec37967575a4dafd7022d151c5f3d883:pdf2",
+ "prompt_version": "extract_incident.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Report No.": "IR-0001",
+  "Date/Time": "2024-12-22 18:16",
+  "Location": "West Corridor 2, L2 West",
+  "Reported by": "L. Fischer (Facilities Night Shift)",
+  "Severity": "Critical",
+  "Equipment": "the L2 west AHU"
+ },
+ "header_chunk": "DOC-IR-0001#c0",
+ "chunks": [
+  "DOC-IR-0001#c0",
+  "DOC-IR-0001#c1",
+  "DOC-IR-0001#c2"
+ ],
+ "title": "AHU-04 Supply Air Sensor Mismatch Overcooling",
+ "summary": "Hot complaints in West Corridor 2 were traced to AHU-04 where the BMS supply air temperature reading differed by about 2\u00b0C from a handheld probe, alongside abnormal chilled water valve and coil water consumption.",
+ "asset_mentions": [
+  {
+   "text": "the L2 west AHU",
+   "chunk_id": "DOC-IR-0001#c0",
+   "role": "affected",
+   "confidence": 1.0,
+   "from": "header",
+   "span_start": 188,
+   "span_end": 203,
+   "span_match": 1.0
+  },
+  {
+   "text": "AHU-04",
+   "chunk_id": "DOC-IR-0001#c1",
+   "role": "affected",
+   "confidence": 0.97,
+   "span_start": 88,
+   "span_end": 94,
+   "span_match": 1.0
+  },
+  {
+   "text": "the chilled water valve",
+   "chunk_id": "DOC-IR-0001#c1",
+   "role": "affected",
+   "confidence": 0.6,
+   "span_start": 154,
+   "span_end": 177,
+   "span_match": 1.0
+  },
+  {
+   "text": "Unit",
+   "chunk_id": "DOC-IR-0001#c1",
+   "role": "other",
+   "confidence": 0.3,
+   "span_start": 523,
+   "span_end": 527,
+   "span_match": 1.0
+  }
+ ],
+ "symptoms": [
+  {
+   "symptom_id": "SYM-ZONE-HOT",
+   "text": "got hot complaints from West Corridor 2",
+   "chunk_id": "DOC-IR-0001#c1",
+   "confidence": 0.93,
+   "span_start": 39,
+   "span_end": 78,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-ENERGY",
+   "text": "abnormal coil water consumption",
+   "chunk_id": "DOC-IR-0001#c1",
+   "confidence": 0.9,
+   "span_start": 116,
+   "span_end": 147,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-SENSOR",
+   "text": "The sensor value did not match the spot check.",
+   "chunk_id": "DOC-IR-0001#c1",
+   "confidence": 0.95,
+   "span_start": 316,
+   "span_end": 362,
+   "span_match": 1.0
+  }
+ ],
+ "root_cause": {
+  "status": "implied",
+  "failure_mode_id": "FM-SAT-BIAS",
+  "text": "My handheld probe in the discharge duct read about 2\u00b0C different from the BMS supply air point",
+  "chunk_id": "DOC-IR-0001#c1",
+  "confidence": 0.6,
+  "span_start": 363,
+  "span_end": 457,
+  "span_match": 0.99
+ },
+ "wo_references": [],
+ "actions": [
+  {
+   "text": "Acknowledged the alarm and trended supply air temperature against setpoint for the last 24 hours.",
+   "chunk_id": "DOC-IR-0001#c2",
+   "span_start": 19,
+   "span_end": 116,
+   "span_match": 1.0
+  },
+  {
+   "text": "Measured discharge air temperature with a calibrated probe at the sensor location.",
+   "chunk_id": "DOC-IR-0001#c2",
+   "span_start": 119,
+   "span_end": 201,
+   "span_match": 1.0
+  },
+  {
+   "text": "Applied lockout/tagout before opening the duct access panel.",
+   "chunk_id": "DOC-IR-0001#c2",
+   "span_start": 204,
+   "span_end": 264,
+   "span_match": 1.0
+  },
+  {
+   "text": "Recalibrated or replaced the sensor and recorded as-found/as-left values.",
+   "chunk_id": "DOC-IR-0001#c2",
+   "span_start": 267,
+   "span_end": 340,
+   "span_match": 1.0
+  },
+  {
+   "text": "Restored automatic control and confirmed SAT held setpoint within \u00b11\u00b0C.",
+   "chunk_id": "DOC-IR-0001#c2",
+   "span_start": 343,
+   "span_end": 414,
+   "span_match": 1.0
+  },
+  {
+   "text": "Raised a CM work order and closed the incident.",
+   "chunk_id": "DOC-IR-0001#c2",
+   "span_start": 417,
+   "span_end": 464,
+   "span_match": 1.0
+  }
+ ]
+}

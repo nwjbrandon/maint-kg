@@ -1,0 +1,150 @@
+{
+ "doc_id": "DOC-IR-0047",
+ "type": "incident_report",
+ "sha256": "8efdb0ad4c8388fbd2c41e48f87e6545d626081c0725c5dc39bdd619a4af3586",
+ "prompt_version": "extract_incident.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Report No.": "IR-0047",
+  "Date/Time": "2026-05-17 21:35",
+  "Location": "Level 1 - East side",
+  "Reported by": "R. Mendes (Facilities Day Shift)",
+  "Severity": "Medium"
+ },
+ "header_chunk": "DOC-IR-0047#c0",
+ "chunks": [
+  "DOC-IR-0047#c0",
+  "DOC-IR-0047#c1"
+ ],
+ "title": "L1 AHU Cooling Coil Valve Stuck",
+ "summary": "The L1 AHU serving Level 1 East had high supply air temperature and a warm zone because the cooling coil valve was stuck, and the actuator was replaced.",
+ "asset_mentions": [
+  {
+   "text": "the L1 AHU serving Level 1 East",
+   "chunk_id": "DOC-IR-0047#c0",
+   "role": "affected",
+   "confidence": 0.95,
+   "span_start": 226,
+   "span_end": 257,
+   "span_match": 1.0
+  },
+  {
+   "text": "the L1 AHU in auto",
+   "chunk_id": "DOC-IR-0047#c0",
+   "role": "affected",
+   "confidence": 0.7,
+   "span_start": 582,
+   "span_end": 600,
+   "span_match": 1.0
+  },
+  {
+   "text": "CHW valve",
+   "chunk_id": "DOC-IR-0047#c1",
+   "role": "affected",
+   "confidence": 0.6,
+   "span_start": 97,
+   "span_end": 106,
+   "span_match": 1.0
+  },
+  {
+   "text": "The cooling coil valve",
+   "chunk_id": "DOC-IR-0047#c1",
+   "role": "affected",
+   "confidence": 0.8,
+   "span_start": 558,
+   "span_end": 580,
+   "span_match": 1.0
+  }
+ ],
+ "symptoms": [
+  {
+   "symptom_id": "SYM-ZONE-HOT",
+   "text": "occupants complained it was too warm",
+   "chunk_id": "DOC-IR-0047#c0",
+   "confidence": 0.9,
+   "span_start": 284,
+   "span_end": 320,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-SAT-HIGH",
+   "text": "supply air temp was running high, about 62F against a 55F setpoint",
+   "chunk_id": "DOC-IR-0047#c0",
+   "confidence": 0.95,
+   "span_start": 342,
+   "span_end": 408,
+   "span_match": 1.0
+  }
+ ],
+ "root_cause": {
+  "status": "stated",
+  "failure_mode_id": "FM-CCV-STUCK",
+  "text": "The cooling coil valve was stuck at about 75% open.",
+  "chunk_id": "DOC-IR-0047#c1",
+  "confidence": 0.9,
+  "span_start": 558,
+  "span_end": 609,
+  "span_match": 1.0
+ },
+ "wo_references": [
+  {
+   "wo_id": "WO-10215",
+   "text": "WO-10215",
+   "chunk_id": "DOC-IR-0047#c1",
+   "span_start": 646,
+   "span_end": 654,
+   "span_match": 1.0
+  }
+ ],
+ "actions": [
+  {
+   "text": "Acknowledged the alarm and recorded valve command and feedback.",
+   "chunk_id": "DOC-IR-0047#c1",
+   "span_start": 19,
+   "span_end": 82,
+   "span_match": 1.0
+  },
+  {
+   "text": "Stroked the CHW valve 0-100% from the BMS and observed the feedback and coil leaving air temperature.",
+   "chunk_id": "DOC-IR-0047#c1",
+   "span_start": 85,
+   "span_end": 186,
+   "span_match": 1.0
+  },
+  {
+   "text": "Applied lockout/tagout before working on the actuator.",
+   "chunk_id": "DOC-IR-0047#c1",
+   "span_start": 189,
+   "span_end": 243,
+   "span_match": 1.0
+  },
+  {
+   "text": "Inspected the actuator and stem; exercised the valve manually through three full strokes and checked for stem scoring.",
+   "chunk_id": "DOC-IR-0047#c1",
+   "span_start": 246,
+   "span_end": 364,
+   "span_match": 1.0
+  },
+  {
+   "text": "Replaced the actuator when it failed to drive the valve.",
+   "chunk_id": "DOC-IR-0047#c1",
+   "span_start": 367,
+   "span_end": 423,
+   "span_match": 1.0
+  },
+  {
+   "text": "Confirmed the supply air temperature returned to setpoint in auto.",
+   "chunk_id": "DOC-IR-0047#c1",
+   "span_start": 426,
+   "span_end": 492,
+   "span_match": 1.0
+  },
+  {
+   "text": "Raised a CM work order and closed the incident.",
+   "chunk_id": "DOC-IR-0047#c1",
+   "span_start": 495,
+   "span_end": 542,
+   "span_match": 1.0
+  }
+ ]
+}

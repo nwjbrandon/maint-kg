@@ -1,0 +1,136 @@
+{
+ "doc_id": "DOC-IR-0030",
+ "type": "incident_report",
+ "sha256": "ed9628783b7a87531e2df302d5e960c36da5e0b3b09ef7f94cf91cd0d1a1bd4f",
+ "prompt_version": "extract_incident.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Report No.": "IR-0030",
+  "Date/Time": "2025-11-01 21:30",
+  "Location": "L3 South",
+  "Reported by": "J. Tan (BMS Operator)",
+  "Severity": "Medium",
+  "Equipment": "AHU 06"
+ },
+ "header_chunk": "DOC-IR-0030#c0",
+ "chunks": [
+  "DOC-IR-0030#c0",
+  "DOC-IR-0030#c1"
+ ],
+ "title": "Retail 3S-B cold complaints from OA sensor discrepancy",
+ "summary": "Cold complaints in Retail 3S-B on Level 3 South were traced to AHU no. 6, where the BMS outside air temperature disagreed with the airport weather station, and the root cause is still to be confirmed by the vendor.",
+ "asset_mentions": [
+  {
+   "text": "AHU 06",
+   "chunk_id": "DOC-IR-0030#c0",
+   "role": "affected",
+   "confidence": 1.0,
+   "from": "header",
+   "span_start": 181,
+   "span_end": 187,
+   "span_match": 1.0
+  },
+  {
+   "text": "AHU no. 6",
+   "chunk_id": "DOC-IR-0030#c0",
+   "role": "affected",
+   "confidence": 0.95,
+   "span_start": 293,
+   "span_end": 302,
+   "span_match": 1.0
+  },
+  {
+   "text": "the economiser",
+   "chunk_id": "DOC-IR-0030#c1",
+   "role": "other",
+   "confidence": 0.4,
+   "span_start": 224,
+   "span_end": 238,
+   "span_match": 1.0
+  }
+ ],
+ "symptoms": [
+  {
+   "symptom_id": "SYM-ZONE-COLD",
+   "text": "cold complaints from Retail 3S-B",
+   "chunk_id": "DOC-IR-0030#c0",
+   "confidence": 0.95,
+   "span_start": 251,
+   "span_end": 283,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-SENSOR",
+   "text": "the BMS outside air temperature was several degrees away from the station reading",
+   "chunk_id": "DOC-IR-0030#c0",
+   "confidence": 0.9,
+   "span_start": 523,
+   "span_end": 604,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-ECON",
+   "text": "Mixed air temp did not track outside air the way it should",
+   "chunk_id": "DOC-IR-0030#c0",
+   "confidence": 0.55,
+   "span_start": 315,
+   "span_end": 373,
+   "span_match": 1.0
+  }
+ ],
+ "root_cause": {
+  "status": "implied",
+  "failure_mode_id": "FM-OAT-BIAS",
+  "text": "the BMS outside air temperature was several degrees away from the station reading",
+  "chunk_id": "DOC-IR-0030#c0",
+  "confidence": 0.6,
+  "span_start": 523,
+  "span_end": 604,
+  "span_match": 1.0
+ },
+ "wo_references": [],
+ "actions": [
+  {
+   "text": "Acknowledged the BMS alarm and recorded OA temperature, mixed air temperature and damper positions.",
+   "chunk_id": "DOC-IR-0030#c1",
+   "span_start": 19,
+   "span_end": 118,
+   "span_match": 1.0
+  },
+  {
+   "text": "Compared the BMS OA temperature with the site weather station or a calibrated handheld probe.",
+   "chunk_id": "DOC-IR-0030#c1",
+   "span_start": 121,
+   "span_end": 214,
+   "span_match": 1.0
+  },
+  {
+   "text": "Placed the economiser in fixed minimum-OA mode and notified the BMS contractor after the difference exceeded 1.0\u00b0C.",
+   "chunk_id": "DOC-IR-0030#c1",
+   "span_start": 217,
+   "span_end": 332,
+   "span_match": 1.0
+  },
+  {
+   "text": "Recalibrated or replaced the sensor and recorded the as-found and as-left readings.",
+   "chunk_id": "DOC-IR-0030#c1",
+   "span_start": 335,
+   "span_end": 418,
+   "span_match": 1.0
+  },
+  {
+   "text": "Returned the economiser to auto and verified mixed air temperature control for 30 minutes.",
+   "chunk_id": "DOC-IR-0030#c1",
+   "span_start": 421,
+   "span_end": 511,
+   "span_match": 1.0
+  },
+  {
+   "text": "Raised a CM work order and closed the incident with readings attached.",
+   "chunk_id": "DOC-IR-0030#c1",
+   "span_start": 514,
+   "span_end": 584,
+   "span_match": 1.0
+  }
+ ]
+}

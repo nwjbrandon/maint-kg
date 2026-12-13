@@ -1,0 +1,78 @@
+{
+ "doc_id": "DOC-SOP-104-v1",
+ "type": "sop",
+ "sha256": "9593ba53a4f32590707d9973f0b2412f466620c3f59b60c22e27916834896d22",
+ "prompt_version": "extract_sop.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Document ID": "SOP-104",
+  "Version": "1",
+  "Effective date": "2024-06-01",
+  "Applicable equipment": "All air handling units at Terminal X (AHU-01 to AHU-06) and their components",
+  "Applies to fault": "Cooling coil valve leaking",
+  "Owner": "Facilities Engineering"
+ },
+ "header_chunk": "DOC-SOP-104-v1#c0",
+ "title": "SOP-104: Response to Cooling Coil Valve Leak-Through",
+ "steps": [
+  {
+   "n": 1,
+   "text": "Acknowledge the alarm and record valve command, feedback and coil entering/leaving air temperatures.",
+   "chunk_id": "DOC-SOP-104-v1#c2",
+   "span_start": 19,
+   "span_end": 119
+  },
+  {
+   "n": 2,
+   "text": "Command the CHW valve to 0% and measure the air temperature drop across the coil.",
+   "chunk_id": "DOC-SOP-104-v1#c2",
+   "span_start": 123,
+   "span_end": 204
+  },
+  {
+   "n": 3,
+   "text": "If the drop exceeds 3\u00b0F with the valve closed, isolate the coil using the manual isolation valves.",
+   "chunk_id": "DOC-SOP-104-v1#c2",
+   "span_start": 208,
+   "span_end": 306
+  },
+  {
+   "n": 4,
+   "text": "Apply lockout/tagout (SOP-112) and drain the coil section as required.",
+   "chunk_id": "DOC-SOP-104-v1#c2",
+   "span_start": 310,
+   "span_end": 380
+  },
+  {
+   "n": 5,
+   "text": "Inspect and rebuild the valve seat or replace the valve body.",
+   "chunk_id": "DOC-SOP-104-v1#c2",
+   "span_start": 384,
+   "span_end": 445
+  },
+  {
+   "n": 6,
+   "text": "Restore the coil and confirm no temperature drop at 0% command.",
+   "chunk_id": "DOC-SOP-104-v1#c2",
+   "span_start": 449,
+   "span_end": 512
+  },
+  {
+   "n": 7,
+   "text": "Raise a CM work order and close the incident.",
+   "chunk_id": "DOC-SOP-104-v1#c2",
+   "span_start": 516,
+   "span_end": 561
+  }
+ ],
+ "applies_to": {
+  "failure_mode_id": "FM-CCV-LEAK",
+  "confidence": 0.98,
+  "text": "**Applies to fault:** Cooling coil valve leaking",
+  "chunk_id": "DOC-SOP-104-v1#c0",
+  "span_start": 230,
+  "span_end": 278,
+  "span_match": 1.0
+ },
+ "applicable_equipment": "All air handling units at Terminal X (AHU-01 to AHU-06) and their components"
+}

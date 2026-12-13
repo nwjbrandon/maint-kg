@@ -1,0 +1,159 @@
+{
+ "doc_id": "DOC-IR-0027",
+ "type": "incident_report",
+ "sha256": "c8a31116767423bd0343bc2539a9064dad04e56a42503fc280dd6b3229103846",
+ "prompt_version": "extract_incident.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Report No.": "IR-0027",
+  "Date/Time": "2025-09-09 06:37",
+  "Location": "Gate 1N-2, L1 North",
+  "Reported by": "M. Okafor (Terminal Ops)",
+  "Severity": "Low"
+ },
+ "header_chunk": "DOC-IR-0027#c0",
+ "chunks": [
+  "DOC-IR-0027#c0",
+  "DOC-IR-0027#c1"
+ ],
+ "title": "AHU 01 Outdoor Air Damper Stuck",
+ "summary": "AHU 01 serving Level 1 North had an outdoor air damper stuck at about 10% minimum, causing elevated CO2, a stuffy holdroom and zone temperatures of 78-79\u00b0F.",
+ "asset_mentions": [
+  {
+   "text": "AHU 01",
+   "chunk_id": "DOC-IR-0027#c0",
+   "role": "affected",
+   "confidence": 0.97,
+   "span_start": 226,
+   "span_end": 232,
+   "span_match": 1.0
+  },
+  {
+   "text": "the OA damper",
+   "chunk_id": "DOC-IR-0027#c1",
+   "role": "affected",
+   "confidence": 0.85,
+   "span_start": 94,
+   "span_end": 107,
+   "span_match": 1.0
+  },
+  {
+   "text": "The outdoor air damper on AHU 01",
+   "chunk_id": "DOC-IR-0027#c1",
+   "role": "affected",
+   "confidence": 0.9,
+   "span_start": 522,
+   "span_end": 554,
+   "span_match": 1.0
+  },
+  {
+   "text": "the AHU",
+   "chunk_id": "DOC-IR-0027#c1",
+   "role": "affected",
+   "confidence": 0.8,
+   "span_start": 183,
+   "span_end": 190,
+   "span_match": 1.0
+  }
+ ],
+ "symptoms": [
+  {
+   "symptom_id": "SYM-CO2",
+   "text": "CO2 was elevated in the holdroom",
+   "chunk_id": "DOC-IR-0027#c0",
+   "confidence": 0.95,
+   "span_start": 394,
+   "span_end": 426,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-ZONE-HOT",
+   "text": "Zone temps crept up to 78-79\u00b0F",
+   "chunk_id": "DOC-IR-0027#c0",
+   "confidence": 0.9,
+   "span_start": 428,
+   "span_end": 458,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-ECON",
+   "text": "Mixed air temp did not track outside air the way it should",
+   "chunk_id": "DOC-IR-0027#c0",
+   "confidence": 0.6,
+   "span_start": 256,
+   "span_end": 314,
+   "span_match": 1.0
+  }
+ ],
+ "root_cause": {
+  "status": "stated",
+  "failure_mode_id": "FM-OAD-STUCK",
+  "text": "The outdoor air damper on AHU 01 was stuck at minimum position (about 10%).",
+  "chunk_id": "DOC-IR-0027#c1",
+  "confidence": 0.97,
+  "span_start": 522,
+  "span_end": 597,
+  "span_match": 1.0
+ },
+ "wo_references": [
+  {
+   "wo_id": "WO-10107",
+   "text": "WO-10107",
+   "chunk_id": "DOC-IR-0027#c1",
+   "span_start": 634,
+   "span_end": 642,
+   "span_match": 1.0
+  }
+ ],
+ "actions": [
+  {
+   "text": "Acknowledged the alarm and recorded damper command and feedback.",
+   "chunk_id": "DOC-IR-0027#c1",
+   "span_start": 19,
+   "span_end": 83,
+   "span_match": 1.0
+  },
+  {
+   "text": "Stroked the OA damper 0-100% from the BMS and observed the feedback.",
+   "chunk_id": "DOC-IR-0027#c1",
+   "span_start": 86,
+   "span_end": 154,
+   "span_match": 1.0
+  },
+  {
+   "text": "Applied lockout/tagout on the AHU before accessing the damper.",
+   "chunk_id": "DOC-IR-0027#c1",
+   "span_start": 157,
+   "span_end": 219,
+   "span_match": 1.0
+  },
+  {
+   "text": "Inspected actuator, linkage and blades; freed and lubricated the linkage where possible.",
+   "chunk_id": "DOC-IR-0027#c1",
+   "span_start": 222,
+   "span_end": 310,
+   "span_match": 1.0
+  },
+  {
+   "text": "Replaced the actuator if it did not respond to a direct signal.",
+   "chunk_id": "DOC-IR-0027#c1",
+   "span_start": 313,
+   "span_end": 376,
+   "span_match": 1.0
+  },
+  {
+   "text": "Verified minimum outdoor airflow and CO2 levels in served zones after repair.",
+   "chunk_id": "DOC-IR-0027#c1",
+   "span_start": 379,
+   "span_end": 456,
+   "span_match": 1.0
+  },
+  {
+   "text": "Raised a CM work order and closed the incident.",
+   "chunk_id": "DOC-IR-0027#c1",
+   "span_start": 459,
+   "span_end": 506,
+   "span_match": 1.0
+  }
+ ]
+}

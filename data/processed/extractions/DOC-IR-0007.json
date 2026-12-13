@@ -1,0 +1,116 @@
+{
+ "doc_id": "DOC-IR-0007",
+ "type": "incident_report",
+ "sha256": "f255a18f37ddf4b5a087a2306ccd2b2895057810eb452b7281334fd928771d8b",
+ "prompt_version": "extract_incident.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Report No.": "IR-0007",
+  "Date/Time": "2025-02-12 10:08",
+  "Location": "L3 West",
+  "Reported by": "S. Rahman (Facilities Night Shift)",
+  "Severity": "Medium"
+ },
+ "header_chunk": "DOC-IR-0007#c0",
+ "chunks": [
+  "DOC-IR-0007#c0",
+  "DOC-IR-0007#c1"
+ ],
+ "title": "Corridor too warm due to OA sensor bias",
+ "summary": "Occupants in West Corridor 3 on Level 3 West complained of warmth and the BMS disagreed with a handheld reading, and the cause was stated as an outside air temperature sensor out of calibration by -2\u00b0C.",
+ "asset_mentions": [
+  {
+   "text": "The air handler serving L3 west",
+   "chunk_id": "DOC-IR-0007#c0",
+   "role": "affected",
+   "confidence": 0.9,
+   "span_start": 509,
+   "span_end": 540,
+   "span_match": 1.0
+  },
+  {
+   "text": "economiser",
+   "chunk_id": "DOC-IR-0007#c1",
+   "role": "other",
+   "confidence": 0.5,
+   "span_start": 228,
+   "span_end": 238,
+   "span_match": 1.0
+  }
+ ],
+ "symptoms": [
+  {
+   "symptom_id": "SYM-ZONE-HOT",
+   "text": "Occupants complained it was too warm",
+   "chunk_id": "DOC-IR-0007#c0",
+   "confidence": 0.95,
+   "span_start": 279,
+   "span_end": 315,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-SENSOR",
+   "text": "The BMS reading disagreed with the handheld thermometer by a few degrees",
+   "chunk_id": "DOC-IR-0007#c0",
+   "confidence": 0.85,
+   "span_start": 435,
+   "span_end": 507,
+   "span_match": 1.0
+  }
+ ],
+ "root_cause": {
+  "status": "stated",
+  "failure_mode_id": "FM-OAT-BIAS",
+  "text": "The cause was a faulty outside air temperature sensor that was out of calibration by -2\u00b0C.",
+  "chunk_id": "DOC-IR-0007#c1",
+  "confidence": 0.95,
+  "span_start": 575,
+  "span_end": 665,
+  "span_match": 1.0
+ },
+ "wo_references": [],
+ "actions": [
+  {
+   "text": "Acknowledged the BMS alarm and recorded OA temperature, mixed air temperature and damper positions.",
+   "chunk_id": "DOC-IR-0007#c1",
+   "span_start": 19,
+   "span_end": 118,
+   "span_match": 1.0
+  },
+  {
+   "text": "Compared the BMS OA temperature with the site weather station or a calibrated handheld probe.",
+   "chunk_id": "DOC-IR-0007#c1",
+   "span_start": 121,
+   "span_end": 214,
+   "span_match": 1.0
+  },
+  {
+   "text": "Placed the economiser in fixed minimum-OA mode because the difference exceeded 1.5\u00b0C.",
+   "chunk_id": "DOC-IR-0007#c1",
+   "span_start": 217,
+   "span_end": 302,
+   "span_match": 1.0
+  },
+  {
+   "text": "Inspected sensor wiring, housing and radiation shield for damage or direct sun exposure.",
+   "chunk_id": "DOC-IR-0007#c1",
+   "span_start": 305,
+   "span_end": 393,
+   "span_match": 1.0
+  },
+  {
+   "text": "Returned the economiser to auto and verified mixed air temperature control for 30 minutes.",
+   "chunk_id": "DOC-IR-0007#c1",
+   "span_start": 396,
+   "span_end": 486,
+   "span_match": 1.0
+  },
+  {
+   "text": "Raised a CM work order and closed the incident with readings attached.",
+   "chunk_id": "DOC-IR-0007#c1",
+   "span_start": 489,
+   "span_end": 559,
+   "span_match": 1.0
+  }
+ ]
+}

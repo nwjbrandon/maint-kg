@@ -1,0 +1,78 @@
+{
+ "doc_id": "DOC-SOP-106-v1",
+ "type": "sop",
+ "sha256": "4f37bbb473e6e0d99b846f908333b76ae8cd6a534cc21223054e255f37af1e6c",
+ "prompt_version": "extract_sop.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Document ID": "SOP-106",
+  "Version": "1",
+  "Effective date": "2024-06-01",
+  "Applicable equipment": "All air handling units at Terminal X (AHU-01 to AHU-06) and their components",
+  "Applies to fault": "Heating coil valve leaking",
+  "Owner": "Facilities Engineering"
+ },
+ "header_chunk": "DOC-SOP-106-v1#c0",
+ "title": "SOP-106: Response to Heating Coil Valve Leak-Through",
+ "steps": [
+  {
+   "n": 1,
+   "text": "Acknowledge the alarm and record heating valve command and coil leaving air temperature.",
+   "chunk_id": "DOC-SOP-106-v1#c2",
+   "span_start": 19,
+   "span_end": 107
+  },
+  {
+   "n": 2,
+   "text": "Command the HW valve to 0% and check for a temperature rise across the heating coil.",
+   "chunk_id": "DOC-SOP-106-v1#c2",
+   "span_start": 111,
+   "span_end": 195
+  },
+  {
+   "n": 3,
+   "text": "If the rise exceeds 3\u00b0F, isolate the heating coil.",
+   "chunk_id": "DOC-SOP-106-v1#c2",
+   "span_start": 199,
+   "span_end": 249
+  },
+  {
+   "n": 4,
+   "text": "Apply lockout/tagout (SOP-112).",
+   "chunk_id": "DOC-SOP-106-v1#c2",
+   "span_start": 253,
+   "span_end": 284
+  },
+  {
+   "n": 5,
+   "text": "Rebuild the valve seat or replace the valve.",
+   "chunk_id": "DOC-SOP-106-v1#c2",
+   "span_start": 288,
+   "span_end": 332
+  },
+  {
+   "n": 6,
+   "text": "Confirm no temperature rise at 0% command and no simultaneous heating and cooling.",
+   "chunk_id": "DOC-SOP-106-v1#c2",
+   "span_start": 336,
+   "span_end": 418
+  },
+  {
+   "n": 7,
+   "text": "Raise a CM work order and close the incident.",
+   "chunk_id": "DOC-SOP-106-v1#c2",
+   "span_start": 422,
+   "span_end": 467
+  }
+ ],
+ "applies_to": {
+  "failure_mode_id": "FM-HCV-LEAK",
+  "confidence": 0.98,
+  "text": "**Applies to fault:** Heating coil valve leaking",
+  "chunk_id": "DOC-SOP-106-v1#c0",
+  "span_start": 230,
+  "span_end": 278,
+  "span_match": 1.0
+ },
+ "applicable_equipment": "All air handling units at Terminal X (AHU-01 to AHU-06) and their components"
+}

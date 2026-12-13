@@ -1,0 +1,163 @@
+{
+ "doc_id": "DOC-IR-0012",
+ "type": "incident_report",
+ "sha256": "c769e39d7c6b9d8f4a99f922f2a335b2677c551151a8ab5845470e0d94002ae5:pdf2",
+ "prompt_version": "extract_incident.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Report No.": "IR-0012",
+  "Date/Time": "2025-04-28 14:33",
+  "Location": "L2 West",
+  "Reported by": "A. Kowalski (Terminal Ops)",
+  "Severity": "Critical",
+  "Equipment": "A.H.U. 4"
+ },
+ "header_chunk": "DOC-IR-0012#c0",
+ "chunks": [
+  "DOC-IR-0012#c0",
+  "DOC-IR-0012#c1"
+ ],
+ "title": "AHU4 High Supply Air Temp Stuck CHW Valve",
+ "summary": "AHU4 serving West Corridor 2 on Level 2 West had high supply air temperature and humid, warm conditions, with the root cause stated as a chilled water valve stuck at about 10% open.",
+ "asset_mentions": [
+  {
+   "text": "A.H.U. 4",
+   "chunk_id": "DOC-IR-0012#c0",
+   "role": "affected",
+   "confidence": 1.0,
+   "from": "header",
+   "span_start": 162,
+   "span_end": 170,
+   "span_match": 1.0
+  },
+  {
+   "text": "AHU4",
+   "chunk_id": "DOC-IR-0012#c0",
+   "role": "affected",
+   "confidence": 0.97,
+   "span_start": 263,
+   "span_end": 267,
+   "span_match": 1.0
+  },
+  {
+   "text": "the unit",
+   "chunk_id": "DOC-IR-0012#c0",
+   "role": "affected",
+   "confidence": 0.5,
+   "span_start": 568,
+   "span_end": 576,
+   "span_match": 1.0
+  },
+  {
+   "text": "CHW valve",
+   "chunk_id": "DOC-IR-0012#c1",
+   "role": "affected",
+   "confidence": 0.7,
+   "span_start": 97,
+   "span_end": 106,
+   "span_match": 1.0
+  },
+  {
+   "text": "actuator",
+   "chunk_id": "DOC-IR-0012#c1",
+   "role": "affected",
+   "confidence": 0.6,
+   "span_start": 234,
+   "span_end": 242,
+   "span_match": 1.0
+  },
+  {
+   "text": "chilled water valve",
+   "chunk_id": "DOC-IR-0012#c1",
+   "role": "affected",
+   "confidence": 0.85,
+   "span_start": 463,
+   "span_end": 482,
+   "span_match": 1.0
+  }
+ ],
+ "symptoms": [
+  {
+   "symptom_id": "SYM-ZONE-HOT",
+   "text": "got hot complaints from West Corridor 2",
+   "chunk_id": "DOC-IR-0012#c0",
+   "confidence": 0.9,
+   "span_start": 198,
+   "span_end": 237,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-SAT-HIGH",
+   "text": "supply air temp was running high, about 62\u00b0F against a 55\u00b0F setpoint",
+   "chunk_id": "DOC-IR-0012#c0",
+   "confidence": 0.95,
+   "span_start": 283,
+   "span_end": 351,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-HUMID",
+   "text": "the space felt humid and stuffy",
+   "chunk_id": "DOC-IR-0012#c0",
+   "confidence": 0.85,
+   "span_start": 383,
+   "span_end": 414,
+   "span_match": 1.0
+  }
+ ],
+ "root_cause": {
+  "status": "stated",
+  "failure_mode_id": "FM-CCV-STUCK",
+  "text": "The cause was a stuck chilled water valve that stayed held at about 10% open.",
+  "chunk_id": "DOC-IR-0012#c1",
+  "confidence": 0.95,
+  "span_start": 441,
+  "span_end": 518,
+  "span_match": 1.0
+ },
+ "wo_references": [],
+ "actions": [
+  {
+   "text": "Acknowledged the alarm and recorded valve command and feedback.",
+   "chunk_id": "DOC-IR-0012#c1",
+   "span_start": 19,
+   "span_end": 82,
+   "span_match": 1.0
+  },
+  {
+   "text": "Stroked the CHW valve 0-100% from the BMS and observed the feedback and coil leaving air temperature.",
+   "chunk_id": "DOC-IR-0012#c1",
+   "span_start": 85,
+   "span_end": 186,
+   "span_match": 1.0
+  },
+  {
+   "text": "Applied lockout/tagout before working on the actuator.",
+   "chunk_id": "DOC-IR-0012#c1",
+   "span_start": 189,
+   "span_end": 243,
+   "span_match": 1.0
+  },
+  {
+   "text": "Inspected the actuator and stem; freed and exercised the valve manually.",
+   "chunk_id": "DOC-IR-0012#c1",
+   "span_start": 246,
+   "span_end": 318,
+   "span_match": 1.0
+  },
+  {
+   "text": "Replaced the actuator if it failed to drive the valve.",
+   "chunk_id": "DOC-IR-0012#c1",
+   "span_start": 321,
+   "span_end": 375,
+   "span_match": 1.0
+  },
+  {
+   "text": "Raised a CM work order and closed the incident.",
+   "chunk_id": "DOC-IR-0012#c1",
+   "span_start": 378,
+   "span_end": 425,
+   "span_match": 1.0
+  }
+ ]
+}

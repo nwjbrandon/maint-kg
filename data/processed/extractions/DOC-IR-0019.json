@@ -1,0 +1,161 @@
+{
+ "doc_id": "DOC-IR-0019",
+ "type": "incident_report",
+ "sha256": "cfea9367ace0908ee077359212a0fe643bc7af4f24f59e1bd3194be95c687f4c",
+ "prompt_version": "extract_incident.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Report No.": "IR-0019",
+  "Date/Time": "2025-06-23 14:42",
+  "Location": "Level 3 East",
+  "Reported by": "K. Lim (BMS Operator)",
+  "Severity": "High",
+  "Equipment": "AHU 05"
+ },
+ "header_chunk": "DOC-IR-0019#c0",
+ "chunks": [
+  "DOC-IR-0019#c0",
+  "DOC-IR-0019#c1"
+ ],
+ "title": "L3 East AHU OA Damper Stuck",
+ "summary": "The OA damper on the L3 east AHU did not move when commanded from the BMS, causing economiser malfunction and abnormal chilled/hot water use, and its actuator was replaced.",
+ "asset_mentions": [
+  {
+   "text": "AHU 05",
+   "chunk_id": "DOC-IR-0019#c0",
+   "role": "affected",
+   "confidence": 1.0,
+   "from": "header",
+   "span_start": 183,
+   "span_end": 189,
+   "span_match": 1.0
+  },
+  {
+   "text": "the L3 east AHU",
+   "chunk_id": "DOC-IR-0019#c0",
+   "role": "affected",
+   "confidence": 0.95,
+   "span_start": 324,
+   "span_end": 339,
+   "span_match": 1.0
+  },
+  {
+   "text": "the OA damper",
+   "chunk_id": "DOC-IR-0019#c0",
+   "role": "other",
+   "confidence": 0.6,
+   "span_start": 490,
+   "span_end": 503,
+   "span_match": 1.0
+  },
+  {
+   "text": "the L3 east AHU",
+   "chunk_id": "DOC-IR-0019#c1",
+   "role": "affected",
+   "confidence": 0.95,
+   "span_start": 183,
+   "span_end": 198,
+   "span_match": 1.0
+  },
+  {
+   "text": "OA damper",
+   "chunk_id": "DOC-IR-0019#c1",
+   "role": "other",
+   "confidence": 0.6,
+   "span_start": 98,
+   "span_end": 107,
+   "span_match": 1.0
+  }
+ ],
+ "symptoms": [
+  {
+   "symptom_id": "SYM-ECON",
+   "text": "the economiser was not behaving as expected",
+   "chunk_id": "DOC-IR-0019#c0",
+   "confidence": 0.9,
+   "span_start": 277,
+   "span_end": 320,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-ENERGY",
+   "text": "Chilled/hot water use jumped on the energy dashboard",
+   "chunk_id": "DOC-IR-0019#c0",
+   "confidence": 0.85,
+   "span_start": 341,
+   "span_end": 393,
+   "span_match": 1.0
+  }
+ ],
+ "root_cause": {
+  "status": "implied",
+  "failure_mode_id": "FM-OAD-STUCK",
+  "text": "Position feedback stayed at the same reading the whole stroke and never moved with the command.",
+  "chunk_id": "DOC-IR-0019#c0",
+  "confidence": 0.8,
+  "span_start": 533,
+  "span_end": 628,
+  "span_match": 1.0
+ },
+ "wo_references": [
+  {
+   "wo_id": "WO-10081",
+   "text": "WO-10081",
+   "chunk_id": "DOC-IR-0019#c1",
+   "span_start": 594,
+   "span_end": 602,
+   "span_match": 1.0
+  }
+ ],
+ "actions": [
+  {
+   "text": "Acknowledged the alarm and recorded damper command and feedback.",
+   "chunk_id": "DOC-IR-0019#c1",
+   "span_start": 19,
+   "span_end": 83,
+   "span_match": 1.0
+  },
+  {
+   "text": "Stroked the OA damper 0-100% from the BMS and observed the feedback.",
+   "chunk_id": "DOC-IR-0019#c1",
+   "span_start": 86,
+   "span_end": 154,
+   "span_match": 1.0
+  },
+  {
+   "text": "Applied lockout/tagout on the L3 east AHU before accessing the damper.",
+   "chunk_id": "DOC-IR-0019#c1",
+   "span_start": 157,
+   "span_end": 227,
+   "span_match": 1.0
+  },
+  {
+   "text": "Inspected the actuator, linkage and blades; freed and lubricated the linkage where possible.",
+   "chunk_id": "DOC-IR-0019#c1",
+   "span_start": 230,
+   "span_end": 322,
+   "span_match": 1.0
+  },
+  {
+   "text": "Replaced the actuator because it did not respond to a direct signal.",
+   "chunk_id": "DOC-IR-0019#c1",
+   "span_start": 325,
+   "span_end": 393,
+   "span_match": 1.0
+  },
+  {
+   "text": "Verified minimum outdoor airflow and CO2 levels in the served zones after repair.",
+   "chunk_id": "DOC-IR-0019#c1",
+   "span_start": 396,
+   "span_end": 477,
+   "span_match": 1.0
+  },
+  {
+   "text": "Raised a CM work order and closed the incident.",
+   "chunk_id": "DOC-IR-0019#c1",
+   "span_start": 480,
+   "span_end": 527,
+   "span_match": 1.0
+  }
+ ]
+}

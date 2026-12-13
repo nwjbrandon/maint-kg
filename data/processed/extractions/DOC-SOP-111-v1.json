@@ -1,0 +1,71 @@
+{
+ "doc_id": "DOC-SOP-111-v1",
+ "type": "sop",
+ "sha256": "9ee686d1ca9a7cce155f88ebc9782887e8bb8f9e949edc6f2d7707daf1ab92e8",
+ "prompt_version": "extract_sop.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Document ID": "SOP-111",
+  "Version": "1",
+  "Effective date": "2024-06-01",
+  "Applicable equipment": "All air handling units at Terminal X (AHU-01 to AHU-06) and their components",
+  "Applies to fault": "General AHU operation (no specific fault)",
+  "Owner": "Facilities Engineering"
+ },
+ "header_chunk": "DOC-SOP-111-v1#c0",
+ "title": "SOP-111: AHU Filter Replacement (Planned Maintenance)",
+ "steps": [
+  {
+   "n": 1,
+   "text": "Apply lockout/tagout (SOP-112).",
+   "chunk_id": "DOC-SOP-111-v1#c2",
+   "span_start": 19,
+   "span_end": 50
+  },
+  {
+   "n": 2,
+   "text": "Record filter differential pressure before replacement.",
+   "chunk_id": "DOC-SOP-111-v1#c2",
+   "span_start": 54,
+   "span_end": 109
+  },
+  {
+   "n": 3,
+   "text": "Replace pre-filters and bag filters with the specified grade.",
+   "chunk_id": "DOC-SOP-111-v1#c2",
+   "span_start": 113,
+   "span_end": 174
+  },
+  {
+   "n": 4,
+   "text": "Check seals and frames for bypass.",
+   "chunk_id": "DOC-SOP-111-v1#c2",
+   "span_start": 178,
+   "span_end": 212
+  },
+  {
+   "n": 5,
+   "text": "Restart the AHU and record the clean-filter differential pressure.",
+   "chunk_id": "DOC-SOP-111-v1#c2",
+   "span_start": 216,
+   "span_end": 282
+  },
+  {
+   "n": 6,
+   "text": "Close the PM work order.",
+   "chunk_id": "DOC-SOP-111-v1#c2",
+   "span_start": 286,
+   "span_end": 310
+  }
+ ],
+ "applies_to": {
+  "failure_mode_id": "NONE",
+  "confidence": 0.97,
+  "text": "**Applies to fault:** General AHU operation (no specific fault)",
+  "chunk_id": "DOC-SOP-111-v1#c0",
+  "span_start": 231,
+  "span_end": 294,
+  "span_match": 1.0
+ },
+ "applicable_equipment": "All air handling units at Terminal X (AHU-01 to AHU-06) and their components"
+}

@@ -1,0 +1,145 @@
+{
+ "doc_id": "DOC-IR-0043",
+ "type": "incident_report",
+ "sha256": "4c0859bc595e48a7c1c158d98eb2e2f9effc8816cbf2be03218820621e6b60eb",
+ "prompt_version": "extract_incident.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Report No.": "IR-0043",
+  "Date/Time": "2026-03-27 07:39",
+  "Location": "L3 South",
+  "Reported by": "D. Novak (Terminal Ops)",
+  "Severity": "Medium",
+  "Equipment": "the air handler feeding Level 3 West"
+ },
+ "header_chunk": "DOC-IR-0043#c0",
+ "chunks": [
+  "DOC-IR-0043#c0",
+  "DOC-IR-0043#c1"
+ ],
+ "title": "Stuck OA damper causing stale air at Retail 3S-A",
+ "summary": "Staff in Retail 3S-A reported stale air, and air handler #6 was found with its economiser not modulating because the outdoor air damper was stuck at about 25% open, so the actuator was replaced.",
+ "asset_mentions": [
+  {
+   "text": "the air handler feeding Level 3 West",
+   "chunk_id": "DOC-IR-0043#c0",
+   "role": "affected",
+   "confidence": 1.0,
+   "from": "header",
+   "span_start": 183,
+   "span_end": 219,
+   "span_match": 1.0
+  },
+  {
+   "text": "air handler #6",
+   "chunk_id": "DOC-IR-0043#c0",
+   "role": "affected",
+   "confidence": 0.95,
+   "span_start": 374,
+   "span_end": 388,
+   "span_match": 1.0
+  },
+  {
+   "text": "OA damper",
+   "chunk_id": "DOC-IR-0043#c1",
+   "role": "affected",
+   "confidence": 0.85,
+   "span_start": 98,
+   "span_end": 107,
+   "span_match": 1.0
+  },
+  {
+   "text": "The outdoor air damper",
+   "chunk_id": "DOC-IR-0043#c1",
+   "role": "affected",
+   "confidence": 0.8,
+   "span_start": 499,
+   "span_end": 521,
+   "span_match": 1.0
+  }
+ ],
+ "symptoms": [
+  {
+   "symptom_id": "SYM-CO2",
+   "text": "the space felt stale, as if little fresh air was coming in",
+   "chunk_id": "DOC-IR-0043#c0",
+   "confidence": 0.85,
+   "span_start": 304,
+   "span_end": 362,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-ECON",
+   "text": "the economiser was not behaving as expected",
+   "chunk_id": "DOC-IR-0043#c0",
+   "confidence": 0.9,
+   "span_start": 399,
+   "span_end": 442,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-SENSOR",
+   "text": "the readings did not match what the space was doing",
+   "chunk_id": "DOC-IR-0043#c0",
+   "confidence": 0.4,
+   "span_start": 508,
+   "span_end": 559,
+   "span_match": 1.0
+  }
+ ],
+ "root_cause": {
+  "status": "stated",
+  "failure_mode_id": "FM-OAD-STUCK",
+  "text": "The outdoor air damper was stuck at about 25% open, which restricted fresh air and upset economiser operation.",
+  "chunk_id": "DOC-IR-0043#c1",
+  "confidence": 0.95,
+  "span_start": 499,
+  "span_end": 609,
+  "span_match": 1.0
+ },
+ "wo_references": [],
+ "actions": [
+  {
+   "text": "Acknowledged the alarm and recorded damper command and feedback.",
+   "chunk_id": "DOC-IR-0043#c1",
+   "span_start": 19,
+   "span_end": 83,
+   "span_match": 1.0
+  },
+  {
+   "text": "Stroked the OA damper 0-100% from the BMS and observed the feedback.",
+   "chunk_id": "DOC-IR-0043#c1",
+   "span_start": 86,
+   "span_end": 154,
+   "span_match": 1.0
+  },
+  {
+   "text": "Inspected actuator, linkage and blades; freed and lubricated the linkage where possible.",
+   "chunk_id": "DOC-IR-0043#c1",
+   "span_start": 157,
+   "span_end": 245,
+   "span_match": 1.0
+  },
+  {
+   "text": "Replaced the actuator because it did not respond to a direct signal.",
+   "chunk_id": "DOC-IR-0043#c1",
+   "span_start": 248,
+   "span_end": 316,
+   "span_match": 1.0
+  },
+  {
+   "text": "Verified minimum outdoor airflow with a flow hood measurement and CO2 below 1000 ppm in served zones after repair.",
+   "chunk_id": "DOC-IR-0043#c1",
+   "span_start": 319,
+   "span_end": 433,
+   "span_match": 1.0
+  },
+  {
+   "text": "Raised a CM work order and closed the incident.",
+   "chunk_id": "DOC-IR-0043#c1",
+   "span_start": 436,
+   "span_end": 483,
+   "span_match": 1.0
+  }
+ ]
+}

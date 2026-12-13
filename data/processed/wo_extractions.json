@@ -1,0 +1,3481 @@
+[
+ {
+  "wo_id": "WO-10001",
+  "actions": [
+   "replace"
+  ],
+  "component": "filter",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.97,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10002",
+  "actions": [
+   "replace"
+  ],
+  "component": "filter",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.97,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10003",
+  "actions": [
+   "replace"
+  ],
+  "component": "filter",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10004",
+  "actions": [
+   "replace"
+  ],
+  "component": "supply fan belt",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10005",
+  "actions": [
+   "replace"
+  ],
+  "component": "pre filter and bag filter",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.97,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10006",
+  "actions": [
+   "calibrate"
+  ],
+  "component": "supply air temperature sensor",
+  "symptom_ids": [
+   "SYM-SENSOR"
+  ],
+  "failure_mode_hint": "FM-SAT-BIAS",
+  "confidence": 0.85,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10007",
+  "actions": [
+   "replace"
+  ],
+  "component": "filter",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10008",
+  "actions": [
+   "replace"
+  ],
+  "component": "filter",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.97,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10009",
+  "actions": [
+   "inspect"
+  ],
+  "component": "supply fan belt",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10010",
+  "actions": [
+   "inspect"
+  ],
+  "component": "air handling unit",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.97,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10011",
+  "actions": [
+   "inspect"
+  ],
+  "component": "air handling unit",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.93,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10012",
+  "actions": [
+   "inspect"
+  ],
+  "component": "air handling unit",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.97,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10013",
+  "actions": [
+   "inspect"
+  ],
+  "component": "drain pan",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10014",
+  "actions": [
+   "inspect"
+  ],
+  "component": "air handling unit",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.93,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10015",
+  "actions": [
+   "test",
+   "inspect"
+  ],
+  "component": "cooling and heating coil valves and actuators",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10016",
+  "actions": [
+   "inspect",
+   "test"
+  ],
+  "component": "outdoor air temperature sensor",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.8,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10017",
+  "actions": [
+   "investigate",
+   "inspect"
+  ],
+  "component": "outdoor air damper",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.85,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10018",
+  "actions": [
+   "test"
+  ],
+  "component": "dampers",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.93,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10019",
+  "actions": [
+   "replace"
+  ],
+  "component": "cooling coil valve seat",
+  "symptom_ids": [],
+  "failure_mode_hint": "FM-CCV-LEAK",
+  "confidence": 0.92,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10020",
+  "actions": [
+   "test"
+  ],
+  "component": "cooling coil valve actuator",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.93,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10021",
+  "actions": [
+   "investigate"
+  ],
+  "component": "air handling unit",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.85,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10022",
+  "actions": [
+   "inspect",
+   "lubricate"
+  ],
+  "component": "outdoor air damper actuator and linkage",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.92,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10023",
+  "actions": [
+   "test"
+  ],
+  "component": "dampers",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.93,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10024",
+  "actions": [
+   "repair",
+   "test"
+  ],
+  "component": "heating coil valve",
+  "symptom_ids": [],
+  "failure_mode_hint": "FM-HCV-STUCK",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10025",
+  "actions": [
+   "replace"
+  ],
+  "component": "cooling coil valve actuator",
+  "symptom_ids": [],
+  "failure_mode_hint": "FM-CCV-STUCK",
+  "confidence": 0.85,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10026",
+  "actions": [
+   "inspect",
+   "adjust"
+  ],
+  "component": "outdoor air temperature sensor",
+  "symptom_ids": [
+   "SYM-SENSOR"
+  ],
+  "failure_mode_hint": "FM-OAT-BIAS",
+  "confidence": 0.85,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10027",
+  "actions": [
+   "inspect",
+   "lubricate"
+  ],
+  "component": "outdoor air damper actuator and linkage",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.92,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10028",
+  "actions": [
+   "inspect",
+   "adjust"
+  ],
+  "component": "outdoor air and return air damper linkage",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.92,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10029",
+  "actions": [
+   "inspect",
+   "adjust"
+  ],
+  "component": "outdoor air and return air damper linkage",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.92,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10030",
+  "actions": [
+   "replace"
+  ],
+  "component": "outdoor air temperature sensor",
+  "symptom_ids": [
+   "SYM-SENSOR"
+  ],
+  "failure_mode_hint": "FM-OAT-BIAS",
+  "confidence": 0.82,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10031",
+  "actions": [
+   "replace"
+  ],
+  "component": "filter",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10032",
+  "actions": [
+   "inspect"
+  ],
+  "component": "air handling unit",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.93,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10033",
+  "actions": [
+   "repair",
+   "test"
+  ],
+  "component": "cooling coil valve",
+  "symptom_ids": [],
+  "failure_mode_hint": "FM-CCV-STUCK",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10034",
+  "actions": [
+   "inspect"
+  ],
+  "component": "air handling unit",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.97,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10035",
+  "actions": [
+   "replace"
+  ],
+  "component": "VAV damper actuator",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.88,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10036",
+  "actions": [
+   "replace"
+  ],
+  "component": "filter",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10037",
+  "actions": [
+   "replace"
+  ],
+  "component": "filter",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.97,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10038",
+  "actions": [
+   "inspect"
+  ],
+  "component": "air handling unit",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.97,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10039",
+  "actions": [
+   "replace"
+  ],
+  "component": "supply fan belt",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10040",
+  "actions": [
+   "replace"
+  ],
+  "component": "filter",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.97,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10041",
+  "actions": [
+   "replace"
+  ],
+  "component": "filter",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10042",
+  "actions": [
+   "inspect"
+  ],
+  "component": "supply fan",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10043",
+  "actions": [
+   "inspect",
+   "test"
+  ],
+  "component": "fan belt",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10044",
+  "actions": [
+   "inspect"
+  ],
+  "component": "air handling unit",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10045",
+  "actions": [
+   "replace"
+  ],
+  "component": "filter",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10046",
+  "actions": [
+   "investigate"
+  ],
+  "component": "air handling unit",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.8,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10047",
+  "actions": [
+   "inspect",
+   "adjust"
+  ],
+  "component": "OA/RA damper linkage",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.85,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10048",
+  "actions": [
+   "replace"
+  ],
+  "component": "OA damper actuator",
+  "symptom_ids": [],
+  "failure_mode_hint": "FM-OAD-STUCK",
+  "confidence": 0.92,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10049",
+  "actions": [
+   "clean"
+  ],
+  "component": "cooling coil and drain pan",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10050",
+  "actions": [
+   "clean"
+  ],
+  "component": "cooling coil and drain pan",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10051",
+  "actions": [
+   "clean"
+  ],
+  "component": "cooling coil and drain pan",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10052",
+  "actions": [
+   "clean"
+  ],
+  "component": "cooling coil fins",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10053",
+  "actions": [
+   "clean"
+  ],
+  "component": "cooling coil fins",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10054",
+  "actions": [
+   "clean"
+  ],
+  "component": "cooling coil fins",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10055",
+  "actions": [
+   "inspect",
+   "adjust"
+  ],
+  "component": "chilled water valve actuator",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.85,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10056",
+  "actions": [
+   "repair",
+   "test"
+  ],
+  "component": "cooling coil valve",
+  "symptom_ids": [],
+  "failure_mode_hint": "FM-CCV-STUCK",
+  "confidence": 0.93,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10057",
+  "actions": [
+   "inspect",
+   "test"
+  ],
+  "component": "outdoor air temperature sensor",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10058",
+  "actions": [
+   "inspect"
+  ],
+  "component": "air handling unit",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10059",
+  "actions": [
+   "calibrate"
+  ],
+  "component": "supply and outdoor air temperature sensors",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10060",
+  "actions": [
+   "inspect",
+   "lubricate"
+  ],
+  "component": "OA damper actuator linkage",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10061",
+  "actions": [
+   "calibrate"
+  ],
+  "component": "supply and outdoor air temperature sensors",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10062",
+  "actions": [
+   "calibrate"
+  ],
+  "component": "supply air temperature sensor",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.85,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10063",
+  "actions": [
+   "replace"
+  ],
+  "component": "cooling coil valve seat",
+  "symptom_ids": [
+   "SYM-ENERGY"
+  ],
+  "failure_mode_hint": "FM-CCV-LEAK",
+  "confidence": 0.93,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10064",
+  "actions": [
+   "inspect"
+  ],
+  "component": "supply fan",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10065",
+  "actions": [
+   "inspect"
+  ],
+  "component": "drain pan",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10066",
+  "actions": [
+   "replace",
+   "calibrate"
+  ],
+  "component": "outdoor air temperature sensor",
+  "symptom_ids": [
+   "SYM-SENSOR"
+  ],
+  "failure_mode_hint": "FM-OAT-BIAS",
+  "confidence": 0.8,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10067",
+  "actions": [
+   "inspect",
+   "investigate"
+  ],
+  "component": "air handling unit",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10068",
+  "actions": [
+   "inspect"
+  ],
+  "component": "drain pan",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10069",
+  "actions": [
+   "inspect",
+   "test"
+  ],
+  "component": "outdoor air temperature sensor",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10070",
+  "actions": [
+   "inspect"
+  ],
+  "component": "supply fan",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10071",
+  "actions": [
+   "inspect"
+  ],
+  "component": "drain pan",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10072",
+  "actions": [
+   "calibrate"
+  ],
+  "component": "supply and outdoor air temperature sensors",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10073",
+  "actions": [
+   "replace"
+  ],
+  "component": "filter",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10074",
+  "actions": [
+   "replace",
+   "test"
+  ],
+  "component": "OA damper actuator",
+  "symptom_ids": [],
+  "failure_mode_hint": "FM-OAD-STUCK",
+  "confidence": 0.75,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10075",
+  "actions": [
+   "replace"
+  ],
+  "component": "filter",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.85,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10076",
+  "actions": [
+   "replace"
+  ],
+  "component": "pre filter and bag filter",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10077",
+  "actions": [
+   "replace",
+   "test"
+  ],
+  "component": "OA damper actuator",
+  "symptom_ids": [],
+  "failure_mode_hint": "FM-OAD-STUCK",
+  "confidence": 0.75,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10078",
+  "actions": [
+   "replace"
+  ],
+  "component": "filter",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10079",
+  "actions": [
+   "replace"
+  ],
+  "component": "pre filter and bag filter",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10080",
+  "actions": [
+   "replace"
+  ],
+  "component": "filter",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10081",
+  "actions": [
+   "repair",
+   "lubricate"
+  ],
+  "component": "OA damper linkage",
+  "symptom_ids": [],
+  "failure_mode_hint": "FM-OAD-STUCK",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10082",
+  "actions": [
+   "replace"
+  ],
+  "component": "filter",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10083",
+  "actions": [
+   "calibrate"
+  ],
+  "component": "supply air temperature sensor",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.8,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10084",
+  "actions": [
+   "inspect"
+  ],
+  "component": "drain pan",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10085",
+  "actions": [
+   "calibrate",
+   "adjust"
+  ],
+  "component": "supply air temperature sensor",
+  "symptom_ids": [],
+  "failure_mode_hint": "FM-SAT-BIAS",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10086",
+  "actions": [
+   "inspect"
+  ],
+  "component": "drain pan",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10087",
+  "actions": [
+   "replace"
+  ],
+  "component": "cooling coil valve",
+  "symptom_ids": [],
+  "failure_mode_hint": "FM-CCV-LEAK",
+  "confidence": 0.93,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10088",
+  "actions": [
+   "inspect"
+  ],
+  "component": "drain pan",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10089",
+  "actions": [
+   "inspect"
+  ],
+  "component": "drain pan",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10090",
+  "actions": [
+   "inspect"
+  ],
+  "component": "supply fan",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10091",
+  "actions": [
+   "repair",
+   "lubricate"
+  ],
+  "component": "OA damper linkage",
+  "symptom_ids": [],
+  "failure_mode_hint": "FM-OAD-STUCK",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10092",
+  "actions": [
+   "inspect"
+  ],
+  "component": "drain pan",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10093",
+  "actions": [
+   "test"
+  ],
+  "component": "dampers",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10094",
+  "actions": [
+   "inspect",
+   "adjust"
+  ],
+  "component": "OA/RA dampers linkage",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.85,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10095",
+  "actions": [
+   "reset"
+  ],
+  "component": "return fan VFD",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10096",
+  "actions": [
+   "test",
+   "inspect"
+  ],
+  "component": "cooling and heating coil valves and actuators",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10097",
+  "actions": [
+   "test"
+  ],
+  "component": "dampers",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10098",
+  "actions": [
+   "inspect",
+   "adjust"
+  ],
+  "component": "OA/RA dampers linkage",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.85,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10099",
+  "actions": [
+   "replace"
+  ],
+  "component": "cooling coil valve",
+  "symptom_ids": [],
+  "failure_mode_hint": "FM-CCV-LEAK",
+  "confidence": 0.93,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10100",
+  "actions": [
+   "calibrate",
+   "adjust"
+  ],
+  "component": "supply air temperature sensor",
+  "symptom_ids": [],
+  "failure_mode_hint": "FM-SAT-BIAS",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10101",
+  "actions": [
+   "test"
+  ],
+  "component": "dampers",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10102",
+  "actions": [
+   "inspect",
+   "adjust"
+  ],
+  "component": "OA/RA dampers linkage",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.85,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10103",
+  "actions": [
+   "inspect"
+  ],
+  "component": "air handling unit",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10104",
+  "actions": [
+   "inspect",
+   "investigate"
+  ],
+  "component": "air handling unit",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10105",
+  "actions": [
+   "replace"
+  ],
+  "component": "filter",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10106",
+  "actions": [
+   "replace"
+  ],
+  "component": "pre filter and bag filter",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10107",
+  "actions": [
+   "repair",
+   "lubricate"
+  ],
+  "component": "OA damper linkage",
+  "symptom_ids": [],
+  "failure_mode_hint": "FM-OAD-STUCK",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10108",
+  "actions": [
+   "replace"
+  ],
+  "component": "pre filter and bag filter",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10109",
+  "actions": [
+   "inspect"
+  ],
+  "component": "belt",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10110",
+  "actions": [
+   "inspect"
+  ],
+  "component": "belt",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10111",
+  "actions": [
+   "inspect"
+  ],
+  "component": "chiller",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10112",
+  "actions": [
+   "inspect"
+  ],
+  "component": "air handling unit",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10113",
+  "actions": [
+   "replace"
+  ],
+  "component": "filter",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10114",
+  "actions": [
+   "replace"
+  ],
+  "component": "filter",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10115",
+  "actions": [
+   "replace"
+  ],
+  "component": "pre filter and bag filter",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10116",
+  "actions": [
+   "inspect"
+  ],
+  "component": "drain pan",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10117",
+  "actions": [
+   "inspect"
+  ],
+  "component": "air handling unit",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10118",
+  "actions": [
+   "replace"
+  ],
+  "component": "cooling coil valve seat",
+  "symptom_ids": [],
+  "failure_mode_hint": "FM-CCV-LEAK",
+  "confidence": 0.92,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10119",
+  "actions": [
+   "clean"
+  ],
+  "component": "cooling and heating coils",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10120",
+  "actions": [
+   "clean"
+  ],
+  "component": "cooling coil fins",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10121",
+  "actions": [
+   "clean"
+  ],
+  "component": "cooling and heating coils",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10122",
+  "actions": [
+   "clean"
+  ],
+  "component": "cooling coil and drain pan",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10123",
+  "actions": [
+   "inspect",
+   "test"
+  ],
+  "component": "heating coil valve actuator",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10124",
+  "actions": [
+   "clean"
+  ],
+  "component": "cooling and heating coils",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10125",
+  "actions": [
+   "clean"
+  ],
+  "component": "cooling coil fins",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10126",
+  "actions": [
+   "replace"
+  ],
+  "component": "heating coil valve seat",
+  "symptom_ids": [],
+  "failure_mode_hint": "FM-HCV-LEAK",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10127",
+  "actions": [
+   "replace",
+   "calibrate"
+  ],
+  "component": "outdoor air temperature sensor",
+  "symptom_ids": [],
+  "failure_mode_hint": "FM-OAT-BIAS",
+  "confidence": 0.7,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10128",
+  "actions": [
+   "replace"
+  ],
+  "component": "heating coil valve",
+  "symptom_ids": [],
+  "failure_mode_hint": "FM-HCV-LEAK",
+  "confidence": 0.85,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10129",
+  "actions": [
+   "inspect"
+  ],
+  "component": "drain pan",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10130",
+  "actions": [
+   "inspect"
+  ],
+  "component": "air handling unit",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10131",
+  "actions": [
+   "calibrate"
+  ],
+  "component": "supply air temperature sensor",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.8,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10132",
+  "actions": [
+   "inspect"
+  ],
+  "component": "fan belt",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10133",
+  "actions": [
+   "inspect"
+  ],
+  "component": "supply fan",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10134",
+  "actions": [
+   "replace"
+  ],
+  "component": "cooling coil valve actuator",
+  "symptom_ids": [],
+  "failure_mode_hint": "FM-CCV-STUCK",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10135",
+  "actions": [
+   "investigate"
+  ],
+  "component": "air handling unit",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10136",
+  "actions": [
+   "inspect"
+  ],
+  "component": "fan belt",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10137",
+  "actions": [
+   "inspect"
+  ],
+  "component": "chiller",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10138",
+  "actions": [
+   "inspect"
+  ],
+  "component": "boiler plant",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10139",
+  "actions": [
+   "inspect"
+  ],
+  "component": "drain pan",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10140",
+  "actions": [
+   "inspect",
+   "adjust"
+  ],
+  "component": "cooling coil valve actuator",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.6,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10141",
+  "actions": [
+   "inspect"
+  ],
+  "component": "chiller",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10142",
+  "actions": [
+   "repair"
+  ],
+  "component": "heating coil valve",
+  "symptom_ids": [],
+  "failure_mode_hint": "FM-HCV-LEAK",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10143",
+  "actions": [
+   "replace"
+  ],
+  "component": "filter",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.97,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10144",
+  "actions": [
+   "replace"
+  ],
+  "component": "filter",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.97,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10145",
+  "actions": [
+   "replace"
+  ],
+  "component": "filter",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.97,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10146",
+  "actions": [
+   "replace",
+   "inspect"
+  ],
+  "component": "filter",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10147",
+  "actions": [
+   "replace"
+  ],
+  "component": "filter",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.97,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10148",
+  "actions": [
+   "replace",
+   "inspect"
+  ],
+  "component": "filter",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10149",
+  "actions": [
+   "repair"
+  ],
+  "component": "VAV reheat valve",
+  "symptom_ids": [],
+  "failure_mode_hint": "FM-HCV-STUCK",
+  "confidence": 0.8,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10150",
+  "actions": [
+   "replace"
+  ],
+  "component": "filter",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10151",
+  "actions": [
+   "inspect"
+  ],
+  "component": "fan belt",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10152",
+  "actions": [
+   "replace",
+   "calibrate"
+  ],
+  "component": "outdoor air temperature sensor",
+  "symptom_ids": [],
+  "failure_mode_hint": "FM-OAT-BIAS",
+  "confidence": 0.7,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10153",
+  "actions": [
+   "inspect"
+  ],
+  "component": "drain pan",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10154",
+  "actions": [
+   "replace"
+  ],
+  "component": "cooling coil valve actuator",
+  "symptom_ids": [],
+  "failure_mode_hint": "FM-CCV-STUCK",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10155",
+  "actions": [
+   "inspect"
+  ],
+  "component": "supply fan",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10156",
+  "actions": [
+   "inspect"
+  ],
+  "component": "drain pan",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10157",
+  "actions": [
+   "replace",
+   "test"
+  ],
+  "component": "OA damper actuator",
+  "symptom_ids": [],
+  "failure_mode_hint": "FM-OAD-STUCK",
+  "confidence": 0.8,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10158",
+  "actions": [
+   "inspect"
+  ],
+  "component": "supply fan",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10159",
+  "actions": [
+   "inspect"
+  ],
+  "component": "air handling unit",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10160",
+  "actions": [
+   "inspect",
+   "adjust"
+  ],
+  "component": "OA/RA damper linkage",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.85,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10161",
+  "actions": [
+   "reset"
+  ],
+  "component": "return fan VFD",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10162",
+  "actions": [
+   "inspect",
+   "adjust"
+  ],
+  "component": "OA/RA dampers and linkage",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.85,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10163",
+  "actions": [
+   "lubricate"
+  ],
+  "component": "supply fan bearing",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10164",
+  "actions": [
+   "inspect",
+   "test"
+  ],
+  "component": "dampers",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10165",
+  "actions": [
+   "replace"
+  ],
+  "component": "heating coil valve actuator",
+  "symptom_ids": [],
+  "failure_mode_hint": "FM-HCV-STUCK",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10166",
+  "actions": [
+   "inspect",
+   "test"
+  ],
+  "component": "dampers",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10167",
+  "actions": [
+   "inspect",
+   "lubricate"
+  ],
+  "component": "OA damper actuator and linkage",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.8,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10168",
+  "actions": [
+   "inspect",
+   "test"
+  ],
+  "component": "dampers",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10169",
+  "actions": [
+   "replace"
+  ],
+  "component": "cooling coil valve actuator",
+  "symptom_ids": [],
+  "failure_mode_hint": "FM-CCV-STUCK",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10170",
+  "actions": [
+   "inspect",
+   "adjust"
+  ],
+  "component": "cooling coil valve actuator",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.8,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10171",
+  "actions": [
+   "replace"
+  ],
+  "component": "pre filter and bag filter",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10172",
+  "actions": [
+   "inspect"
+  ],
+  "component": "air handling unit drain pan",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10173",
+  "actions": [
+   "replace"
+  ],
+  "component": "filter",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10174",
+  "actions": [
+   "inspect"
+  ],
+  "component": "air handling unit",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10175",
+  "actions": [
+   "replace"
+  ],
+  "component": "VAV damper actuator",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.85,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10176",
+  "actions": [
+   "inspect",
+   "adjust"
+  ],
+  "component": "cooling coil valve actuator",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.8,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10177",
+  "actions": [
+   "replace"
+  ],
+  "component": "pre filter and bag filter",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10178",
+  "actions": [
+   "replace"
+  ],
+  "component": "filter",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10179",
+  "actions": [
+   "replace"
+  ],
+  "component": "pre filter and bag filter",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10180",
+  "actions": [
+   "inspect"
+  ],
+  "component": "air handling unit drain pan",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10181",
+  "actions": [
+   "inspect"
+  ],
+  "component": "supply fan",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.85,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10182",
+  "actions": [
+   "inspect"
+  ],
+  "component": "supply fan",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.85,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10183",
+  "actions": [
+   "replace"
+  ],
+  "component": "VAV damper actuator",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.85,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10184",
+  "actions": [
+   "inspect"
+  ],
+  "component": "fan belt",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10185",
+  "actions": [
+   "repair",
+   "lubricate"
+  ],
+  "component": "OA damper linkage",
+  "symptom_ids": [],
+  "failure_mode_hint": "FM-OAD-STUCK",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10186",
+  "actions": [
+   "replace"
+  ],
+  "component": "cooling coil valve actuator",
+  "symptom_ids": [],
+  "failure_mode_hint": "FM-CCV-STUCK",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10187",
+  "actions": [
+   "inspect"
+  ],
+  "component": "air handling unit drain pan",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10188",
+  "actions": [
+   "replace",
+   "test"
+  ],
+  "component": "filter",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10189",
+  "actions": [
+   "inspect",
+   "clean"
+  ],
+  "component": "boiler burner",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10190",
+  "actions": [
+   "replace",
+   "test"
+  ],
+  "component": "OA damper actuator",
+  "symptom_ids": [],
+  "failure_mode_hint": "FM-OAD-STUCK",
+  "confidence": 0.8,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10191",
+  "actions": [
+   "replace"
+  ],
+  "component": "filter",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10192",
+  "actions": [
+   "clean"
+  ],
+  "component": "cooling and heating coils",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10193",
+  "actions": [
+   "inspect"
+  ],
+  "component": "chiller",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10194",
+  "actions": [
+   "clean"
+  ],
+  "component": "cooling coil fins",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10195",
+  "actions": [
+   "inspect"
+  ],
+  "component": "boiler plant",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10196",
+  "actions": [
+   "clean"
+  ],
+  "component": "cooling and heating coils",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10197",
+  "actions": [
+   "clean"
+  ],
+  "component": "cooling coil and drain pan",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10198",
+  "actions": [
+   "clean"
+  ],
+  "component": "cooling and heating coils",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10199",
+  "actions": [
+   "clean"
+  ],
+  "component": "cooling coil fins",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10200",
+  "actions": [
+   "inspect",
+   "calibrate"
+  ],
+  "component": "outdoor air temperature sensor",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.8,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10201",
+  "actions": [
+   "inspect",
+   "adjust"
+  ],
+  "component": "cooling coil valve actuator",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.8,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10202",
+  "actions": [
+   "inspect"
+  ],
+  "component": "air handling unit",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10203",
+  "actions": [
+   "inspect"
+  ],
+  "component": "air handling unit",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10204",
+  "actions": [
+   "reset"
+  ],
+  "component": "return fan VFD",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10205",
+  "actions": [
+   "inspect",
+   "adjust"
+  ],
+  "component": "cooling coil valve actuator",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.8,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10206",
+  "actions": [
+   "inspect",
+   "test"
+  ],
+  "component": "outdoor air temperature sensor",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.85,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10207",
+  "actions": [
+   "inspect",
+   "test"
+  ],
+  "component": "outdoor air temperature sensor",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.85,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10208",
+  "actions": [
+   "repair"
+  ],
+  "component": "cooling coil valve",
+  "symptom_ids": [],
+  "failure_mode_hint": "FM-CCV-LEAK",
+  "confidence": 0.85,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10209",
+  "actions": [
+   "replace"
+  ],
+  "component": "outdoor air temperature sensor",
+  "symptom_ids": [
+   "SYM-SENSOR"
+  ],
+  "failure_mode_hint": "FM-OAT-BIAS",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10210",
+  "actions": [
+   "repair"
+  ],
+  "component": "cooling coil valve",
+  "symptom_ids": [],
+  "failure_mode_hint": "FM-CCV-LEAK",
+  "confidence": 0.85,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10211",
+  "actions": [
+   "calibrate",
+   "test"
+  ],
+  "component": "supply and outdoor air temperature sensors",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10212",
+  "actions": [
+   "inspect",
+   "test"
+  ],
+  "component": "outdoor air temperature sensor",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.8,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10213",
+  "actions": [
+   "calibrate"
+  ],
+  "component": "supply air temperature sensor",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.85,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10214",
+  "actions": [
+   "inspect"
+  ],
+  "component": "air handling unit",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10215",
+  "actions": [
+   "repair",
+   "test"
+  ],
+  "component": "cooling coil valve",
+  "symptom_ids": [],
+  "failure_mode_hint": "FM-CCV-STUCK",
+  "confidence": 0.92,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10216",
+  "actions": [
+   "inspect",
+   "test"
+  ],
+  "component": "outdoor air temperature sensor",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.85,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10217",
+  "actions": [
+   "replace"
+  ],
+  "component": "filter",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10218",
+  "actions": [
+   "inspect"
+  ],
+  "component": "air handling unit",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10219",
+  "actions": [
+   "inspect"
+  ],
+  "component": "air handling unit",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10220",
+  "actions": [
+   "inspect"
+  ],
+  "component": "air handling unit",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10221",
+  "actions": [
+   "replace"
+  ],
+  "component": "cooling coil valve actuator",
+  "symptom_ids": [],
+  "failure_mode_hint": "FM-CCV-STUCK",
+  "confidence": 0.88,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10222",
+  "actions": [
+   "replace"
+  ],
+  "component": "filter",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10223",
+  "actions": [
+   "replace"
+  ],
+  "component": "VAV damper actuator",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.8,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10224",
+  "actions": [
+   "replace",
+   "test"
+  ],
+  "component": "filter",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10225",
+  "actions": [
+   "replace"
+  ],
+  "component": "VAV damper actuator",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.8,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10226",
+  "actions": [
+   "replace"
+  ],
+  "component": "pre filter and bag filter",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10227",
+  "actions": [
+   "replace"
+  ],
+  "component": "filter",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10228",
+  "actions": [
+   "inspect",
+   "adjust"
+  ],
+  "component": "outdoor air temperature sensor",
+  "symptom_ids": [
+   "SYM-SENSOR"
+  ],
+  "failure_mode_hint": "FM-OAT-BIAS",
+  "confidence": 0.8,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10229",
+  "actions": [
+   "replace"
+  ],
+  "component": "pre filter and bag filter",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10230",
+  "actions": [
+   "replace",
+   "inspect"
+  ],
+  "component": "filter",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10231",
+  "actions": [
+   "replace"
+  ],
+  "component": "chilled water coil valve",
+  "symptom_ids": [],
+  "failure_mode_hint": "FM-CCV-LEAK",
+  "confidence": 0.92,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10232",
+  "actions": [
+   "inspect"
+  ],
+  "component": "drain pan",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10233",
+  "actions": [
+   "inspect"
+  ],
+  "component": "air handling unit",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10234",
+  "actions": [
+   "inspect"
+  ],
+  "component": "air handling unit",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10235",
+  "actions": [
+   "inspect"
+  ],
+  "component": "air handling unit",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10236",
+  "actions": [
+   "repair"
+  ],
+  "component": "cooling coil valve",
+  "symptom_ids": [],
+  "failure_mode_hint": "FM-CCV-LEAK",
+  "confidence": 0.85,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10237",
+  "actions": [
+   "inspect"
+  ],
+  "component": "drain pan",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10238",
+  "actions": [
+   "inspect"
+  ],
+  "component": "drain pan",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10239",
+  "actions": [
+   "inspect",
+   "test"
+  ],
+  "component": "outdoor air temperature sensor",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.85,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10240",
+  "actions": [
+   "inspect",
+   "adjust"
+  ],
+  "component": "outdoor air temperature sensor",
+  "symptom_ids": [
+   "SYM-SENSOR"
+  ],
+  "failure_mode_hint": "FM-OAT-BIAS",
+  "confidence": 0.8,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10241",
+  "actions": [
+   "inspect",
+   "lubricate"
+  ],
+  "component": "OA damper actuator and linkage",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10242",
+  "actions": [
+   "inspect",
+   "adjust"
+  ],
+  "component": "OA/RA damper linkage",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10243",
+  "actions": [
+   "inspect",
+   "adjust"
+  ],
+  "component": "OA/RA damper linkage",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10244",
+  "actions": [
+   "inspect",
+   "lubricate"
+  ],
+  "component": "OA damper actuator and linkage",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10245",
+  "actions": [
+   "test"
+  ],
+  "component": "dampers",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10246",
+  "actions": [
+   "test"
+  ],
+  "component": "dampers",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10247",
+  "actions": [
+   "calibrate"
+  ],
+  "component": "supply air and outdoor air temperature sensors",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10248",
+  "actions": [
+   "investigate"
+  ],
+  "component": "AHU cooling coil",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10249",
+  "actions": [
+   "replace"
+  ],
+  "component": "supply air temperature sensor",
+  "symptom_ids": [
+   "SYM-SENSOR"
+  ],
+  "failure_mode_hint": "FM-SAT-BIAS",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10250",
+  "actions": [
+   "replace",
+   "test"
+  ],
+  "component": "filter",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10251",
+  "actions": [
+   "inspect"
+  ],
+  "component": "belt",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10252",
+  "actions": [
+   "replace"
+  ],
+  "component": "filter",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10253",
+  "actions": [
+   "inspect",
+   "adjust"
+  ],
+  "component": "OA/RA damper linkage",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10254",
+  "actions": [
+   "inspect"
+  ],
+  "component": "AHU",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10255",
+  "actions": [
+   "inspect"
+  ],
+  "component": "AHU",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10256",
+  "actions": [
+   "replace"
+  ],
+  "component": "OA damper actuator",
+  "symptom_ids": [],
+  "failure_mode_hint": "FM-OAD-STUCK",
+  "confidence": 0.93,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10257",
+  "actions": [
+   "replace",
+   "test"
+  ],
+  "component": "filter",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10258",
+  "actions": [
+   "inspect"
+  ],
+  "component": "AHU",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10259",
+  "actions": [
+   "replace"
+  ],
+  "component": "pre filter and bag filter",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10260",
+  "actions": [
+   "inspect"
+  ],
+  "component": "supply fan",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.85,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10261",
+  "actions": [
+   "replace"
+  ],
+  "component": "pre filter and bag filter",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10262",
+  "actions": [
+   "inspect"
+  ],
+  "component": "belt",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10263",
+  "actions": [
+   "replace"
+  ],
+  "component": "filter",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10264",
+  "actions": [
+   "clean"
+  ],
+  "component": "cooling coil and heating coil",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10265",
+  "actions": [
+   "clean"
+  ],
+  "component": "cooling coil and drain pan",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10266",
+  "actions": [
+   "clean"
+  ],
+  "component": "cooling coil and drain pan",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10267",
+  "actions": [
+   "investigate"
+  ],
+  "component": "AHU heating coil",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10268",
+  "actions": [
+   "clean"
+  ],
+  "component": "cooling coil fins",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10269",
+  "actions": [
+   "clean"
+  ],
+  "component": "cooling coil and heating coil",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10270",
+  "actions": [
+   "clean"
+  ],
+  "component": "cooling coil fins",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10271",
+  "actions": [
+   "repair",
+   "test"
+  ],
+  "component": "heating coil valve",
+  "symptom_ids": [],
+  "failure_mode_hint": "FM-HCV-STUCK",
+  "confidence": 0.92,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10272",
+  "actions": [
+   "replace"
+  ],
+  "component": "supply air temperature sensor",
+  "symptom_ids": [
+   "SYM-SENSOR"
+  ],
+  "failure_mode_hint": "FM-SAT-BIAS",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10273",
+  "actions": [
+   "inspect"
+  ],
+  "component": "boiler",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10274",
+  "actions": [
+   "calibrate"
+  ],
+  "component": "supply air temperature sensor",
+  "symptom_ids": [
+   "SYM-SENSOR"
+  ],
+  "failure_mode_hint": "FM-SAT-BIAS",
+  "confidence": 0.88,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10275",
+  "actions": [
+   "inspect"
+  ],
+  "component": "supply fan",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.85,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10276",
+  "actions": [
+   "inspect"
+  ],
+  "component": "belt",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10277",
+  "actions": [
+   "test",
+   "inspect"
+  ],
+  "component": "cooling and heating coil valve actuators",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10278",
+  "actions": [
+   "inspect"
+  ],
+  "component": "supply fan",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.85,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10279",
+  "actions": [
+   "inspect"
+  ],
+  "component": "AHU",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10280",
+  "actions": [
+   "replace"
+  ],
+  "component": "heating coil valve",
+  "symptom_ids": [],
+  "failure_mode_hint": "FM-HCV-LEAK",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10281",
+  "actions": [
+   "inspect"
+  ],
+  "component": "air handling unit",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.95,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ },
+ {
+  "wo_id": "WO-10282",
+  "actions": [
+   "inspect"
+  ],
+  "component": "supply fan",
+  "symptom_ids": [],
+  "failure_mode_hint": "NONE",
+  "confidence": 0.9,
+  "prompt_version": "extract_wo.md@1",
+  "extractor": "llm:global.anthropic.claude-sonnet-5-5"
+ }
+]

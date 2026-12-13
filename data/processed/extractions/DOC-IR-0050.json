@@ -1,0 +1,155 @@
+{
+ "doc_id": "DOC-IR-0050",
+ "type": "incident_report",
+ "sha256": "d1377106086cf7fe51c47ab030f9176a307de30d1ad764efb9c533ee7396ba4e",
+ "prompt_version": "extract_incident.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Report No.": "IR-0050",
+  "Date/Time": "2026-06-30 16:15",
+  "Location": "Level 2 - West side",
+  "Reported by": "K. Lim (Terminal Ops)",
+  "Severity": "High",
+  "Equipment": "A.H.U. 4"
+ },
+ "header_chunk": "DOC-IR-0050#c0",
+ "chunks": [
+  "DOC-IR-0050#c0",
+  "DOC-IR-0050#c1",
+  "DOC-IR-0050#c2"
+ ],
+ "title": "AHU 4 Leaking Cooling Coil Valve Simultaneous Heating Cooling",
+ "summary": "Air handler #4 serving Lounge 2W delivered about 50\u00b0F supply air while heating was called for, with simultaneous heating and cooling caused by a leaking CHW valve that was isolated and repaired under WO-10231.",
+ "asset_mentions": [
+  {
+   "text": "A.H.U. 4",
+   "chunk_id": "DOC-IR-0050#c0",
+   "role": "affected",
+   "confidence": 1.0,
+   "from": "header",
+   "span_start": 190,
+   "span_end": 198,
+   "span_match": 1.0
+  },
+  {
+   "text": "air handler #4",
+   "chunk_id": "DOC-IR-0050#c0",
+   "role": "affected",
+   "confidence": 0.95,
+   "span_start": 293,
+   "span_end": 307,
+   "span_match": 1.0
+  },
+  {
+   "text": "cooling coil CHW valve",
+   "chunk_id": "DOC-IR-0050#c2",
+   "role": "affected",
+   "confidence": 0.8,
+   "span_start": 18,
+   "span_end": 40,
+   "span_match": 1.0
+  },
+  {
+   "text": "CHW valve",
+   "chunk_id": "DOC-IR-0050#c1",
+   "role": "affected",
+   "confidence": 0.7,
+   "span_start": 139,
+   "span_end": 148,
+   "span_match": 1.0
+  }
+ ],
+ "symptoms": [
+  {
+   "symptom_id": "SYM-SAT-LOW",
+   "text": "Supply air temp (SAT) pulled down to about 50\u00b0F even though space was calling for heat",
+   "chunk_id": "DOC-IR-0050#c0",
+   "confidence": 0.9,
+   "span_start": 309,
+   "span_end": 395,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-SIMUL",
+   "text": "the BMS flagged simultaneous heating and cooling",
+   "chunk_id": "DOC-IR-0050#c0",
+   "confidence": 0.95,
+   "span_start": 401,
+   "span_end": 449,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-ZONE-COLD",
+   "text": "Lounge 2W was getting uneven, cool air",
+   "chunk_id": "DOC-IR-0050#c0",
+   "confidence": 0.7,
+   "span_start": 499,
+   "span_end": 537,
+   "span_match": 1.0
+  }
+ ],
+ "root_cause": {
+  "status": "stated",
+  "failure_mode_id": "FM-CCV-LEAK",
+  "text": "The cooling coil CHW valve was leaking by, passing roughly 40%, so chilled water kept flowing through the coil even when the valve was commanded closed.",
+  "chunk_id": "DOC-IR-0050#c2",
+  "confidence": 0.97,
+  "span_start": 14,
+  "span_end": 166,
+  "span_match": 1.0
+ },
+ "wo_references": [
+  {
+   "wo_id": "WO-10231",
+   "text": "WO-10231",
+   "chunk_id": "DOC-IR-0050#c2",
+   "span_start": 203,
+   "span_end": 211,
+   "span_match": 1.0
+  }
+ ],
+ "actions": [
+  {
+   "text": "Acknowledged the alarm and recorded valve command, feedback and coil entering/leaving air temperatures.",
+   "chunk_id": "DOC-IR-0050#c1",
+   "span_start": 19,
+   "span_end": 122,
+   "span_match": 1.0
+  },
+  {
+   "text": "Commanded the CHW valve to 0% and measured the air temperature drop across the coil.",
+   "chunk_id": "DOC-IR-0050#c1",
+   "span_start": 125,
+   "span_end": 209,
+   "span_match": 1.0
+  },
+  {
+   "text": "Isolated the coil using the manual isolation valves since the drop exceeded 3\u00b0F with the valve closed.",
+   "chunk_id": "DOC-IR-0050#c1",
+   "span_start": 212,
+   "span_end": 314,
+   "span_match": 1.0
+  },
+  {
+   "text": "Inspected and rebuilt the valve seat or replaced the valve body.",
+   "chunk_id": "DOC-IR-0050#c1",
+   "span_start": 317,
+   "span_end": 381,
+   "span_match": 1.0
+  },
+  {
+   "text": "Restored the coil and confirmed no temperature drop at 0% command.",
+   "chunk_id": "DOC-IR-0050#c1",
+   "span_start": 384,
+   "span_end": 450,
+   "span_match": 1.0
+  },
+  {
+   "text": "Raised a CM work order and closed the incident.",
+   "chunk_id": "DOC-IR-0050#c1",
+   "span_start": 453,
+   "span_end": 500,
+   "span_match": 1.0
+  }
+ ]
+}

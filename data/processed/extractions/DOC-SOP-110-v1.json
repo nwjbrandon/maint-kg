@@ -1,0 +1,71 @@
+{
+ "doc_id": "DOC-SOP-110-v1",
+ "type": "sop",
+ "sha256": "a4b0bb7b9d237bbe730a5b84c2a5ba5acbd35130545229a7021d6b4a80479f3f",
+ "prompt_version": "extract_sop.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Document ID": "SOP-110",
+  "Version": "1",
+  "Effective date": "2024-06-01",
+  "Applicable equipment": "All air handling units at Terminal X (AHU-01 to AHU-06) and their components",
+  "Applies to fault": "General AHU operation (no specific fault)",
+  "Owner": "Facilities Engineering"
+ },
+ "header_chunk": "DOC-SOP-110-v1#c0",
+ "title": "SOP-110: AHU Alarm Triage (General)",
+ "steps": [
+  {
+   "n": 1,
+   "text": "Acknowledge the alarm in the BMS within 15 minutes.",
+   "chunk_id": "DOC-SOP-110-v1#c2",
+   "span_start": 19,
+   "span_end": 70
+  },
+  {
+   "n": 2,
+   "text": "Check the AHU status, mode and recent trends.",
+   "chunk_id": "DOC-SOP-110-v1#c2",
+   "span_start": 74,
+   "span_end": 119
+  },
+  {
+   "n": 3,
+   "text": "Walk the served zones and record occupant complaints.",
+   "chunk_id": "DOC-SOP-110-v1#c2",
+   "span_start": 123,
+   "span_end": 176
+  },
+  {
+   "n": 4,
+   "text": "Escalate to the relevant fault procedure if a component fault is identified.",
+   "chunk_id": "DOC-SOP-110-v1#c2",
+   "span_start": 180,
+   "span_end": 256
+  },
+  {
+   "n": 5,
+   "text": "If no fault is found, reset and monitor for 24 hours.",
+   "chunk_id": "DOC-SOP-110-v1#c2",
+   "span_start": 260,
+   "span_end": 313
+  },
+  {
+   "n": 6,
+   "text": "Record findings in the incident report.",
+   "chunk_id": "DOC-SOP-110-v1#c2",
+   "span_start": 317,
+   "span_end": 356
+  }
+ ],
+ "applies_to": {
+  "failure_mode_id": "NONE",
+  "confidence": 0.97,
+  "text": "**Applies to fault:** General AHU operation (no specific fault)",
+  "chunk_id": "DOC-SOP-110-v1#c0",
+  "span_start": 213,
+  "span_end": 276,
+  "span_match": 1.0
+ },
+ "applicable_equipment": "All air handling units at Terminal X (AHU-01 to AHU-06) and their components"
+}

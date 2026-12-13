@@ -1,0 +1,170 @@
+{
+ "doc_id": "DOC-IR-0041",
+ "type": "incident_report",
+ "sha256": "7e28300dd6018808f1f69e544ab5f73e7c57ee6f40899a0523c1d1d7ac81e337",
+ "prompt_version": "extract_incident.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Report No.": "IR-0041",
+  "Date/Time": "2026-03-19 16:59",
+  "Location": "South Corridor 1, L1 South",
+  "Reported by": "T. Ng (Facilities Night Shift)",
+  "Severity": "High",
+  "Equipment": "AHU2"
+ },
+ "header_chunk": "DOC-IR-0041#c0",
+ "chunks": [
+  "DOC-IR-0041#c0",
+  "DOC-IR-0041#c1"
+ ],
+ "title": "AHU2 OA Damper Stuck Open",
+ "summary": "AHU2 serving Level 1 South caused a too-warm zone and abnormal coil water use because its outside air damper linkage seized at about 75% open.",
+ "asset_mentions": [
+  {
+   "text": "AHU2",
+   "chunk_id": "DOC-IR-0041#c0",
+   "role": "affected",
+   "confidence": 1.0,
+   "from": "header",
+   "span_start": 206,
+   "span_end": 210,
+   "span_match": 1.0
+  },
+  {
+   "text": "AHU2",
+   "chunk_id": "DOC-IR-0041#c0",
+   "role": "affected",
+   "confidence": 0.95,
+   "span_start": 206,
+   "span_end": 210,
+   "span_match": 1.0
+  },
+  {
+   "text": "the cooling coil",
+   "chunk_id": "DOC-IR-0041#c0",
+   "role": "other",
+   "confidence": 0.6,
+   "span_start": 528,
+   "span_end": 544,
+   "span_match": 1.0
+  },
+  {
+   "text": "OA damper",
+   "chunk_id": "DOC-IR-0041#c1",
+   "role": "affected",
+   "confidence": 0.85,
+   "span_start": 98,
+   "span_end": 107,
+   "span_match": 1.0
+  },
+  {
+   "text": "the AHU",
+   "chunk_id": "DOC-IR-0041#c1",
+   "role": "affected",
+   "confidence": 0.7,
+   "span_start": 183,
+   "span_end": 190,
+   "span_match": 1.0
+  },
+  {
+   "text": "The outside air damper",
+   "chunk_id": "DOC-IR-0041#c1",
+   "role": "affected",
+   "confidence": 0.85,
+   "span_start": 559,
+   "span_end": 581,
+   "span_match": 1.0
+  }
+ ],
+ "symptoms": [
+  {
+   "symptom_id": "SYM-ZONE-HOT",
+   "text": "occupants complaining it was too warm",
+   "chunk_id": "DOC-IR-0041#c0",
+   "confidence": 0.9,
+   "span_start": 321,
+   "span_end": 358,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-ECON",
+   "text": "mixed air temp did not track outside air the way it should",
+   "chunk_id": "DOC-IR-0041#c0",
+   "confidence": 0.6,
+   "span_start": 379,
+   "span_end": 437,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-ENERGY",
+   "text": "abnormal coil water consumption",
+   "chunk_id": "DOC-IR-0041#c0",
+   "confidence": 0.85,
+   "span_start": 492,
+   "span_end": 523,
+   "span_match": 1.0
+  }
+ ],
+ "root_cause": {
+  "status": "stated",
+  "failure_mode_id": "FM-OAD-STUCK",
+  "text": "The outside air damper linkage had seized, leaving the damper stuck at about 75% open.",
+  "chunk_id": "DOC-IR-0041#c1",
+  "confidence": 0.95,
+  "span_start": 559,
+  "span_end": 645,
+  "span_match": 1.0
+ },
+ "wo_references": [],
+ "actions": [
+  {
+   "text": "Acknowledged the alarm and recorded damper command and feedback.",
+   "chunk_id": "DOC-IR-0041#c1",
+   "span_start": 19,
+   "span_end": 83,
+   "span_match": 1.0
+  },
+  {
+   "text": "Stroked the OA damper 0-100% from the BMS and observed the feedback.",
+   "chunk_id": "DOC-IR-0041#c1",
+   "span_start": 86,
+   "span_end": 154,
+   "span_match": 1.0
+  },
+  {
+   "text": "Applied lockout/tagout on the AHU before accessing the damper.",
+   "chunk_id": "DOC-IR-0041#c1",
+   "span_start": 157,
+   "span_end": 219,
+   "span_match": 1.0
+  },
+  {
+   "text": "Inspected actuator, linkage and blades; freed and lubricated the linkage where possible.",
+   "chunk_id": "DOC-IR-0041#c1",
+   "span_start": 222,
+   "span_end": 310,
+   "span_match": 1.0
+  },
+  {
+   "text": "Replaced the actuator if it did not respond to a direct signal.",
+   "chunk_id": "DOC-IR-0041#c1",
+   "span_start": 313,
+   "span_end": 376,
+   "span_match": 1.0
+  },
+  {
+   "text": "Verified minimum outdoor airflow with a flow hood measurement and CO2 below 1000 ppm in served zones after repair.",
+   "chunk_id": "DOC-IR-0041#c1",
+   "span_start": 379,
+   "span_end": 493,
+   "span_match": 1.0
+  },
+  {
+   "text": "Raised a CM work order and closed the incident.",
+   "chunk_id": "DOC-IR-0041#c1",
+   "span_start": 496,
+   "span_end": 543,
+   "span_match": 1.0
+  }
+ ]
+}

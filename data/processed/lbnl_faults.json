@@ -1,0 +1,318 @@
+{
+  "failure_modes": {
+    "FM-OAT-BIAS": {
+      "name": "Outdoor air temperature sensor bias",
+      "component_class": "Outside_Air_Temperature_Sensor",
+      "component": "OA temperature sensor"
+    },
+    "FM-SAT-BIAS": {
+      "name": "Supply air temperature sensor bias",
+      "component_class": "Supply_Air_Temperature_Sensor",
+      "component": "SA temperature sensor"
+    },
+    "FM-OAD-STUCK": {
+      "name": "Outdoor air damper stuck",
+      "component_class": "Outside_Damper",
+      "component": "OA damper"
+    },
+    "FM-CCV-LEAK": {
+      "name": "Cooling coil valve leaking",
+      "component_class": "Chilled_Water_Coil",
+      "component": "cooling coil valve"
+    },
+    "FM-CCV-STUCK": {
+      "name": "Cooling coil valve stuck",
+      "component_class": "Chilled_Water_Coil",
+      "component": "cooling coil valve"
+    },
+    "FM-HCV-LEAK": {
+      "name": "Heating coil valve leaking",
+      "component_class": "Hot_Water_Coil",
+      "component": "heating coil valve"
+    },
+    "FM-HCV-STUCK": {
+      "name": "Heating coil valve stuck",
+      "component_class": "Hot_Water_Coil",
+      "component": "heating coil valve"
+    }
+  },
+  "datasets": [
+    {
+      "dataset": "SDAHU",
+      "title": "Simulated single-duct VAV AHU",
+      "pdf": "SDAHU_inventory.pdf",
+      "brick_model": "SDAHU_ttl/LBNL_FDD_Data_Sets_SDAHU_ttl.ttl",
+      "notes": "Each faulted case lasts one simulated year (TMY Chicago); no calendar dates.",
+      "faults": [
+        {
+          "fm": "FM-OAT-BIAS",
+          "fault": "Outdoor air temperature sensor bias",
+          "severities": [
+            "+2°C",
+            "+4°C",
+            "-2°C",
+            "-4°C"
+          ],
+          "dates": null,
+          "evidence": "Outdoor air temperature sensor",
+          "component_class": "Outside_Air_Temperature_Sensor",
+          "component": "OA temperature sensor",
+          "verified_in_pdf": true
+        },
+        {
+          "fm": "FM-SAT-BIAS",
+          "fault": "Supply air temperature sensor bias",
+          "severities": [
+            "+2°C",
+            "+4°C",
+            "-2°C",
+            "-4°C"
+          ],
+          "dates": null,
+          "evidence": "Supply air temperature sensor",
+          "component_class": "Supply_Air_Temperature_Sensor",
+          "component": "SA temperature sensor",
+          "verified_in_pdf": true
+        },
+        {
+          "fm": "FM-OAD-STUCK",
+          "fault": "OA damper stuck",
+          "severities": [
+            "10% (minimum)",
+            "25% open",
+            "75% open",
+            "100% open"
+          ],
+          "dates": null,
+          "evidence": "OA Damper Stuck",
+          "component_class": "Outside_Damper",
+          "component": "OA damper",
+          "verified_in_pdf": true
+        },
+        {
+          "fm": "FM-CCV-LEAK",
+          "fault": "Cooling coil valve leaking",
+          "severities": [
+            "10%",
+            "25%",
+            "40%",
+            "50%"
+          ],
+          "dates": null,
+          "evidence": "Cooling coil valve leaking",
+          "component_class": "Chilled_Water_Coil",
+          "component": "cooling coil valve",
+          "verified_in_pdf": true
+        },
+        {
+          "fm": "FM-CCV-STUCK",
+          "fault": "Cooling coil valve stuck",
+          "severities": [
+            "10%",
+            "25%",
+            "50%",
+            "75%"
+          ],
+          "dates": null,
+          "evidence": "Cooling coil valve stuck",
+          "component_class": "Chilled_Water_Coil",
+          "component": "cooling coil valve",
+          "verified_in_pdf": true
+        }
+      ]
+    },
+    {
+      "dataset": "MZVAV-1",
+      "title": "Simulated multi-zone VAV AHU (Chicago)",
+      "pdf": "LBNLDataSynthesisInventory.pdf",
+      "brick_model": null,
+      "notes": "Faults last one day; listed as weekly date ranges in 2017.",
+      "faults": [
+        {
+          "fm": "FM-OAT-BIAS",
+          "fault": "Outdoor air temperature sensor bias",
+          "severities": [
+            "+1°C",
+            "+2°C",
+            "+4°C",
+            "-1°C",
+            "-2°C",
+            "-4°C"
+          ],
+          "dates": [
+            "2017-02-06/2017-02-12",
+            "2017-02-13/2017-02-19",
+            "2017-02-20/2017-02-26",
+            "2017-02-27/2017-03-05",
+            "2017-03-06/2017-03-12",
+            "2017-03-13/2017-03-19"
+          ],
+          "evidence": "Outdoor air temperature sensor bias",
+          "component_class": "Outside_Air_Temperature_Sensor",
+          "component": "OA temperature sensor",
+          "verified_in_pdf": true
+        }
+      ]
+    },
+    {
+      "dataset": "MZVAV-2",
+      "title": "Multi-zone VAV AHU, Iowa (experimental 2-1 + simulated 2-2)",
+      "pdf": "LBNLDataSynthesisInventory.pdf",
+      "brick_model": null,
+      "notes": "ASHRAE RP-1312 data; one fault per day.",
+      "faults": [
+        {
+          "fm": "FM-HCV-LEAK",
+          "fault": "Heating coil valve leaking",
+          "severities": [
+            "Stage 1: 0.4 GPM",
+            "Stage 2: 1.0 GPM",
+            "Stage 3: 2.0 GPM"
+          ],
+          "dates": [
+            "2007-08-28",
+            "2007-08-29",
+            "2007-08-30"
+          ],
+          "evidence": "Manually open heating coil",
+          "component_class": "Hot_Water_Coil",
+          "component": "heating coil valve",
+          "verified_in_pdf": true
+        },
+        {
+          "fm": "FM-OAD-STUCK",
+          "fault": "OA damper stuck",
+          "severities": [
+            "fully closed",
+            "40% open",
+            "45% open",
+            "55% open"
+          ],
+          "dates": [
+            "2008-02-12",
+            "2008-05-07",
+            "2008-05-08",
+            "2007-09-05",
+            "2007-09-06"
+          ],
+          "evidence": "indicate that OA damper is",
+          "component_class": "Outside_Damper",
+          "component": "OA damper",
+          "verified_in_pdf": true
+        },
+        {
+          "fm": "FM-CCV-STUCK",
+          "fault": "Cooling coil valve stuck",
+          "severities": [
+            "fully closed",
+            "fully open",
+            "15% open",
+            "65% open"
+          ],
+          "dates": [
+            "2008-05-06",
+            "2007-08-31",
+            "2008-05-15",
+            "2007-09-01",
+            "2007-09-02"
+          ],
+          "evidence": "Valve of Cooling Coil",
+          "component_class": "Chilled_Water_Coil",
+          "component": "cooling coil valve",
+          "verified_in_pdf": true
+        }
+      ]
+    },
+    {
+      "dataset": "SZVAV",
+      "title": "Experimental single-zone VAV AHU (summer 2017)",
+      "pdf": "LBNLDataSynthesisInventory.pdf",
+      "brick_model": null,
+      "notes": "Faults imposed at 00:00 and lasted one day.",
+      "faults": [
+        {
+          "fm": "FM-OAD-STUCK",
+          "fault": "OA damper stuck",
+          "severities": [
+            "minimum position",
+            "fully open (100%)"
+          ],
+          "dates": [
+            "2017-09-18",
+            "2017-09-19"
+          ],
+          "evidence": "OA Damper Stuck",
+          "component_class": "Outside_Damper",
+          "component": "OA damper",
+          "verified_in_pdf": true
+        },
+        {
+          "fm": "FM-HCV-STUCK",
+          "fault": "Heating coil valve stuck",
+          "severities": [
+            "fully open (100%)",
+            "partially open (50%)"
+          ],
+          "dates": [
+            "2017-09-14",
+            "2017-09-15"
+          ],
+          "evidence": "Valve of Heating Coil Stuck",
+          "component_class": "Hot_Water_Coil",
+          "component": "heating coil valve",
+          "verified_in_pdf": true
+        },
+        {
+          "fm": "FM-HCV-LEAK",
+          "fault": "Heating coil valve leaking",
+          "severities": [
+            "40% of max coil valve flow"
+          ],
+          "dates": [
+            "2017-09-12"
+          ],
+          "evidence": "40% of max coil",
+          "component_class": "Hot_Water_Coil",
+          "component": "heating coil valve",
+          "verified_in_pdf": true
+        },
+        {
+          "fm": "FM-CCV-STUCK",
+          "fault": "Cooling coil valve stuck",
+          "severities": [
+            "fully open (100%)"
+          ],
+          "dates": [
+            "2017-09-22"
+          ],
+          "evidence": "Valve of Cooling Coil Stuck",
+          "component_class": "Chilled_Water_Coil",
+          "component": "cooling coil valve",
+          "verified_in_pdf": true
+        },
+        {
+          "fm": "FM-CCV-LEAK",
+          "fault": "Cooling coil valve leaking",
+          "severities": [
+            "50% of max coil valve flow"
+          ],
+          "dates": [
+            "2017-09-11"
+          ],
+          "evidence": "50% of max coil",
+          "component_class": "Chilled_Water_Coil",
+          "component": "cooling coil valve",
+          "verified_in_pdf": true
+        }
+      ]
+    },
+    {
+      "dataset": "DDAHU",
+      "title": "Simulated dual-duct AHU",
+      "pdf": null,
+      "brick_model": "DDAHU_ttl/LBNL_FDD_Data_Sets_DDAHU_ttl.ttl",
+      "notes": "Inventory PDF link on the LBNL dataset page returns HTTP 404; fault list not recorded. Brick model only.",
+      "faults": []
+    }
+  ]
+}

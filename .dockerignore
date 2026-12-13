@@ -1,0 +1,9 @@
+.venv
+data
+web
+eval
+tests
+db
+docs
+**/__pycache__
+.env

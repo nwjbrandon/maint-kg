@@ -1,0 +1,125 @@
+{
+ "doc_id": "DOC-IR-0022",
+ "type": "incident_report",
+ "sha256": "19e5a28a614ca6af7dd4f9b315b7a5e4ac01b14960ad888708de37c1b703360e:pdf2",
+ "prompt_version": "extract_incident.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Report No.": "IR-0022",
+  "Date/Time": "2025-07-11 12:42",
+  "Location": "Retail 1S-B, L1 South",
+  "Reported by": "K. Lim (Facilities Day Shift)",
+  "Severity": "Low"
+ },
+ "header_chunk": "DOC-IR-0022#c0",
+ "chunks": [
+  "DOC-IR-0022#c0",
+  "DOC-IR-0022#c1"
+ ],
+ "title": "L1 West AHU Supply Air Sensor Bias",
+ "summary": "The air handler serving L1 west triggered an alarm as Level 1 South retail zone temperatures rose to 78-79\u00b0F, and the cause was a discharge air temperature sensor reading about 2\u00b0C off.",
+ "asset_mentions": [
+  {
+   "text": "the air handler serving L1 west",
+   "chunk_id": "DOC-IR-0022#c0",
+   "role": "affected",
+   "confidence": 0.95,
+   "span_start": 202,
+   "span_end": 233,
+   "span_match": 1.0
+  },
+  {
+   "text": "the air handler serving L1 west",
+   "chunk_id": "DOC-IR-0022#c0",
+   "role": "affected",
+   "confidence": 0.6,
+   "span_start": 202,
+   "span_end": 233,
+   "span_match": 1.0
+  },
+  {
+   "text": "the unit",
+   "chunk_id": "DOC-IR-0022#c0",
+   "role": "affected",
+   "confidence": 0.5,
+   "span_start": 470,
+   "span_end": 478,
+   "span_match": 0.88
+  }
+ ],
+ "symptoms": [
+  {
+   "symptom_id": "SYM-ZONE-HOT",
+   "text": "zone temps crept up to 78-79\u00b0F",
+   "chunk_id": "DOC-IR-0022#c0",
+   "confidence": 0.95,
+   "span_start": 309,
+   "span_end": 339,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-SENSOR",
+   "text": "The sensor value did not match the spot check.",
+   "chunk_id": "DOC-IR-0022#c0",
+   "confidence": 0.9,
+   "span_start": 502,
+   "span_end": 548,
+   "span_match": 1.0
+  }
+ ],
+ "root_cause": {
+  "status": "stated",
+  "failure_mode_id": "FM-SAT-BIAS",
+  "text": "The cause was a discharge air temperature sensor reading about 2\u00b0C off, which gave the control\nsystem a false supply air value.",
+  "chunk_id": "DOC-IR-0022#c1",
+  "confidence": 0.95,
+  "span_start": 480,
+  "span_end": 607,
+  "span_match": 1.0
+ },
+ "wo_references": [],
+ "actions": [
+  {
+   "text": "Acknowledged the alarm and trended supply air temperature against setpoint for the last 24 hours.",
+   "chunk_id": "DOC-IR-0022#c1",
+   "span_start": 19,
+   "span_end": 116,
+   "span_match": 1.0
+  },
+  {
+   "text": "Measured discharge air temperature with a calibrated probe at the sensor location.",
+   "chunk_id": "DOC-IR-0022#c1",
+   "span_start": 119,
+   "span_end": 201,
+   "span_match": 1.0
+  },
+  {
+   "text": "Applied lockout/tagout before opening the duct access panel.",
+   "chunk_id": "DOC-IR-0022#c1",
+   "span_start": 204,
+   "span_end": 264,
+   "span_match": 1.0
+  },
+  {
+   "text": "Recalibrated or replaced the sensor and recorded as-found/as-left values.",
+   "chunk_id": "DOC-IR-0022#c1",
+   "span_start": 267,
+   "span_end": 340,
+   "span_match": 1.0
+  },
+  {
+   "text": "Restored automatic control and confirmed SAT held setpoint within \u00b11\u00b0C.",
+   "chunk_id": "DOC-IR-0022#c1",
+   "span_start": 343,
+   "span_end": 414,
+   "span_match": 1.0
+  },
+  {
+   "text": "Raised a CM work order and closed the incident.",
+   "chunk_id": "DOC-IR-0022#c1",
+   "span_start": 417,
+   "span_end": 464,
+   "span_match": 1.0
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "doc_id": "DOC-IR-0023",
+ "type": "incident_report",
+ "sha256": "b78fa9bdc10ab91b50b3847b2b4e2562a3157a1419541a8388d9ff22d1aff362",
+ "prompt_version": "extract_incident.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Report No.": "IR-0023",
+  "Date/Time": "2025-07-15 18:08",
+  "Location": "Level 3 - West side",
+  "Reported by": "K. Lim (Facilities Night Shift)",
+  "Severity": "Medium",
+  "Equipment": "AHU 6"
+ },
+ "header_chunk": "DOC-IR-0023#c0",
+ "chunks": [
+  "DOC-IR-0023#c0",
+  "DOC-IR-0023#c1"
+ ],
+ "title": "AHU-06 OA damper feedback not moving",
+ "summary": "West Corridor 3 ran warm because the AHU-06 outdoor air damper feedback did not respond to BMS commands, and the actuator was replaced, with the root cause still to be confirmed by the vendor.",
+ "asset_mentions": [
+  {
+   "text": "AHU 6",
+   "chunk_id": "DOC-IR-0023#c0",
+   "role": "affected",
+   "confidence": 1.0,
+   "from": "header",
+   "span_start": 202,
+   "span_end": 207,
+   "span_match": 1.0
+  },
+  {
+   "text": "AHU-06",
+   "chunk_id": "DOC-IR-0023#c0",
+   "role": "affected",
+   "confidence": 0.95,
+   "span_start": 297,
+   "span_end": 303,
+   "span_match": 1.0
+  },
+  {
+   "text": "OA damper",
+   "chunk_id": "DOC-IR-0023#c0",
+   "role": "affected",
+   "confidence": 0.6,
+   "span_start": 494,
+   "span_end": 503,
+   "span_match": 1.0
+  },
+  {
+   "text": "the unit",
+   "chunk_id": "DOC-IR-0023#c0",
+   "role": "affected",
+   "confidence": 0.6,
+   "span_start": 626,
+   "span_end": 634,
+   "span_match": 1.0
+  },
+  {
+   "text": "the AHU",
+   "chunk_id": "DOC-IR-0023#c1",
+   "role": "affected",
+   "confidence": 0.6,
+   "span_start": 183,
+   "span_end": 190,
+   "span_match": 1.0
+  }
+ ],
+ "symptoms": [
+  {
+   "symptom_id": "SYM-ZONE-HOT",
+   "text": "West Corridor 3 running warm",
+   "chunk_id": "DOC-IR-0023#c0",
+   "confidence": 0.9,
+   "span_start": 259,
+   "span_end": 287,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-ZONE-HOT",
+   "text": "Zone temps crept up to 78-79\u00b0F",
+   "chunk_id": "DOC-IR-0023#c0",
+   "confidence": 0.85,
+   "span_start": 428,
+   "span_end": 458,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-ECON",
+   "text": "Mixed air temp did not track outside air the way it should",
+   "chunk_id": "DOC-IR-0023#c0",
+   "confidence": 0.7,
+   "span_start": 316,
+   "span_end": 374,
+   "span_match": 1.0
+  }
+ ],
+ "root_cause": {
+  "status": "implied",
+  "failure_mode_id": "FM-OAD-STUCK",
+  "text": "Command changed but the position feedback did not move at all.",
+  "chunk_id": "DOC-IR-0023#c0",
+  "confidence": 0.75,
+  "span_start": 555,
+  "span_end": 617,
+  "span_match": 1.0
+ },
+ "wo_references": [
+  {
+   "wo_id": "WO-10091",
+   "text": "WO-10091",
+   "chunk_id": "DOC-IR-0023#c1",
+   "span_start": 592,
+   "span_end": 600,
+   "span_match": 1.0
+  }
+ ],
+ "actions": [
+  {
+   "text": "Acknowledged the alarm and recorded damper command and feedback.",
+   "chunk_id": "DOC-IR-0023#c1",
+   "span_start": 19,
+   "span_end": 83,
+   "span_match": 1.0
+  },
+  {
+   "text": "Stroked the OA damper 0-100% from the BMS and observed the feedback.",
+   "chunk_id": "DOC-IR-0023#c1",
+   "span_start": 86,
+   "span_end": 154,
+   "span_match": 1.0
+  },
+  {
+   "text": "Applied lockout/tagout on the AHU before accessing the damper.",
+   "chunk_id": "DOC-IR-0023#c1",
+   "span_start": 157,
+   "span_end": 219,
+   "span_match": 1.0
+  },
+  {
+   "text": "Inspected the actuator, linkage and blades; freed and lubricated the linkage where possible.",
+   "chunk_id": "DOC-IR-0023#c1",
+   "span_start": 222,
+   "span_end": 314,
+   "span_match": 1.0
+  },
+  {
+   "text": "Replaced the actuator where it did not respond to a direct signal.",
+   "chunk_id": "DOC-IR-0023#c1",
+   "span_start": 317,
+   "span_end": 383,
+   "span_match": 1.0
+  },
+  {
+   "text": "Verified minimum outdoor airflow and CO2 levels in served zones after repair.",
+   "chunk_id": "DOC-IR-0023#c1",
+   "span_start": 386,
+   "span_end": 463,
+   "span_match": 1.0
+  },
+  {
+   "text": "Raised a CM work order and closed the incident.",
+   "chunk_id": "DOC-IR-0023#c1",
+   "span_start": 466,
+   "span_end": 513,
+   "span_match": 1.0
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "doc_id": "DOC-SOP-102-v1",
+ "type": "sop",
+ "sha256": "d515d6893b93cc204c138197efbf477396522a5fd78767a8bf8959698634e03f",
+ "prompt_version": "extract_sop.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Document ID": "SOP-102",
+  "Version": "1",
+  "Effective date": "2024-06-01",
+  "Applicable equipment": "All air handling units at Terminal X (AHU-01 to AHU-06) and their components",
+  "Applies to fault": "Supply air temperature sensor bias",
+  "Owner": "Facilities Engineering"
+ },
+ "header_chunk": "DOC-SOP-102-v1#c0",
+ "title": "SOP-102: Response to Supply Air Temperature Sensor Fault",
+ "steps": [
+  {
+   "n": 1,
+   "text": "Acknowledge the alarm and trend supply air temperature against setpoint for the last 24 hours.",
+   "chunk_id": "DOC-SOP-102-v1#c2",
+   "span_start": 19,
+   "span_end": 113
+  },
+  {
+   "n": 2,
+   "text": "Measure discharge air temperature with a calibrated probe at the sensor location.",
+   "chunk_id": "DOC-SOP-102-v1#c2",
+   "span_start": 117,
+   "span_end": 198
+  },
+  {
+   "n": 3,
+   "text": "If the difference exceeds 1\u00b0C, switch the cooling valve loop to a fixed position under supervision.",
+   "chunk_id": "DOC-SOP-102-v1#c2",
+   "span_start": 202,
+   "span_end": 301
+  },
+  {
+   "n": 4,
+   "text": "Apply lockout/tagout (SOP-112) before opening the duct access panel.",
+   "chunk_id": "DOC-SOP-102-v1#c2",
+   "span_start": 305,
+   "span_end": 373
+  },
+  {
+   "n": 5,
+   "text": "Recalibrate or replace the sensor and record as-found/as-left values.",
+   "chunk_id": "DOC-SOP-102-v1#c2",
+   "span_start": 377,
+   "span_end": 446
+  },
+  {
+   "n": 6,
+   "text": "Restore automatic control and confirm SAT holds setpoint within \u00b11\u00b0C.",
+   "chunk_id": "DOC-SOP-102-v1#c2",
+   "span_start": 450,
+   "span_end": 519
+  },
+  {
+   "n": 7,
+   "text": "Raise a CM work order and close the incident.",
+   "chunk_id": "DOC-SOP-102-v1#c2",
+   "span_start": 523,
+   "span_end": 568
+  }
+ ],
+ "applies_to": {
+  "failure_mode_id": "FM-SAT-BIAS",
+  "confidence": 0.98,
+  "text": "**Applies to fault:** Supply air temperature sensor bias",
+  "chunk_id": "DOC-SOP-102-v1#c0",
+  "span_start": 234,
+  "span_end": 290,
+  "span_match": 1.0
+ },
+ "applicable_equipment": "All air handling units at Terminal X (AHU-01 to AHU-06) and their components"
+}

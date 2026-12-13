@@ -1,0 +1,154 @@
+{
+ "doc_id": "DOC-IR-0040",
+ "type": "incident_report",
+ "sha256": "ece60ae6319dd71400167fc8c29d5ec5bc1ff54b2557e1ed8192f04197aa912a:pdf2",
+ "prompt_version": "extract_incident.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Report No.": "IR-0040",
+  "Date/Time": "2026-03-06 08:05",
+  "Location": "L3 West",
+  "Reported by": "D. Novak (Facilities Night Shift)",
+  "Severity": "Low",
+  "Equipment": "the L3 south AHU"
+ },
+ "header_chunk": "DOC-IR-0040#c0",
+ "chunks": [
+  "DOC-IR-0040#c0",
+  "DOC-IR-0040#c1"
+ ],
+ "title": "Level 3 West Warm Lounge, Unknown Cause",
+ "summary": "Occupants in Lounge 3W complained of warmth and water use jumped, but no fault was found and the cause was not determined; the AHU was reset and monitored.",
+ "asset_mentions": [
+  {
+   "text": "the L3 south AHU",
+   "chunk_id": "DOC-IR-0040#c0",
+   "role": "affected",
+   "confidence": 1.0,
+   "from": "header",
+   "span_start": 164,
+   "span_end": 180,
+   "span_match": 1.0
+  },
+  {
+   "text": "the air handler feeding\nLevel 3 West",
+   "chunk_id": "DOC-IR-0040#c0",
+   "role": "affected",
+   "confidence": 0.9,
+   "span_start": 453,
+   "span_end": 489,
+   "span_match": 1.0
+  },
+  {
+   "text": "the AHU",
+   "chunk_id": "DOC-IR-0040#c1",
+   "role": "affected",
+   "confidence": 0.7,
+   "span_start": 82,
+   "span_end": 89,
+   "span_match": 1.0
+  },
+  {
+   "text": "the unit",
+   "chunk_id": "DOC-IR-0040#c1",
+   "role": "affected",
+   "confidence": 0.6,
+   "span_start": 271,
+   "span_end": 279,
+   "span_match": 1.0
+  },
+  {
+   "text": "an AHU reset",
+   "chunk_id": "DOC-IR-0040#c1",
+   "role": "affected",
+   "confidence": 0.5,
+   "span_start": 453,
+   "span_end": 465,
+   "span_match": 1.0
+  }
+ ],
+ "symptoms": [
+  {
+   "symptom_id": "SYM-ZONE-HOT",
+   "text": "Occupants in Lounge 3W\ncomplained it was too warm",
+   "chunk_id": "DOC-IR-0040#c0",
+   "confidence": 0.9,
+   "span_start": 261,
+   "span_end": 310,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-ENERGY",
+   "text": "chilled/hot water use jumped on the energy dashboard",
+   "chunk_id": "DOC-IR-0040#c0",
+   "confidence": 0.85,
+   "span_start": 328,
+   "span_end": 380,
+   "span_match": 1.0
+  }
+ ],
+ "root_cause": {
+  "status": "unknown",
+  "failure_mode_id": "UNKNOWN",
+  "text": "Cause not determined.",
+  "chunk_id": "DOC-IR-0040#c1",
+  "confidence": 0.95,
+  "span_start": 395,
+  "span_end": 416,
+  "span_match": 1.0
+ },
+ "wo_references": [
+  {
+   "wo_id": "WO-10174",
+   "text": "WO-10174",
+   "chunk_id": "DOC-IR-0040#c1",
+   "span_start": 524,
+   "span_end": 532,
+   "span_match": 1.0
+  }
+ ],
+ "actions": [
+  {
+   "text": "Acknowledged the alarm in the BMS within 15 minutes.",
+   "chunk_id": "DOC-IR-0040#c1",
+   "span_start": 19,
+   "span_end": 71,
+   "span_match": 1.0
+  },
+  {
+   "text": "Checked the AHU status, mode and recent trends.",
+   "chunk_id": "DOC-IR-0040#c1",
+   "span_start": 74,
+   "span_end": 121,
+   "span_match": 1.0
+  },
+  {
+   "text": "Walked the served zones and recorded occupant complaints.",
+   "chunk_id": "DOC-IR-0040#c1",
+   "span_start": 124,
+   "span_end": 181,
+   "span_match": 1.0
+  },
+  {
+   "text": "Escalated to the relevant fault procedure if a component fault was identified.",
+   "chunk_id": "DOC-IR-0040#c1",
+   "span_start": 184,
+   "span_end": 262,
+   "span_match": 1.0
+  },
+  {
+   "text": "Reset the unit and monitored it for 24 hours since no fault was found.",
+   "chunk_id": "DOC-IR-0040#c1",
+   "span_start": 265,
+   "span_end": 335,
+   "span_match": 1.0
+  },
+  {
+   "text": "Recorded findings in the incident report.",
+   "chunk_id": "DOC-IR-0040#c1",
+   "span_start": 338,
+   "span_end": 379,
+   "span_match": 1.0
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "doc_id": "DOC-IR-0016",
+ "type": "incident_report",
+ "sha256": "ebf6599c41b44aa6751a67c742874d831c100556530f27e0232767ca4dc7c02d",
+ "prompt_version": "extract_incident.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Report No.": "IR-0016",
+  "Date/Time": "2025-05-18 12:34",
+  "Location": "L3 East",
+  "Reported by": "P. Haddad (Facilities Day Shift)",
+  "Severity": "High",
+  "Equipment": "the air handler feeding Level 3 East"
+ },
+ "header_chunk": "DOC-IR-0016#c0",
+ "chunks": [
+  "DOC-IR-0016#c0",
+  "DOC-IR-0016#c1",
+  "DOC-IR-0016#c2"
+ ],
+ "title": "AHU-5 Economiser Fault and Hot Complaints",
+ "summary": "AHU-5 serving Level 3 East was found off with economiser misbehaving, hot complaints from Food Court 3E and a spike in chilled/hot water use, with no cause found on site.",
+ "asset_mentions": [
+  {
+   "text": "the air handler feeding Level 3 East",
+   "chunk_id": "DOC-IR-0016#c0",
+   "role": "affected",
+   "confidence": 1.0,
+   "from": "header",
+   "span_start": 189,
+   "span_end": 225,
+   "span_match": 1.0
+  },
+  {
+   "text": "AHU-5 serving Level 3 East",
+   "chunk_id": "DOC-IR-0016#c1",
+   "role": "affected",
+   "confidence": 0.95,
+   "span_start": 28,
+   "span_end": 54,
+   "span_match": 1.0
+  }
+ ],
+ "symptoms": [
+  {
+   "symptom_id": "SYM-ECON",
+   "text": "The economiser was not behaving as expected.",
+   "chunk_id": "DOC-IR-0016#c1",
+   "confidence": 0.85,
+   "span_start": 64,
+   "span_end": 108,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-ZONE-HOT",
+   "text": "Hot complaints came in from Food Court 3E",
+   "chunk_id": "DOC-IR-0016#c1",
+   "confidence": 0.9,
+   "span_start": 109,
+   "span_end": 150,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-ENERGY",
+   "text": "chilled/hot water use jumped on the energy dashboard",
+   "chunk_id": "DOC-IR-0016#c1",
+   "confidence": 0.85,
+   "span_start": 227,
+   "span_end": 279,
+   "span_match": 1.0
+  }
+ ],
+ "root_cause": {
+  "status": "unknown",
+  "failure_mode_id": "UNKNOWN",
+  "text": "Under investigation. Nothing obvious found on site.",
+  "chunk_id": "DOC-IR-0016#c2",
+  "confidence": 0.9,
+  "span_start": 380,
+  "span_end": 431,
+  "span_match": 1.0
+ },
+ "wo_references": [
+  {
+   "wo_id": "WO-10067",
+   "text": "WO-10067",
+   "chunk_id": "DOC-IR-0016#c2",
+   "span_start": 468,
+   "span_end": 476,
+   "span_match": 1.0
+  }
+ ],
+ "actions": [
+  {
+   "text": "Acknowledged the alarm in the BMS within 15 minutes.",
+   "chunk_id": "DOC-IR-0016#c2",
+   "span_start": 19,
+   "span_end": 71,
+   "span_match": 1.0
+  },
+  {
+   "text": "Checked the AHU status, mode and recent trends.",
+   "chunk_id": "DOC-IR-0016#c2",
+   "span_start": 74,
+   "span_end": 121,
+   "span_match": 1.0
+  },
+  {
+   "text": "Walked the served zones and recorded occupant complaints.",
+   "chunk_id": "DOC-IR-0016#c2",
+   "span_start": 124,
+   "span_end": 181,
+   "span_match": 1.0
+  },
+  {
+   "text": "Escalated to the relevant fault procedure if a component fault was identified.",
+   "chunk_id": "DOC-IR-0016#c2",
+   "span_start": 184,
+   "span_end": 262,
+   "span_match": 1.0
+  },
+  {
+   "text": "Reset and monitored for 24 hours if no fault was found.",
+   "chunk_id": "DOC-IR-0016#c2",
+   "span_start": 265,
+   "span_end": 320,
+   "span_match": 1.0
+  },
+  {
+   "text": "Recorded findings in the incident report.",
+   "chunk_id": "DOC-IR-0016#c2",
+   "span_start": 323,
+   "span_end": 364,
+   "span_match": 1.0
+  }
+ ]
+}

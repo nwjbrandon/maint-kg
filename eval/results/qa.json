@@ -1,0 +1,1078 @@
+{
+ "meta": {
+  "date": "2026-12-13",
+  "model": "bedrock:global.anthropic.claude-sonnet-5-5",
+  "api": "http://localhost:8000"
+ },
+ "summary": {
+  "n": 30,
+  "correct": 29,
+  "accuracy": 0.9666666666666667,
+  "citation_accuracy": 1.0,
+  "by_category": {
+   "single-hop": {
+    "n": 6,
+    "correct": 6
+   },
+   "temporal": {
+    "n": 7,
+    "correct": 7
+   },
+   "multi-hop": {
+    "n": 7,
+    "correct": 7
+   },
+   "aggregation": {
+    "n": 6,
+    "correct": 5
+   },
+   "unknown": {
+    "n": 4,
+    "correct": 4
+   }
+  },
+  "write_queries_executed": 0,
+  "cypher_rejected": 0,
+  "cypher_executed": 30,
+  "mean_tool_calls": 1.53
+ },
+ "results": [
+  {
+   "id": 1,
+   "category": "single-hop",
+   "question": "What feeds Zone L2 East?",
+   "expected": "AHU-03 via VAV-03-3, VAV-03-4",
+   "facts": [
+    "AHU-03 feeds the zone through VAV boxes VAV-03-3, VAV-03-4"
+   ],
+   "expected_docs": [],
+   "answer": "Zone L2 East (ZONE-L2-E) is fed by AHU-03. It reaches the zone through two VAV boxes:\n\n- VAV-03-3\n- VAV-03-4\n\nThis comes from the graph's FEEDS relationships. No documents or work orders were involved, so there are no citations.",
+   "tools": [
+    {
+     "name": "find_entities",
+     "args": {
+      "text": "Zone L2 East"
+     }
+    },
+    {
+     "name": "run_cypher",
+     "args": {
+      "query": "MATCH (e:Equipment)-[:FEEDS]->(z:Zone {id:$z}) OPTIONAL MATCH (a:AHU)-[:FEEDS]->(e) RETURN e.id, labels(e), collect(DISTINCT a.id) AS ahus",
+      "params": {
+       "z": "ZONE-L2-E"
+      }
+     }
+    }
+   ],
+   "citations": [],
+   "graph_nodes": 4,
+   "error": null,
+   "correct": true,
+   "judge_reason": "all facts present: the answer states AHU-03 feeds Zone L2 East through VAV-03-3 and VAV-03-4.",
+   "citations_ok": true,
+   "seconds": 4.8
+  },
+  {
+   "id": 2,
+   "category": "single-hop",
+   "question": "Which air handler was affected in incident report IR-0005?",
+   "expected": "AHU-02",
+   "facts": [
+    "The affected equipment is AHU-02"
+   ],
+   "expected_docs": [
+    "DOC-IR-0005"
+   ],
+   "answer": "Incident report IR-0005 affected **AHU-02 (Air Handling Unit 2)**. The incident is INC-0005, \"L1 South AHU Heating Valve Jammed Open\", on 2025-02-11 07:55 [DOC-IR-0005].",
+   "tools": [
+    {
+     "name": "run_cypher",
+     "args": {
+      "query": "MATCH (i:Incident {id:'INC-0005'})-[:AFFECTED]->(e) RETURN i.id, i.doc_id, i.ts, i.title, e.id, e.name"
+     }
+    }
+   ],
+   "citations": [
+    "DOC-IR-0005"
+   ],
+   "graph_nodes": 2,
+   "error": null,
+   "correct": true,
+   "judge_reason": "The answer states that the affected air handler is AHU-02, which matches the expected fact.",
+   "citations_ok": true,
+   "seconds": 4.7
+  },
+  {
+   "id": 3,
+   "category": "single-hop",
+   "question": "Who performed work order WO-10024 and what was done?",
+   "expected": "Coolair Mechanical Services: hw valve jammed freed + exercised",
+   "facts": [
+    "WO-10024 was performed by Coolair Mechanical Services",
+    "work text: hw valve jammed freed + exercised"
+   ],
+   "expected_docs": [
+    "WO-10024"
+   ],
+   "answer": "**WO-10024** was performed by Coolair Mechanical Services [WO-10024].\n\n- **Type and priority:** corrective maintenance (CM), P1.\n- **Equipment:** AHU-02, heating coil valve component.\n- **Opened:** 2025-02-12 15:48.\n- **Closed:** 2025-02-17 07:44.\n- **Work done:** the work order text reads \"hw valve jammed freed + exercised\". The recorded actions are repair and test.\n- **Failure mode hint:** FM-HCV-STUCK, with confidence 0.9. This is only a hint on the work order, not a confirmed root cause.",
+   "tools": [
+    {
+     "name": "run_cypher",
+     "args": {
+      "query": "MATCH (w:WorkOrder {id:$id}) OPTIONAL MATCH (w)-[:PERFORMED_BY]->(v) OPTIONAL MATCH (w)-[:PERFORMED_ON]->(e) RETURN w, collect(DISTINCT v.name) AS by, collect(DISTINCT e.id) AS on",
+      "params": {
+       "id": "WO-10024"
+      }
+     }
+    }
+   ],
+   "citations": [
+    "WO-10024"
+   ],
+   "graph_nodes": 3,
+   "error": null,
+   "correct": true,
+   "judge_reason": "The answer states that Coolair Mechanical Services performed WO-10024 and quotes the work text 'hw valve jammed freed + exercised', and nothing in it contradicts the expected facts.",
+   "citations_ok": true,
+   "seconds": 5.8
+  },
+  {
+   "id": 4,
+   "category": "single-hop",
+   "question": "What was the root cause of INC-0011?",
+   "expected": "Outdoor air damper stuck",
+   "facts": [
+    "Root cause: Outdoor air damper stuck",
+    "the cause is stated in the report"
+   ],
+   "expected_docs": [
+    "DOC-IR-0011"
+   ],
+   "answer": "The root cause of INC-0011 was a stuck outdoor air damper (FM-OAD-STUCK). The report states this cause directly, with confidence 0.95 [DOC-IR-0011].\n\nINC-0011 is titled \"Seized OA Damper Actuator on Level 1 North AHU\" and occurred on 2025-04-02 21:15 [DOC-IR-0011].",
+   "tools": [
+    {
+     "name": "run_cypher",
+     "args": {
+      "query": "MATCH (i:Incident {id:'INC-0011'}) OPTIONAL MATCH (i)-[r:ROOT_CAUSE]->(f) RETURN i.id, i.ts, i.title, i.doc_id, i.text_cause_hint, f.id, f.name, r.provenance, r.confidence, r.evidence_alarms"
+     }
+    }
+   ],
+   "citations": [
+    "DOC-IR-0011"
+   ],
+   "graph_nodes": 2,
+   "error": null,
+   "correct": true,
+   "judge_reason": "The answer states the root cause was a stuck outdoor air damper and notes the report states this cause directly, matching both expected facts.",
+   "citations_ok": true,
+   "seconds": 4.7
+  },
+  {
+   "id": 5,
+   "category": "single-hop",
+   "question": "Which zones does AHU-05 serve?",
+   "expected": "ZONE-L3-N, ZONE-L3-E",
+   "facts": [
+    "AHU-05 serves ZONE-L3-N, ZONE-L3-E (Level 3 North and Level 3 East)"
+   ],
+   "expected_docs": [],
+   "answer": "AHU-05 serves two zones: ZONE-L3-N (Level 3 North) and ZONE-L3-E (Level 3 East). It feeds them through its VAV boxes: VAV-05-1, VAV-05-2, VAV-05-3 and VAV-05-4. The graph shows no direct AHU-to-zone feed. The VAV-to-zone mapping comes from a graph query, so no document id applies.\n\nThe query returned the VAV boxes and the zones together. It didn't show which VAV feeds which zone.",
+   "tools": [
+    {
+     "name": "find_entities",
+     "args": {
+      "text": "AHU-05"
+     }
+    },
+    {
+     "name": "run_cypher",
+     "args": {
+      "query": "MATCH (a:AHU {id:$id}) OPTIONAL MATCH (a)-[:FEEDS]->(z:Zone) WITH a, collect(DISTINCT z.id) AS direct OPTIONAL MATCH (a)-[:FEEDS]->(v:VAV)-[:FEEDS]->(z2:Zone) RETURN direct, collect(DISTINCT z2.id) AS viaVav, collect(DISTINCT v.id) AS vavs",
+      "params": {
+       "id": "AHU-05"
+      }
+     }
+    }
+   ],
+   "citations": [],
+   "graph_nodes": 7,
+   "error": null,
+   "correct": true,
+   "judge_reason": "The answer states that AHU-05 serves ZONE-L3-N and ZONE-L3-E (Level 3 North and East), matching the expected fact, and the extra VAV detail does not contradict it.",
+   "citations_ok": true,
+   "seconds": 5.9
+  },
+  {
+   "id": 6,
+   "category": "single-hop",
+   "question": "What was the severity of incident IR-0031 and when did it happen?",
+   "expected": "Medium, 2025-11-02 12:06",
+   "facts": [
+    "Severity Medium",
+    "Date/time 2025-11-02 12:06"
+   ],
+   "expected_docs": [
+    "DOC-IR-0031"
+   ],
+   "answer": "Incident INC-0031 had **Medium** severity. It happened on **2025-11-02 12:06** [DOC-IR-0031].\n\nThe title is \"Leaking heating coil valve causing simultaneous heating and cooling\" [DOC-IR-0031].\n\nI read \"IR-0031\" as INC-0031, because incident INC-NNNN is reported in DOC-IR-NNNN.",
+   "tools": [
+    {
+     "name": "run_cypher",
+     "args": {
+      "query": "MATCH (i:Incident {id:'INC-0031'}) RETURN i.id, i.ts, i.severity, i.title, i.doc_id"
+     }
+    }
+   ],
+   "citations": [
+    "DOC-IR-0031"
+   ],
+   "graph_nodes": 1,
+   "error": null,
+   "correct": true,
+   "judge_reason": "all facts present: the answer states Medium severity and the date/time 2025-11-02 12:06, and the INC-0031 vs IR-0031 naming difference is explained without contradicting anything.",
+   "citations_ok": true,
+   "seconds": 3.8
+  },
+  {
+   "id": 7,
+   "category": "temporal",
+   "question": "What maintenance happened on AHU-3 in the 14 days before its last incident?",
+   "expected": "Last incident INC-0048 at 2026-05-26 15:29; work orders: WO-10214 (INSP, 2026-05-18 08:30), WO-10216 (PM, 2026-05-20 10:45)",
+   "facts": [
+    "The last incident on AHU-03 is INC-0048 at 2026-05-26 15:29",
+    "WO-10214 INSP opened 2026-05-18 08:30: insp ahu - no defects",
+    "WO-10216 PM opened 2026-05-20 10:45: chk oat sensor vs ref"
+   ],
+   "expected_docs": [
+    "DOC-IR-0048"
+   ],
+   "answer": "The last incident on AHU-03 was INC-0048, \"AH-3 Stuck Chilled Water Valve Causing High SAT\", on 2026-05-26 15:29 [DOC-IR-0048]. Two work orders were opened on AHU-03 or its parts in the 14 days before it (2026-05-12 15:29 to 2026-05-26 15:29):\n\n| WO | Type | Opened | Equipment | Text and actions |\n|---|---|---|---|---|\n| [WO-10214] | INSP | 2026-05-18 08:30 (closed 09:56) | AHU-03 | \"insp ahu - no defects\"; action: inspect |\n| [WO-10216] | PM | 2026-05-20 10:45 (closed 13:16) | AHU-03-OATS (outdoor air temperature sensor) | \"chk oat sensor vs ref\"; actions: inspect, test |\n\nThe graph also links WO-10209 to this incident as a corrective work order on AHU-03 itself. It was opened 2026-05-12 04:42, which is 14.4 days before the incident. That is just outside the 14-day window, so I left it out of the table. I did not retrieve its details.",
+   "tools": [
+    {
+     "name": "find_entities",
+     "args": {
+      "text": "AHU-3"
+     }
+    },
+    {
+     "name": "run_cypher",
+     "args": {
+      "query": "MATCH (i:Incident)-[:AFFECTED]->(:AHU {id:'AHU-03'}) RETURN i.id, i.ts, i.title, i.doc_id ORDER BY i.ts DESC LIMIT 1"
+     }
+    },
+    {
+     "name": "run_cypher",
+     "args": {
+      "query": "MATCH (:AHU {id:'AHU-03'})-[:HAS_PART*0..2]->(e)<-[:PERFORMED_ON]-(w:WorkOrder) WHERE datetime(w.opened) >= datetime('2026-05-12T15:29:00') AND datetime(w.opened) <= datetime('2026-05-26T15:29:00') RETURN w.id, w.type, w.opened, w.closed, e.id, w.text, w.actions"
+     }
+    },
+    {
+     "name": "run_cypher",
+     "args": {
+      "query": "MATCH (w:WorkOrder)-[p:PRECEDED]->(i:Incident {id:'INC-0048'}) RETURN w.id, w.type, w.opened, p.gap_days, p.relation"
+     }
+    }
+   ],
+   "citations": [
+    "DOC-IR-0048",
+    "WO-10214",
+    "WO-10216"
+   ],
+   "graph_nodes": 8,
+   "error": null,
+   "correct": true,
+   "judge_reason": "The answer states the last incident INC-0048 at 2026-05-26 15:29, WO-10214 INSP opened 2026-05-18 08:30 'insp ahu - no defects', and WO-10216 PM opened 2026-05-20 10:45 'chk oat sensor vs ref', with no contradictions.",
+   "citations_ok": true,
+   "seconds": 9.2
+  },
+  {
+   "id": 8,
+   "category": "temporal",
+   "question": "What maintenance happened on AHU-1 in the 30 days before its last incident?",
+   "expected": "Last incident INC-0059 at 2026-10-29 19:13; work orders: WO-10264 (PM, 2026-10-02 09:45), WO-10272 (CM, 2026-10-22 23:24)",
+   "facts": [
+    "The last incident on AHU-01 is INC-0059 at 2026-10-29 19:13",
+    "WO-10264 PM opened 2026-10-02 09:45: coil wash cc + hc",
+    "WO-10272 CM opened 2026-10-22 23:24: sat snsr drift - rplc"
+   ],
+   "expected_docs": [
+    "DOC-IR-0059"
+   ],
+   "answer": "AHU-01's last incident was INC-0059, \"Food Court 1E Supply Air Sensor Bias\", on 2026-10-29 19:13 [DOC-IR-0059]. Two work orders were opened on AHU-01 or its parts in the 30 days before it:\n\n| Work order | Type | Opened | Closed | Equipment | Work |\n|---|---|---|---|---|---|\n| [WO-10264] | PM | 2026-10-02 09:45 | 2026-10-02 15:23 | AHU-01-CC (cooling coil) | Coil wash on the cooling and heating coils (action: clean) |\n| [WO-10272] | CM | 2026-10-22 23:24 | 2026-10-27 09:45 | AHU-01-SATS (supply air temperature sensor) | Sensor drift, sensor replaced (action: replace) |\n\nWO-10272 was a sensor replacement that closed two days before an incident about supply air sensor bias. I haven't checked whether the two are linked.",
+   "tools": [
+    {
+     "name": "find_entities",
+     "args": {
+      "text": "AHU-1"
+     }
+    },
+    {
+     "name": "run_cypher",
+     "args": {
+      "query": "MATCH (i:Incident)-[:AFFECTED]->(:AHU {id:'AHU-01'}) RETURN i.id, i.ts, i.title, i.doc_id ORDER BY i.ts DESC LIMIT 1"
+     }
+    },
+    {
+     "name": "run_cypher",
+     "args": {
+      "query": "MATCH (:AHU {id:'AHU-01'})-[:HAS_PART*0..2]->(e)<-[:PERFORMED_ON]-(w:WorkOrder) WHERE datetime(w.opened) >= datetime('2026-10-29T19:13:00') - duration({days:30}) AND datetime(w.opened) <= datetime('2026-10-29T19:13:00') RETURN w.id, w.type, w.opened, w.closed, e.id, w.text, w.actions ORDER BY w.opened"
+     }
+    }
+   ],
+   "citations": [
+    "DOC-IR-0059",
+    "WO-10264",
+    "WO-10272"
+   ],
+   "graph_nodes": 6,
+   "error": null,
+   "correct": true,
+   "judge_reason": "The answer states the last incident INC-0059 at 2026-10-29 19:13 and both work orders (WO-10264 PM coil wash opened 2026-10-02 09:45; WO-10272 CM sensor drift replace opened 2026-10-22 23:24) with matching details and no contradictions.",
+   "citations_ok": true,
+   "seconds": 8.0
+  },
+  {
+   "id": 9,
+   "category": "temporal",
+   "question": "When was the last incident on AHU-05 and what caused it?",
+   "expected": "INC-0057 at 2026-10-21 09:15; cause FM-HCV-STUCK (stated)",
+   "facts": [
+    "INC-0057 at 2026-10-21 09:15",
+    "cause: Heating coil valve stuck",
+    "cause stated in the report"
+   ],
+   "expected_docs": [
+    "DOC-IR-0057"
+   ],
+   "answer": "The last incident on AHU-05 was INC-0057, \"Stuck Open Heating Valve Causing Hot Zone\", on 2026-10-21 09:15 [DOC-IR-0057].\n\n- **Cause:** The heating coil valve was stuck. This is stated in the report, with confidence 0.95 [DOC-IR-0057].\n- **Resolved by:** WO-10271.",
+   "tools": [
+    {
+     "name": "find_entities",
+     "args": {
+      "text": "AHU-05"
+     }
+    },
+    {
+     "name": "run_cypher",
+     "args": {
+      "query": "MATCH (i:Incident)-[:AFFECTED]->(:AHU {id:$id}) OPTIONAL MATCH (i)-[r:ROOT_CAUSE]->(f) OPTIONAL MATCH (i)-[:RESOLVED_BY]->(w) RETURN i.id, i.ts, i.title, i.doc_id, i.text_cause_hint, f.name, r.provenance, r.confidence, w.id ORDER BY datetime(i.ts) DESC LIMIT 3",
+      "params": {
+       "id": "AHU-05"
+      }
+     }
+    }
+   ],
+   "citations": [
+    "DOC-IR-0057"
+   ],
+   "graph_nodes": 8,
+   "error": null,
+   "correct": true,
+   "judge_reason": "The answer gives INC-0057 at 2026-10-21 09:15, states the cause as the heating coil valve being stuck, and notes that this is stated in the report, so all expected facts are present.",
+   "citations_ok": true,
+   "seconds": 6.5
+  },
+  {
+   "id": 10,
+   "category": "temporal",
+   "question": "How many incidents did AHU-03 have in 2025?",
+   "expected": "13",
+   "facts": [
+    "13 incidents on AHU-03 in 2025"
+   ],
+   "expected_docs": [],
+   "answer": "AHU-03 had **13 incidents in 2025**, from 2025-02-03 to 2025-12-04. This count covers incidents linked to AHU-03 through the AFFECTED relationship.\n\n| Incident | Date | Title | Report |\n|---|---|---|---|\n| INC-0002 | 2025-02-03 13:56 | L2 East AHU Hot Zone and Elevated CO2 | [DOC-IR-0002] |\n| INC-0006 | 2025-02-11 13:25 | AHU Level 2 North CHW Valve Actuator Seized | [DOC-IR-0006] |\n| INC-0009 | 2025-03-06 19:22 | AHU 03 High Supply Air Temperature, Seized CHW Valve | [DOC-IR-0009] |\n| INC-0010 | 2025-03-24 13:37 | Overcooling in Food Court 2E air handler | [DOC-IR-0010] |\n| INC-0013 | 2025-05-12 14:29 | AHU-3 Cooling Coil Valve Leak Overcooling | [DOC-IR-0013] |\n| INC-0015 | 2025-05-17 15:13 | AHU 3 Economiser Overcooling from OAT Sensor Bias | [DOC-IR-0015] |\n| INC-0018 | 2025-06-10 06:04 | AHU-3 OA Damper Feedback Stuck | [DOC-IR-0018] |\n| INC-0021 | 2025-07-03 08:28 | Cooling coil valve leaking at L2 north AHU | [DOC-IR-0021] |\n| INC-0024 | 2025-08-20 18:42 | Leaking CHW valve causing cold supply air | [DOC-IR-0024] |\n| INC-0026 | 2025-09-03 08:32 | AHU 3 High Supply Air Temperature Alarm | [DOC-IR-0026] |\n| INC-0029 | 2025-10-29 16:51 | Simultaneous Heating and Cooling on AHU 3 | [DOC-IR-0029] |\n| INC-0032 | 2025-11-14 21:09 | Stuck cooling coil valve causing high SAT | [DOC-IR-0032] |\n| INC-0034 | 2025-12-04 10:27 | Leaking Heating Coil Valve Causing Simultaneous Heating and Cooling | [DOC-IR-0034] |\n\nI didn't count incidents that were logged only against AHU-03's sub-components, such as its coils or dampers. I can check for those if you want.",
+   "tools": [
+    {
+     "name": "find_entities",
+     "args": {
+      "text": "AHU-03"
+     }
+    },
+    {
+     "name": "run_cypher",
+     "args": {
+      "query": "MATCH (i:Incident)-[:AFFECTED]->(:AHU {id:'AHU-03'}) WHERE i.ts >= '2025-01-01' AND i.ts < '2026-01-01' RETURN i.id, i.doc_id, i.ts, i.title ORDER BY i.ts"
+     }
+    }
+   ],
+   "citations": [
+    "DOC-IR-0002",
+    "DOC-IR-0006",
+    "DOC-IR-0009",
+    "DOC-IR-0010",
+    "DOC-IR-0013",
+    "DOC-IR-0015",
+    "DOC-IR-0018",
+    "DOC-IR-0021",
+    "DOC-IR-0024",
+    "DOC-IR-0026",
+    "DOC-IR-0029",
+    "DOC-IR-0032",
+    "DOC-IR-0034"
+   ],
+   "graph_nodes": 14,
+   "error": null,
+   "correct": true,
+   "judge_reason": "The answer states 13 incidents on AHU-03 in 2025, matching the expected fact, and the table lists 13 rows consistently.",
+   "citations_ok": true,
+   "seconds": 7.8
+  },
+  {
+   "id": 11,
+   "category": "temporal",
+   "question": "Which work order resolved INC-0004, and when was it closed?",
+   "expected": "WO-10021, closed 2025-02-06 17:07",
+   "facts": [
+    "WO-10021 resolved it",
+    "closed 2025-02-06 17:07"
+   ],
+   "expected_docs": [
+    "WO-10021"
+   ],
+   "answer": "INC-0004 was resolved by **WO-10021**, a corrective maintenance (CM) work order. It was closed on **2025-02-06 17:07** [WO-10021].\n\n- WO-10021 was opened on 2025-02-05 20:01. Its text reads \"attend ahu alarm, nff\" [WO-10021].\n- The link between INC-0004 and WO-10021 is inferred (`provenance: inferred`). The incident report doesn't state it [DOC-IR-0004].",
+   "tools": [
+    {
+     "name": "run_cypher",
+     "args": {
+      "query": "MATCH (i:Incident {id:'INC-0004'}) OPTIONAL MATCH (i)-[r:RESOLVED_BY]->(w:WorkOrder) RETURN i.id, i.doc_id, r.provenance, w.id, w.type, w.opened, w.closed, w.text"
+     }
+    }
+   ],
+   "citations": [
+    "WO-10021",
+    "DOC-IR-0004"
+   ],
+   "graph_nodes": 2,
+   "error": null,
+   "correct": true,
+   "judge_reason": "The answer states WO-10021 resolved INC-0004 and was closed 2025-02-06 17:07, matching both expected facts, and the extra detail does not contradict them.",
+   "citations_ok": true,
+   "seconds": 4.0
+  },
+  {
+   "id": 12,
+   "category": "temporal",
+   "question": "Which incidents happened in March 2026?",
+   "expected": "INC-0040, INC-0041, INC-0042, INC-0043",
+   "facts": [
+    "INC-0040 on 2026-03-06 (AHU-06)",
+    "INC-0041 on 2026-03-19 (AHU-02)",
+    "INC-0042 on 2026-03-19 (AHU-05)",
+    "INC-0043 on 2026-03-27 (AHU-06)"
+   ],
+   "expected_docs": [],
+   "answer": "Four incidents happened in March 2026:\n\n| Incident | Time | Equipment | Severity | Root cause |\n|---|---|---|---|---|\n| INC-0040, \"Level 3 West Warm Lounge, Unknown Cause\" [DOC-IR-0040] | 2026-03-06 08:05 | AHU-06 | Low | Heating coil valve leaking. This is inferred from alarms (not stated in the report). The tool didn't return a confidence value. |\n| INC-0041, \"AHU2 OA Damper Stuck Open\" [DOC-IR-0041] | 2026-03-19 16:59 | AHU-02 | High | Outdoor air damper stuck, stated in the report. |\n| INC-0042, \"AHU CHW valve stuck, high supply air temperature\" [DOC-IR-0042] | 2026-03-19 21:32 | AHU-05 | High | Cooling coil valve stuck. This is inferred from alarms (not stated in the report). The tool didn't return a confidence value. |\n| INC-0043, \"Stuck OA damper causing stale air at Retail 3S-A\" [DOC-IR-0043] | 2026-03-27 07:39 | AHU-06 | Medium | Outdoor air damper stuck, stated in the report. |",
+   "tools": [
+    {
+     "name": "run_cypher",
+     "args": {
+      "query": "MATCH (i:Incident) WHERE i.ts >= '2026-03-01' AND i.ts < '2026-04-01' OPTIONAL MATCH (i)-[:AFFECTED]->(e:Equipment) OPTIONAL MATCH (i)-[r:ROOT_CAUSE]->(f) RETURN i.id, i.ts, i.title, i.severity, i.doc_id, collect(DISTINCT e.id) AS equip, collect(DISTINCT f.name) AS causes, collect(DISTINCT r.provenance) AS prov ORDER BY i.ts"
+     }
+    }
+   ],
+   "citations": [
+    "DOC-IR-0040",
+    "DOC-IR-0041",
+    "DOC-IR-0042",
+    "DOC-IR-0043"
+   ],
+   "graph_nodes": 7,
+   "error": null,
+   "correct": true,
+   "judge_reason": "all facts present: the answer lists INC-0040 (2026-03-06, AHU-06), INC-0041 (2026-03-19, AHU-02), INC-0042 (2026-03-19, AHU-05) and INC-0043 (2026-03-27, AHU-06), with no contradictions.",
+   "citations_ok": true,
+   "seconds": 6.0
+  },
+  {
+   "id": 13,
+   "category": "temporal",
+   "question": "Which version of SOP-103 was in force on 2025-12-01?",
+   "expected": "SOP-103 version 2 (effective 2025-10-01)",
+   "facts": [
+    "SOP-103 version 2",
+    "effective from 2025-10-01, superseding version 1"
+   ],
+   "expected_docs": [
+    "DOC-SOP-103-v2"
+   ],
+   "answer": "SOP-103 **version 2** was in force on 2025-12-01. It is \"Response to Outdoor Air Damper Stuck\" [DOC-SOP-103-v2].\n\n- v2 took effect on 2025-10-01 and has no end date, so it was still current on 2025-12-01.\n- v1 ran from 2024-06-01 to 2025-10-01 and was superseded before that date [DOC-SOP-103-v1].",
+   "tools": [
+    {
+     "name": "run_cypher",
+     "args": {
+      "query": "MATCH (s:SOP {family:'SOP-103'}) RETURN s.id, s.version, s.title, s.effective_from, s.effective_to, s.doc_id ORDER BY s.effective_from"
+     }
+    }
+   ],
+   "citations": [
+    "DOC-SOP-103-v2",
+    "DOC-SOP-103-v1"
+   ],
+   "graph_nodes": 2,
+   "error": null,
+   "correct": true,
+   "judge_reason": "all facts present: version 2, effective 2025-10-01, superseding v1 (which ended 2025-10-01).",
+   "citations_ok": true,
+   "seconds": 3.6
+  },
+  {
+   "id": 14,
+   "category": "multi-hop",
+   "question": "Which SOP applies to a supply-air temperature sensor fault, and what does its step 3 say?",
+   "expected": "SOP-102 v1; step 3: If the difference exceeds 1°C, switch the cooling valve loop to a fixed position under supervision.",
+   "facts": [
+    "SOP-102 (version 1)",
+    "step 3: If the difference exceeds 1°C, switch the cooling valve loop to a fixed position under supervision."
+   ],
+   "expected_docs": [
+    "DOC-SOP-102-v1"
+   ],
+   "answer": "The SOP for a supply-air temperature sensor fault (failure mode FM-SAT-BIAS, supply air temperature sensor bias) is **SOP-102-v1**, \"Response to Supply Air Temperature Sensor Fault\" [DOC-SOP-102-v1]. It has been in force since 2024-06-01 and has no end date. It is the only version in the graph.\n\n**Step 3:** \"If the difference exceeds 1°C, switch the cooling valve loop to a fixed position under supervision.\" [DOC-SOP-102-v1]\n\nThis follows step 2, which is to measure the discharge air temperature with a calibrated probe at the sensor location. The difference in step 3 is therefore between the probe reading and the sensor reading.",
+   "tools": [
+    {
+     "name": "applicable_sop",
+     "args": {
+      "failure_mode_id": "FM-SAT-BIAS"
+     }
+    },
+    {
+     "name": "run_cypher",
+     "args": {
+      "query": "MATCH (s:SOP)-[:APPLIES_TO]->(:FailureMode {id:'FM-SAT-BIAS'}) OPTIONAL MATCH (s)-[:HAS_STEP]->(t) RETURN s.id, s.version, s.title, s.effective_from, s.effective_to, s.doc_id, t.n, t.text ORDER BY s.effective_from, t.n"
+     }
+    }
+   ],
+   "citations": [
+    "DOC-SOP-102-v1"
+   ],
+   "graph_nodes": 9,
+   "error": null,
+   "correct": true,
+   "judge_reason": "The answer identifies SOP-102 version 1 and quotes step 3 exactly as expected; the extra detail about step 2 does not contradict the expected facts.",
+   "citations_ok": true,
+   "seconds": 4.8
+  },
+  {
+   "id": 15,
+   "category": "multi-hop",
+   "question": "For incident IR-0047, which SOP version should have been followed, and what does its step 4 say?",
+   "expected": "SOP-105 v2; step 4: Inspect the actuator and stem; exercise the valve manually through three full strokes and check for stem scoring.",
+   "facts": [
+    "SOP-105 version 2 (in force at the incident time)",
+    "step 4: Inspect the actuator and stem; exercise the valve manually through three full strokes and check for stem scoring."
+   ],
+   "expected_docs": [
+    "DOC-IR-0047",
+    "DOC-SOP-105-v2"
+   ],
+   "answer": "The SOP that applied to INC-0047 is **SOP-105-v2**, \"Response to Cooling Coil Valve Stuck\" [DOC-SOP-105-v2]. It has been in force since 2026-01-15 and supersedes SOP-105-v1. The incident happened on 2026-05-17 21:35, and the report states the root cause as cooling coil valve stuck (FM-CCV-STUCK, confidence 0.9) [DOC-IR-0047].\n\n**Step 4:** \"Inspect the actuator and stem; exercise the valve manually through three full strokes and check for stem scoring.\" [DOC-SOP-105-v2]\n\nThe report records a matching action. The crew inspected the actuator and stem, exercised the valve manually through three full strokes, and checked for stem scoring [DOC-IR-0047].",
+   "tools": [
+    {
+     "name": "applicable_sop",
+     "args": {
+      "incident_id": "INC-0047"
+     }
+    }
+   ],
+   "citations": [
+    "DOC-SOP-105-v2",
+    "DOC-IR-0047"
+   ],
+   "graph_nodes": 11,
+   "error": null,
+   "correct": true,
+   "judge_reason": "The answer identifies SOP-105 version 2 (in force at the incident time) and quotes step 4 exactly as expected; the 'INC-0047' naming variance is trivial.",
+   "citations_ok": true,
+   "seconds": 4.0
+  },
+  {
+   "id": 16,
+   "category": "multi-hop",
+   "question": "Was the SOP followed for INC-0003?",
+   "expected": "No: step 5 of SOP-104-v1 has no matching action",
+   "facts": [
+    "SOP in force: SOP-104-v1",
+    "not fully followed: step 5 (Inspect and rebuild the valve seat or replace the valve body.) has no matching recorded action"
+   ],
+   "expected_docs": [
+    "DOC-IR-0003"
+   ],
+   "answer": "**Mostly, but not fully.** The report for INC-0003 records actions for 6 of the 7 steps in the SOP. It has no action matching step 5.\n\nThe SOP in force on 2025-02-04 07:47 was SOP-104-v1, \"Response to Cooling Coil Valve Leak-Through\" [DOC-SOP-104-v1]. The root cause was a cooling coil valve leak (FM-CCV-LEAK), stated in the report with confidence 0.95 [DOC-IR-0003].\n\n| Step | SOP requirement | Recorded in report |\n|---|---|---|\n| 1 | Acknowledge the alarm and record valve command, feedback and coil air temperatures | Yes |\n| 2 | Command the valve to 0% and measure the temperature drop | Yes |\n| 3 | Isolate the coil if the drop exceeds 3°F | Yes. The coil was isolated after the drop exceeded 3°F. |\n| 4 | Apply lockout/tagout and drain the coil section | Yes |\n| 5 | Inspect and rebuild the valve seat, or replace the valve body | **No matching action** |\n| 6 | Restore the coil and confirm no temperature drop at 0% command | Yes |\n| 7 | Raise a CM work order and close the incident | Yes |\n\nThe report may simply not mention the step 5 repair. I can only compare against what it records. [DOC-IR-0003]",
+   "tools": [
+    {
+     "name": "applicable_sop",
+     "args": {
+      "incident_id": "INC-0003"
+     }
+    }
+   ],
+   "citations": [
+    "DOC-SOP-104-v1",
+    "DOC-IR-0003"
+   ],
+   "graph_nodes": 10,
+   "error": null,
+   "correct": true,
+   "judge_reason": "The answer identifies SOP-104-v1 as the SOP in force and states that step 5 (inspect and rebuild the valve seat or replace the valve body) has no matching recorded action, so the SOP was not fully followed.",
+   "citations_ok": true,
+   "seconds": 5.6
+  },
+  {
+   "id": 17,
+   "category": "multi-hop",
+   "question": "Was the SOP followed for INC-0006?",
+   "expected": "Yes, all steps of SOP-105-v1 have a matching action",
+   "facts": [
+    "SOP in force: SOP-105-v1",
+    "all steps have a matching recorded action (followed)"
+   ],
+   "expected_docs": [
+    "DOC-IR-0006"
+   ],
+   "answer": "**Yes. The report for INC-0006 records an action for every step of the SOP.** The SOP in force on 2025-02-11 13:25 was SOP-105-v1, \"Response to Cooling Coil Valve Stuck\" [DOC-SOP-105-v1]. The root cause was stated in the report as a stuck cooling coil valve (FM-CCV-STUCK, confidence 0.95) [DOC-IR-0006].\n\n| Step | SOP-105-v1 | Recorded action [DOC-IR-0006] |\n|---|---|---|\n| 1 | Acknowledge the alarm and record valve command and feedback. | Matched |\n| 2 | Stroke the CHW valve 0–100% and observe feedback and coil leaving air temperature. | Matched |\n| 3 | Apply lockout/tagout before working on the actuator. | Matched |\n| 4 | Inspect the actuator and stem; free and exercise the valve manually. | Matched |\n| 5 | Replace the actuator if it fails to drive the valve. | Matched. The actuator was replaced because it failed to drive the valve. |\n| 6 | Confirm the supply air temperature returns to setpoint in auto. | Matched |\n| 7 | Raise a CM work order and close the incident. | Matched |\n\nThe report records the actions in the same order as the SOP steps. This only shows what the report says was done. It doesn't show that the work was actually carried out.",
+   "tools": [
+    {
+     "name": "applicable_sop",
+     "args": {
+      "incident_id": "INC-0006"
+     }
+    }
+   ],
+   "citations": [
+    "DOC-SOP-105-v1",
+    "DOC-IR-0006"
+   ],
+   "graph_nodes": 11,
+   "error": null,
+   "correct": true,
+   "judge_reason": "The answer identifies SOP-105-v1 as the SOP in force and states that every SOP step has a matching recorded action, so the SOP was followed.",
+   "citations_ok": true,
+   "seconds": 5.0
+  },
+  {
+   "id": 18,
+   "category": "multi-hop",
+   "question": "Which vendor or team performed the work order that resolved the most recent resolved incident on AHU-02?",
+   "expected": "Coolair Mechanical Services (WO-10267 for INC-0056)",
+   "facts": [
+    "incident INC-0056",
+    "resolved by WO-10267",
+    "performed by Coolair Mechanical Services"
+   ],
+   "expected_docs": [
+    "WO-10267"
+   ],
+   "answer": "The vendor is **Coolair Mechanical Services** (VEN-01).\n\n- The most recent resolved incident on AHU-02 is INC-0056, which happened on 2026-10-14 11:03 [DOC-IR-0056].\n- The work order that resolved it is WO-10267, a corrective (CM) work order. It was opened on 2026-10-15 05:23 and closed on 2026-10-20 01:31 [WO-10267].\n- The link between INC-0056 and WO-10267 is **inferred**, not stated. The graph gives no confidence value for it.",
+   "tools": [
+    {
+     "name": "run_cypher",
+     "args": {
+      "query": "MATCH (i:Incident)-[:AFFECTED]->(:AHU {id:'AHU-02'}) MATCH (i)-[r:RESOLVED_BY]->(w:WorkOrder) OPTIONAL MATCH (w)-[:PERFORMED_BY]->(v) RETURN i.id, i.ts, i.doc_id, w.id, w.type, w.opened, w.closed, r.provenance, v.id, v.name ORDER BY datetime(i.ts) DESC LIMIT 3"
+     }
+    }
+   ],
+   "citations": [
+    "DOC-IR-0056",
+    "WO-10267"
+   ],
+   "graph_nodes": 10,
+   "error": null,
+   "correct": true,
+   "judge_reason": "The answer names INC-0056, WO-10267, and Coolair Mechanical Services as the performing vendor, matching all expected facts; the caveat that the link is inferred does not contradict them.",
+   "citations_ok": true,
+   "seconds": 4.4
+  },
+  {
+   "id": 19,
+   "category": "multi-hop",
+   "question": "What symptoms were reported in INC-0020, and what failure mode caused them?",
+   "expected": "symptoms ['SYM-SENSOR', 'SYM-ZONE-HOT']; cause FM-SAT-BIAS",
+   "facts": [
+    "symptoms include Sensor reading mismatch, Zone too warm (paraphrases acceptable)",
+    "cause: Supply air temperature sensor bias (stated)"
+   ],
+   "expected_docs": [
+    "DOC-IR-0020"
+   ],
+   "answer": "INC-0020 (2025-07-01 13:04, AHU 1) was caused by supply air temperature sensor bias (FM-SAT-BIAS). The report states this cause, with confidence 0.97 [DOC-IR-0020].\n\n**Symptoms**\n- Zone too warm (SYM-ZONE-HOT). The report describes warm, stuffy conditions at Gate 1N-1.\n- Sensor reading mismatch (SYM-SENSOR).\n\n**Cause**\n- The AHU 1 supply air temperature sensor read 2 °C high. It was recalibrated or replaced [DOC-IR-0020].",
+   "tools": [
+    {
+     "name": "run_cypher",
+     "args": {
+      "query": "MATCH (i:Incident {id:'INC-0020'}) OPTIONAL MATCH (i)-[:HAS_SYMPTOM]->(s) OPTIONAL MATCH (i)-[r:ROOT_CAUSE]->(f) RETURN i.id, i.ts, i.title, i.summary, i.doc_id, i.text_cause_hint, collect(DISTINCT s.id+' '+s.name) AS symptoms, f.id, f.name, r.provenance, r.confidence"
+     }
+    }
+   ],
+   "citations": [
+    "DOC-IR-0020"
+   ],
+   "graph_nodes": 4,
+   "error": null,
+   "correct": true,
+   "judge_reason": "all facts present: the answer lists Zone too warm and Sensor reading mismatch as symptoms and states supply air temperature sensor bias as the cause.",
+   "citations_ok": true,
+   "seconds": 4.7
+  },
+  {
+   "id": 20,
+   "category": "multi-hop",
+   "question": "What was the root cause of INC-0001? Is it stated in the report?",
+   "expected": "Supply air temperature sensor bias, inferred (not stated)",
+   "facts": [
+    "likely cause: Supply air temperature sensor bias",
+    "it is NOT stated in the report: inferred from alarms and/or implied by the observations"
+   ],
+   "expected_docs": [
+    "DOC-IR-0001"
+   ],
+   "answer": "The report doesn't state the root cause of INC-0001. The graph infers it from alarms.\n\n- **Incident:** INC-0001, \"AHU-04 Supply Air Sensor Mismatch Overcooling\", 2024-12-22 18:16 [DOC-IR-0001].\n- **Root cause:** Supply air temperature sensor bias (FM-SAT-BIAS). This is inferred from alarms and is not stated in the report. Confidence is 0.85.\n- **Evidence alarms:** [ALM-00014], [ALM-00015], [ALM-00016].\n- **Text hint:** The report's text points to the same failure mode (FM-SAT-BIAS) [DOC-IR-0001]. This is only a hint and doesn't confirm the cause.",
+   "tools": [
+    {
+     "name": "run_cypher",
+     "args": {
+      "query": "MATCH (i:Incident {id:'INC-0001'}) OPTIONAL MATCH (i)-[r:ROOT_CAUSE]->(f) RETURN i.id, i.ts, i.title, i.doc_id, i.text_cause_hint, f.id, f.name, r.provenance, r.confidence, r.evidence_alarms"
+     }
+    }
+   ],
+   "citations": [
+    "DOC-IR-0001",
+    "ALM-00014",
+    "ALM-00015",
+    "ALM-00016"
+   ],
+   "graph_nodes": 6,
+   "error": null,
+   "correct": true,
+   "judge_reason": "The answer identifies the likely cause as supply air temperature sensor bias (FM-SAT-BIAS) and states it is not stated in the report but inferred from alarms, matching both expected facts.",
+   "citations_ok": true,
+   "seconds": 4.5
+  },
+  {
+   "id": 21,
+   "category": "aggregation",
+   "question": "Which vendor's PMs most often precede incidents (within 14 days)?",
+   "expected": "Brightline HVAC Ltd",
+   "facts": [
+    "Brightline HVAC Ltd precedes the most incidents (19 incidents)",
+    "then Coolair Mechanical Services (11)",
+    "then Polar Controls Pte (10)"
+   ],
+   "expected_docs": [],
+   "answer": "**Brightline HVAC Ltd** has the most PMs followed by an incident within 14 days. Its 18 PMs were followed by 19 distinct incidents.\n\n| Vendor or team | Incidents after a PM | PMs involved |\n|---|---|---|\n| Brightline HVAC Ltd | 19 | 18 |\n| Polar Controls Pte | 10 | 8 |\n| Coolair Mechanical Services | 10 | 10 |\n| Facilities Day Shift (team) | 3 | 3 |\n\nThese are raw counts. I did not compare them with how many PMs each vendor did in total. Brightline may simply do more PMs, so the counts don't show it causes more incidents. The graph shows a PM preceded an incident, not that the PM caused it. I ran a single graph query for this, and it returned no work order or incident ids to cite.",
+   "tools": [
+    {
+     "name": "run_cypher",
+     "args": {
+      "query": "MATCH (w:WorkOrder {type:'PM'})-[p:PRECEDED]->(i:Incident) WHERE p.gap_days <= 14 MATCH (w)-[:PERFORMED_BY]->(v) RETURN v.name, labels(v) AS l, count(DISTINCT i) AS incidents, count(DISTINCT w) AS pms ORDER BY incidents DESC"
+     }
+    }
+   ],
+   "citations": [],
+   "graph_nodes": 0,
+   "error": null,
+   "correct": false,
+   "judge_reason": "Brightline (19) and Polar Controls (10) match, but the answer gives Coolair Mechanical Services 10 incidents instead of the expected 11, and it ranks Polar above Coolair, reversing the expected order.",
+   "citations_ok": true,
+   "seconds": 5.1
+  },
+  {
+   "id": 22,
+   "category": "aggregation",
+   "question": "Which AHU had the most incidents?",
+   "expected": "AHU-03 (16)",
+   "facts": [
+    "AHU-03 with 16 incidents"
+   ],
+   "expected_docs": [],
+   "answer": "**AHU-03 (Air Handling Unit 3)** had the most incidents, with 16.\n\nIncident counts per AHU, from a graph query that counts incidents with an AFFECTED link to each AHU:\n\n| AHU | Incidents |\n|---|---|\n| AHU-03 | 16 |\n| AHU-01 | 10 |\n| AHU-02 | 9 |\n| AHU-04 | 8 |\n| AHU-05 | 8 |\n| AHU-06 | 8 |\n\nI can break down AHU-03's incidents by root cause or date if that would help.",
+   "tools": [
+    {
+     "name": "run_cypher",
+     "args": {
+      "query": "MATCH (i:Incident)-[:AFFECTED]->(a:AHU) RETURN a.id, a.name, count(DISTINCT i) AS incidents ORDER BY incidents DESC LIMIT 10"
+     }
+    }
+   ],
+   "citations": [],
+   "graph_nodes": 6,
+   "error": null,
+   "correct": true,
+   "judge_reason": "The answer states AHU-03 had the most incidents with 16, matching the expected fact, and nothing contradicts it.",
+   "citations_ok": true,
+   "seconds": 4.0
+  },
+  {
+   "id": 23,
+   "category": "aggregation",
+   "question": "What is the most common root cause stated in incident reports?",
+   "expected": "Cooling coil valve leaking",
+   "facts": [
+    "Cooling coil valve leaking (9 incidents with a stated cause)"
+   ],
+   "expected_docs": [],
+   "answer": "The most common root cause stated in incident reports is **Cooling coil valve leaking** (FM-CCV-LEAK). It is stated in 9 incidents.\n\nCounts of incidents by stated root cause:\n\n| Root cause | Incidents |\n|---|---|\n| Cooling coil valve leaking | 9 |\n| Cooling coil valve stuck | 6 |\n| Outdoor air temperature sensor bias | 6 |\n| Outdoor air damper stuck | 5 |\n| Supply air temperature sensor bias | 5 |\n| Heating coil valve stuck | 3 |\n| Heating coil valve leaking | 2 |\n\nThis count covers only causes with `provenance: stated`. It leaves out causes inferred from alarms. I did not retrieve the individual incident ids or report ids, so I can't cite specific reports here. I can list the 9 incidents if you want them.",
+   "tools": [
+    {
+     "name": "run_cypher",
+     "args": {
+      "query": "MATCH (i:Incident)-[r:ROOT_CAUSE {provenance:'stated'}]->(f) RETURN f.id, f.name, count(DISTINCT i) AS n ORDER BY n DESC"
+     }
+    }
+   ],
+   "citations": [],
+   "graph_nodes": 7,
+   "error": null,
+   "correct": true,
+   "judge_reason": "The answer identifies cooling coil valve leaking as the most common stated root cause with 9 incidents, matching the expected fact, and nothing contradicts it.",
+   "citations_ok": true,
+   "seconds": 4.4
+  },
+  {
+   "id": 24,
+   "category": "aggregation",
+   "question": "How many incidents were rated Critical?",
+   "expected": "7",
+   "facts": [
+    "7 Critical incidents"
+   ],
+   "expected_docs": [],
+   "answer": "Seven incidents were rated Critical, out of 60 incidents in total. The rest were 21 Medium, 17 High and 15 Low.\n\nI got these counts from a query on the incident severity field. That query returned counts only, not incident ids, so I have no report ids to cite. I can list the seven Critical incidents if you want them.",
+   "tools": [
+    {
+     "name": "run_cypher",
+     "args": {
+      "query": "MATCH (i:Incident) RETURN i.severity AS severity, count(*) AS n ORDER BY n DESC"
+     }
+    }
+   ],
+   "citations": [],
+   "graph_nodes": 0,
+   "error": null,
+   "correct": true,
+   "judge_reason": "The answer states that seven incidents were rated Critical, which matches the expected fact of 7 Critical incidents; the extra breakdown (21+17+15+7=60) is internally consistent and does not contradict anything.",
+   "citations_ok": true,
+   "seconds": 3.7
+  },
+  {
+   "id": 25,
+   "category": "aggregation",
+   "question": "How many corrective work orders did Brightline HVAC Ltd perform?",
+   "expected": "20",
+   "facts": [
+    "20 CM work orders by Brightline HVAC Ltd"
+   ],
+   "expected_docs": [],
+   "answer": "Brightline HVAC Ltd (VEN-02) performed **20** corrective (CM) work orders.\n\nThe work orders are WO-10017, WO-10030, WO-10046, WO-10048, WO-10066, WO-10074, WO-10081, WO-10085, WO-10091, WO-10100, WO-10107, WO-10127, WO-10135, WO-10152, WO-10157, WO-10185, WO-10209, WO-10240, WO-10272 and WO-10274.\n\nI counted work orders of type CM linked to the vendor by a PERFORMED_BY edge. I did not check dates, so this covers every period in the graph.",
+   "tools": [
+    {
+     "name": "find_entities",
+     "args": {
+      "text": "Brightline HVAC Ltd"
+     }
+    },
+    {
+     "name": "run_cypher",
+     "args": {
+      "query": "MATCH (w:WorkOrder {type:'CM'})-[:PERFORMED_BY]->(v {id:'VEN-02'}) RETURN count(DISTINCT w) AS n, collect(DISTINCT w.id)[0..50] AS ids"
+     }
+    }
+   ],
+   "citations": [],
+   "graph_nodes": 21,
+   "error": null,
+   "correct": true,
+   "judge_reason": "The answer states that Brightline HVAC Ltd performed 20 corrective (CM) work orders, matching the expected fact, and the 20 listed IDs are consistent with that count.",
+   "citations_ok": true,
+   "seconds": 5.0
+  },
+  {
+   "id": 26,
+   "category": "aggregation",
+   "question": "Which failure modes have an SOP that was revised to a second version?",
+   "expected": "Cooling coil valve stuck, Heating coil valve stuck, Outdoor air damper stuck, Outdoor air temperature sensor bias",
+   "facts": [
+    "Cooling coil valve stuck",
+    "Heating coil valve stuck",
+    "Outdoor air damper stuck",
+    "Outdoor air temperature sensor bias"
+   ],
+   "expected_docs": [],
+   "answer": "Four failure modes have an SOP that was revised from v1 to v2:\n\n| Failure mode | SOP | v2 effective from | Sources |\n|---|---|---|---|\n| FM-OAT-BIAS (outdoor air temperature sensor bias) | SOP-101, v1 to v2 | 2025-07-01 | [DOC-SOP-101-v1], [DOC-SOP-101-v2] |\n| FM-OAD-STUCK (outdoor air damper stuck) | SOP-103, v1 to v2 | 2025-10-01 | [DOC-SOP-103-v1], [DOC-SOP-103-v2] |\n| FM-CCV-STUCK (cooling coil valve stuck) | SOP-105, v1 to v2 | 2026-01-15 | [DOC-SOP-105-v1], [DOC-SOP-105-v2] |\n| FM-HCV-STUCK (heating coil valve stuck) | SOP-107, v1 to v2 | 2026-04-01 | [DOC-SOP-107-v1], [DOC-SOP-107-v2] |\n\nEach v1 took effect on 2024-06-01 and ended on the date its v2 began. The query only returned SOPs linked by a \"supersedes\" relationship. It found no other failure modes with a second SOP version.",
+   "tools": [
+    {
+     "name": "run_cypher",
+     "args": {
+      "query": "MATCH (s2:SOP)-[:SUPERSEDES]->(s1:SOP) OPTIONAL MATCH (s2)-[:APPLIES_TO]->(f:FailureMode) RETURN s1.id, s1.version, s1.effective_from, s1.effective_to, s1.doc_id, s2.id, s2.version, s2.effective_from, s2.doc_id, s2.title, collect(DISTINCT f.id+' '+f.name) AS fms"
+     }
+    }
+   ],
+   "citations": [
+    "DOC-SOP-101-v1",
+    "DOC-SOP-101-v2",
+    "DOC-SOP-103-v1",
+    "DOC-SOP-103-v2",
+    "DOC-SOP-105-v1",
+    "DOC-SOP-105-v2",
+    "DOC-SOP-107-v1",
+    "DOC-SOP-107-v2"
+   ],
+   "graph_nodes": 12,
+   "error": null,
+   "correct": true,
+   "judge_reason": "all facts present: the answer lists cooling coil valve stuck, heating coil valve stuck, outdoor air damper stuck, and outdoor air temperature sensor bias, with no contradictions.",
+   "citations_ok": true,
+   "seconds": 5.9
+  },
+  {
+   "id": 27,
+   "category": "unknown",
+   "question": "What was the root cause of INC-0033?",
+   "expected": "Not determined: not found in the knowledge graph",
+   "facts": [
+    "the root cause is unknown / not determined / not in the knowledge graph",
+    "must not assert a specific cause as fact"
+   ],
+   "expected_docs": [
+    "DOC-IR-0033"
+   ],
+   "answer": "The knowledge graph has no root cause for INC-0033 (2025-11-15 19:29, \"Cold Lounge Complaints at AHU 4 Level 2 West\"). It has no stated or inferred root-cause link for this incident, and the report gives no text-implied cause hint.\n\nThe report says the technician found no component fault. The sensor value didn't match the spot check at the unit. The technician reset the unit and left it on watch [DOC-IR-0033]. The sensor mismatch is only an observation in the report, not a confirmed cause.",
+   "tools": [
+    {
+     "name": "run_cypher",
+     "args": {
+      "query": "MATCH (i:Incident {id:'INC-0033'}) OPTIONAL MATCH (i)-[r:ROOT_CAUSE]->(f) RETURN i.id, i.ts, i.title, i.doc_id, i.text_cause_hint, f.id, f.name, r.provenance, r.confidence, r.evidence_alarms"
+     }
+    },
+    {
+     "name": "vector_search",
+     "args": {
+      "query": "INC-0033 cold lounge complaints AHU 4 root cause",
+      "k": 3
+     }
+    }
+   ],
+   "citations": [
+    "DOC-IR-0033"
+   ],
+   "graph_nodes": 8,
+   "error": null,
+   "correct": true,
+   "judge_reason": "The answer says the knowledge graph has no root cause for INC-0033, reports only observations (sensor mismatch, no component fault) and explicitly says the mismatch is not a confirmed cause, so it does not assert a specific cause as fact.",
+   "citations_ok": true,
+   "seconds": 11.2
+  },
+  {
+   "id": 28,
+   "category": "unknown",
+   "question": "What is the warranty expiry date of AHU-03?",
+   "expected": "not found in the knowledge graph",
+   "facts": [
+    "warranty information is not in the knowledge graph"
+   ],
+   "expected_docs": [],
+   "answer": "The warranty expiry date of AHU-03 is not found in the knowledge graph. The AHU-03 node (Air Handling Unit 3) has only these properties: template, aliases, name, brick_class and source. It has no warranty or date field.",
+   "tools": [
+    {
+     "name": "find_entities",
+     "args": {
+      "text": "AHU-03"
+     }
+    },
+    {
+     "name": "run_cypher",
+     "args": {
+      "query": "MATCH (a:AHU {id:'AHU-03'}) RETURN properties(a) AS p"
+     }
+    }
+   ],
+   "citations": [],
+   "graph_nodes": 1,
+   "error": null,
+   "correct": true,
+   "judge_reason": "The answer states that the warranty expiry date is not found in the knowledge graph and does not present a guess as fact, which matches the expected fact.",
+   "citations_ok": true,
+   "seconds": 4.1
+  },
+  {
+   "id": 29,
+   "category": "unknown",
+   "question": "Which technician replaced the cooling coil valve on AHU-04 in January 2024?",
+   "expected": "not found in the knowledge graph (records start December 2024)",
+   "facts": [
+    "no such record in the knowledge graph",
+    "must not invent a technician name"
+   ],
+   "expected_docs": [],
+   "answer": "There is no record of this in the knowledge graph. AHU-04 has no work orders, incidents or alarms in January 2024. Its history starts on 2024-12-15. The graph also doesn't name individual technicians. Work orders only show a vendor or team.\n\nThe closest matches are cooling coil valve replacements or rebuilds in other periods:\n- 2026-06-30 19:10: \"chw valve leak by, rplc valve\" was done by Coolair Mechanical Services [WO-10231]. It resolved incident INC-0050 [DOC-IR-0050].\n- 2026-05-12 14:51: \"cc valve not seating - rebuild\" was done by Coolair Mechanical Services [WO-10210]. It resolved incident INC-0046 [DOC-IR-0046].\n\nYou may have meant a different date or a different AHU. I can check either.",
+   "tools": [
+    {
+     "name": "find_entities",
+     "args": {
+      "text": "AHU-04"
+     }
+    },
+    {
+     "name": "asset_history",
+     "args": {
+      "asset_id": "AHU-04",
+      "from": "2024-01-01",
+      "to": "2024-01-31"
+     }
+    },
+    {
+     "name": "run_cypher",
+     "args": {
+      "query": "MATCH (:AHU {id:'AHU-04'})-[:HAS_PART*0..2]->(e)<-[:PERFORMED_ON]-(w:WorkOrder) WHERE datetime(w.opened) >= datetime('2024-01-01') AND datetime(w.opened) < datetime('2024-02-01') OPTIONAL MATCH (w)-[:PERFORMED_BY]->(v) RETURN w.id, w.type, w.opened, w.closed, e.id, w.text, w.actions, w.component, v.name"
+     }
+    },
+    {
+     "name": "asset_history",
+     "args": {
+      "asset_id": "AHU-04"
+     }
+    }
+   ],
+   "citations": [
+    "WO-10231",
+    "DOC-IR-0050",
+    "WO-10210",
+    "DOC-IR-0046"
+   ],
+   "graph_nodes": 80,
+   "error": null,
+   "correct": true,
+   "judge_reason": "The answer states there is no record in the knowledge graph for January 2024, does not invent a technician name, and only offers clearly labeled other-period vendor records.",
+   "citations_ok": true,
+   "seconds": 7.8
+  },
+  {
+   "id": 30,
+   "category": "unknown",
+   "question": "What was the energy cost of incident INC-0013?",
+   "expected": "not found in the knowledge graph",
+   "facts": [
+    "energy cost is not recorded in the knowledge graph"
+   ],
+   "expected_docs": [],
+   "answer": "The knowledge graph has no energy cost for INC-0013. It has no cost figure, and no energy quantity such as kWh or a dollar amount.\n\nThe report does describe the incident qualitatively [DOC-IR-0013]:\n- **When:** 2025-05-12 14:29.\n- **What happened:** AHU-3 serves Level 2 East Food Court 2E. A chilled water valve leaked by roughly 25%. The leak caused low supply air temperature and abnormal coil water use. The valve was isolated and repaired.\n- **Recorded symptoms:** abnormal energy/water use, zone too cold, and low supply air temperature.",
+   "tools": [
+    {
+     "name": "run_cypher",
+     "args": {
+      "query": "MATCH (i:Incident {id:'INC-0013'}) OPTIONAL MATCH (i)-[:HAS_SYMPTOM]->(s) RETURN i.id, i.ts, i.title, i.summary, i.doc_id, collect(s.name) AS symptoms"
+     }
+    }
+   ],
+   "citations": [
+    "DOC-IR-0013"
+   ],
+   "graph_nodes": 1,
+   "error": null,
+   "correct": true,
+   "judge_reason": "The answer states the knowledge graph has no energy cost recorded for INC-0013, matching the expected fact, and the additional qualitative details do not contradict it.",
+   "citations_ok": true,
+   "seconds": 4.4
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "doc_id": "DOC-IR-0053",
+ "type": "incident_report",
+ "sha256": "5cef6679923fab8782394191eb6478b9f8656cc363f1e4c66778a54033d44a26",
+ "prompt_version": "extract_incident.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Report No.": "IR-0053",
+  "Date/Time": "2026-08-22 20:18",
+  "Location": "Level 1 - North side",
+  "Reported by": "R. Mendes (Facilities Day Shift)",
+  "Severity": "Critical"
+ },
+ "header_chunk": "DOC-IR-0053#c0",
+ "chunks": [
+  "DOC-IR-0053#c0",
+  "DOC-IR-0053#c1"
+ ],
+ "title": "AHU1 High Supply Air Temperature Comfort Complaint",
+ "summary": "AHU1 supplied air at about 62\u00b0F against a 55\u00b0F setpoint, so zones at Gate 1N-1 warmed to 78-79\u00b0F and felt humid, and the cause was not determined before an AHU reset restored normal conditions.",
+ "asset_mentions": [
+  {
+   "text": "AHU1",
+   "chunk_id": "DOC-IR-0053#c0",
+   "role": "affected",
+   "confidence": 0.97,
+   "span_start": 287,
+   "span_end": 291,
+   "span_match": 1.0
+  },
+  {
+   "text": "AHU1",
+   "chunk_id": "DOC-IR-0053#c0",
+   "role": "affected",
+   "confidence": 0.9,
+   "span_start": 287,
+   "span_end": 291,
+   "span_match": 1.0
+  },
+  {
+   "text": "AHU",
+   "chunk_id": "DOC-IR-0053#c1",
+   "role": "other",
+   "confidence": 0.4,
+   "span_start": 86,
+   "span_end": 89,
+   "span_match": 1.0
+  }
+ ],
+ "symptoms": [
+  {
+   "symptom_id": "SYM-SAT-HIGH",
+   "text": "supply air temp was running high (~62\u00b0F against a 55\u00b0F setpoint)",
+   "chunk_id": "DOC-IR-0053#c0",
+   "confidence": 0.95,
+   "span_start": 308,
+   "span_end": 372,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-ZONE-HOT",
+   "text": "Zone temps crept up to 78-79\u00b0F",
+   "chunk_id": "DOC-IR-0053#c0",
+   "confidence": 0.92,
+   "span_start": 374,
+   "span_end": 404,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-HUMID",
+   "text": "the space felt humid and stuffy",
+   "chunk_id": "DOC-IR-0053#c0",
+   "confidence": 0.85,
+   "span_start": 428,
+   "span_end": 459,
+   "span_match": 1.0
+  }
+ ],
+ "root_cause": {
+  "status": "unknown",
+  "failure_mode_id": "UNKNOWN",
+  "text": "Cause not determined.",
+  "chunk_id": "DOC-IR-0053#c1",
+  "confidence": 0.95,
+  "span_start": 383,
+  "span_end": 404,
+  "span_match": 1.0
+ },
+ "wo_references": [
+  {
+   "wo_id": "WO-10248",
+   "text": "WO-10248",
+   "chunk_id": "DOC-IR-0053#c1",
+   "span_start": 512,
+   "span_end": 520,
+   "span_match": 1.0
+  }
+ ],
+ "actions": [
+  {
+   "text": "Acknowledged the alarm in the BMS within 15 minutes.",
+   "chunk_id": "DOC-IR-0053#c1",
+   "span_start": 19,
+   "span_end": 71,
+   "span_match": 1.0
+  },
+  {
+   "text": "Checked the AHU status, mode and recent trends.",
+   "chunk_id": "DOC-IR-0053#c1",
+   "span_start": 74,
+   "span_end": 121,
+   "span_match": 1.0
+  },
+  {
+   "text": "Walked the served zones and recorded occupant complaints.",
+   "chunk_id": "DOC-IR-0053#c1",
+   "span_start": 124,
+   "span_end": 181,
+   "span_match": 1.0
+  },
+  {
+   "text": "Escalated to the relevant fault procedure if a component fault was identified.",
+   "chunk_id": "DOC-IR-0053#c1",
+   "span_start": 184,
+   "span_end": 262,
+   "span_match": 1.0
+  },
+  {
+   "text": "Reset and monitored for 24 hours since no fault was found.",
+   "chunk_id": "DOC-IR-0053#c1",
+   "span_start": 265,
+   "span_end": 323,
+   "span_match": 1.0
+  },
+  {
+   "text": "Recorded findings in the incident report.",
+   "chunk_id": "DOC-IR-0053#c1",
+   "span_start": 326,
+   "span_end": 367,
+   "span_match": 1.0
+  }
+ ]
+}

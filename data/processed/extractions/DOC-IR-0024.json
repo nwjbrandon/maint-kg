@@ -1,0 +1,179 @@
+{
+ "doc_id": "DOC-IR-0024",
+ "type": "incident_report",
+ "sha256": "a2fdbf6b24bcff2ff1bea07bef5ddae36b5232dfcb451116e803d9f674fa72c3",
+ "prompt_version": "extract_incident.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Report No.": "IR-0024",
+  "Date/Time": "2025-08-20 18:42",
+  "Location": "L2 North",
+  "Reported by": "R. Mendes (Facilities Day Shift)",
+  "Severity": "Low",
+  "Equipment": "AHU 3"
+ },
+ "header_chunk": "DOC-IR-0024#c0",
+ "chunks": [
+  "DOC-IR-0024#c0",
+  "DOC-IR-0024#c1"
+ ],
+ "title": "Leaking CHW valve causing cold supply air",
+ "summary": "The L2 east AHU delivered about 50\u00b0F supply air with high chilled/hot water use and cold complaints in North Holdroom 2, caused by a leaking CHW valve on the cooling coil that was isolated and repaired.",
+ "asset_mentions": [
+  {
+   "text": "AHU 3",
+   "chunk_id": "DOC-IR-0024#c0",
+   "role": "affected",
+   "confidence": 1.0,
+   "from": "header",
+   "span_start": 189,
+   "span_end": 194,
+   "span_match": 1.0
+  },
+  {
+   "text": "the L2 east AHU",
+   "chunk_id": "DOC-IR-0024#c0",
+   "role": "affected",
+   "confidence": 0.95,
+   "span_start": 308,
+   "span_end": 323,
+   "span_match": 1.0
+  },
+  {
+   "text": "the unit",
+   "chunk_id": "DOC-IR-0024#c0",
+   "role": "other",
+   "confidence": 0.4,
+   "span_start": 633,
+   "span_end": 641,
+   "span_match": 1.0
+  },
+  {
+   "text": "CHW valve",
+   "chunk_id": "DOC-IR-0024#c1",
+   "role": "affected",
+   "confidence": 0.8,
+   "span_start": 139,
+   "span_end": 148,
+   "span_match": 1.0
+  },
+  {
+   "text": "the coil",
+   "chunk_id": "DOC-IR-0024#c1",
+   "role": "other",
+   "confidence": 0.5,
+   "span_start": 200,
+   "span_end": 208,
+   "span_match": 1.0
+  },
+  {
+   "text": "leaking CHW valve on the cooling coil",
+   "chunk_id": "DOC-IR-0024#c1",
+   "role": "affected",
+   "confidence": 0.85,
+   "span_start": 598,
+   "span_end": 635,
+   "span_match": 1.0
+  }
+ ],
+ "symptoms": [
+  {
+   "symptom_id": "SYM-SAT-LOW",
+   "text": "the SAT pulled down to about 50\u00b0F on the L2 east AHU and held there",
+   "chunk_id": "DOC-IR-0024#c0",
+   "confidence": 0.95,
+   "span_start": 271,
+   "span_end": 338,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-ENERGY",
+   "text": "the chilled/hot water use jumped on the energy dashboard",
+   "chunk_id": "DOC-IR-0024#c0",
+   "confidence": 0.9,
+   "span_start": 395,
+   "span_end": 451,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-ZONE-COLD",
+   "text": "Gate agents called in cold complaints from North Holdroom 2",
+   "chunk_id": "DOC-IR-0024#c0",
+   "confidence": 0.95,
+   "span_start": 522,
+   "span_end": 581,
+   "span_match": 1.0
+  }
+ ],
+ "root_cause": {
+  "status": "stated",
+  "failure_mode_id": "FM-CCV-LEAK",
+  "text": "The cause was a leaking CHW valve on the cooling coil, passing about 40%.",
+  "chunk_id": "DOC-IR-0024#c1",
+  "confidence": 0.97,
+  "span_start": 582,
+  "span_end": 655,
+  "span_match": 1.0
+ },
+ "wo_references": [
+  {
+   "wo_id": "WO-10099",
+   "text": "WO-10099",
+   "chunk_id": "DOC-IR-0024#c1",
+   "span_start": 692,
+   "span_end": 700,
+   "span_match": 1.0
+  }
+ ],
+ "actions": [
+  {
+   "text": "Acknowledged the alarm and recorded valve command, feedback and coil entering/leaving air temperatures.",
+   "chunk_id": "DOC-IR-0024#c1",
+   "span_start": 19,
+   "span_end": 122,
+   "span_match": 1.0
+  },
+  {
+   "text": "Commanded the CHW valve to 0% and measured the air temperature drop across the coil.",
+   "chunk_id": "DOC-IR-0024#c1",
+   "span_start": 125,
+   "span_end": 209,
+   "span_match": 1.0
+  },
+  {
+   "text": "Isolated the coil using the manual isolation valves when the drop exceeded 3\u00b0F with the valve closed.",
+   "chunk_id": "DOC-IR-0024#c1",
+   "span_start": 212,
+   "span_end": 313,
+   "span_match": 1.0
+  },
+  {
+   "text": "Applied lockout/tagout and drained the coil section as required.",
+   "chunk_id": "DOC-IR-0024#c1",
+   "span_start": 316,
+   "span_end": 380,
+   "span_match": 1.0
+  },
+  {
+   "text": "Inspected and rebuilt the valve seat or replaced the valve body.",
+   "chunk_id": "DOC-IR-0024#c1",
+   "span_start": 383,
+   "span_end": 447,
+   "span_match": 1.0
+  },
+  {
+   "text": "Restored the coil and confirmed no temperature drop at 0% command.",
+   "chunk_id": "DOC-IR-0024#c1",
+   "span_start": 450,
+   "span_end": 516,
+   "span_match": 1.0
+  },
+  {
+   "text": "Raised a CM work order and closed the incident.",
+   "chunk_id": "DOC-IR-0024#c1",
+   "span_start": 519,
+   "span_end": 566,
+   "span_match": 1.0
+  }
+ ]
+}

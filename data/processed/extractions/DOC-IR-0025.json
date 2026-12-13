@@ -1,0 +1,161 @@
+{
+ "doc_id": "DOC-IR-0025",
+ "type": "incident_report",
+ "sha256": "a6d44a0375af2dc3c7fcb614b2acc628c118add4ed312e0f265f7a3110a145b1",
+ "prompt_version": "extract_incident.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Report No.": "IR-0025",
+  "Date/Time": "2025-08-21 07:03",
+  "Location": "Level 2 South",
+  "Reported by": "D. Novak (Terminal Ops)",
+  "Severity": "Medium",
+  "Equipment": "AHU-04"
+ },
+ "header_chunk": "DOC-IR-0025#c0",
+ "chunks": [
+  "DOC-IR-0025#c0",
+  "DOC-IR-0025#c1"
+ ],
+ "title": "Retail 2S-B warm complaint from SAT sensor mismatch",
+ "summary": "A warm complaint in Retail 2S-B was traced to a supply air temperature reading in the BMS that differed by about 4\u00b0C from a handheld probe measurement at the Level 2 South air handler, and the sensor was recalibrated or replaced.",
+ "asset_mentions": [
+  {
+   "text": "AHU-04",
+   "chunk_id": "DOC-IR-0025#c0",
+   "role": "affected",
+   "confidence": 1.0,
+   "from": "header",
+   "span_start": 188,
+   "span_end": 194,
+   "span_match": 1.0
+  },
+  {
+   "text": "the air handler feeding Level 2 South",
+   "chunk_id": "DOC-IR-0025#c0",
+   "role": "affected",
+   "confidence": 0.9,
+   "span_start": 315,
+   "span_end": 352,
+   "span_match": 1.0
+  },
+  {
+   "text": "the unit",
+   "chunk_id": "DOC-IR-0025#c0",
+   "role": "affected",
+   "confidence": 0.5,
+   "span_start": 399,
+   "span_end": 407,
+   "span_match": 1.0
+  },
+  {
+   "text": "Cooling valve",
+   "chunk_id": "DOC-IR-0025#c0",
+   "role": "other",
+   "confidence": 0.6,
+   "span_start": 565,
+   "span_end": 578,
+   "span_match": 1.0
+  },
+  {
+   "text": "the cooling valve loop",
+   "chunk_id": "DOC-IR-0025#c1",
+   "role": "other",
+   "confidence": 0.5,
+   "span_start": 213,
+   "span_end": 235,
+   "span_match": 1.0
+  }
+ ],
+ "symptoms": [
+  {
+   "symptom_id": "SYM-ZONE-HOT",
+   "text": "Zone temps crept up to 78-79\u00b0F",
+   "chunk_id": "DOC-IR-0025#c0",
+   "confidence": 0.95,
+   "span_start": 257,
+   "span_end": 287,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-SENSOR",
+   "text": "It read about 4\u00b0C different from the BMS supply air point, so the sensor value did not match the spot check",
+   "chunk_id": "DOC-IR-0025#c0",
+   "confidence": 0.95,
+   "span_start": 456,
+   "span_end": 563,
+   "span_match": 1.0
+  }
+ ],
+ "root_cause": {
+  "status": "implied",
+  "failure_mode_id": "FM-SAT-BIAS",
+  "text": "It read about 4\u00b0C different from the BMS supply air point, so the sensor value did not match the spot check",
+  "chunk_id": "DOC-IR-0025#c0",
+  "confidence": 0.6,
+  "span_start": 456,
+  "span_end": 563,
+  "span_match": 1.0
+ },
+ "wo_references": [
+  {
+   "wo_id": "WO-10100",
+   "text": "Corrective work order WO-10100 raised (Brightline HVAC Ltd).",
+   "chunk_id": "DOC-IR-0025#c1",
+   "span_start": 648,
+   "span_end": 708,
+   "span_match": 1.0
+  }
+ ],
+ "actions": [
+  {
+   "text": "Acknowledged the alarm and trended supply air temperature against setpoint for the last 24 hours.",
+   "chunk_id": "DOC-IR-0025#c1",
+   "span_start": 19,
+   "span_end": 116,
+   "span_match": 1.0
+  },
+  {
+   "text": "Measured discharge air temperature with a calibrated probe at the sensor location.",
+   "chunk_id": "DOC-IR-0025#c1",
+   "span_start": 119,
+   "span_end": 201,
+   "span_match": 1.0
+  },
+  {
+   "text": "Switched the cooling valve loop to a fixed position under supervision since the difference exceeded 1\u00b0C.",
+   "chunk_id": "DOC-IR-0025#c1",
+   "span_start": 204,
+   "span_end": 308,
+   "span_match": 1.0
+  },
+  {
+   "text": "Applied lockout/tagout before opening the duct access panel.",
+   "chunk_id": "DOC-IR-0025#c1",
+   "span_start": 311,
+   "span_end": 371,
+   "span_match": 1.0
+  },
+  {
+   "text": "Recalibrated or replaced the sensor and recorded as-found/as-left values.",
+   "chunk_id": "DOC-IR-0025#c1",
+   "span_start": 374,
+   "span_end": 447,
+   "span_match": 1.0
+  },
+  {
+   "text": "Restored automatic control and confirmed SAT held setpoint within \u00b11\u00b0C.",
+   "chunk_id": "DOC-IR-0025#c1",
+   "span_start": 450,
+   "span_end": 521,
+   "span_match": 1.0
+  },
+  {
+   "text": "Raised a CM work order and closed the incident.",
+   "chunk_id": "DOC-IR-0025#c1",
+   "span_start": 524,
+   "span_end": 571,
+   "span_match": 1.0
+  }
+ ]
+}

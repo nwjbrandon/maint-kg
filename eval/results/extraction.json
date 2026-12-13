@@ -1,0 +1,172 @@
+{
+ "meta": {
+  "date": "2026-12-13",
+  "extractor": "bedrock:global.anthropic.claude-sonnet-5-5"
+ },
+ "kg": {
+  "relations": {
+   "AFFECTED (asset resolution)": {
+    "precision": 1.0,
+    "recall": 0.983,
+    "f1": 0.992,
+    "tp": 59,
+    "pred": 59,
+    "gold": 60
+   },
+   "ROOT_CAUSE (stated)": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 36,
+    "pred": 36,
+    "gold": 36
+   },
+   "ROOT_CAUSE (inferred) vs implied/unknown": {
+    "precision": 1.0,
+    "recall": 0.75,
+    "f1": 0.857,
+    "tp": 18,
+    "pred": 18,
+    "gold": 24
+   },
+   "ROOT_CAUSE (any) vs all true causes": {
+    "precision": 1.0,
+    "recall": 0.9,
+    "f1": 0.947,
+    "tp": 54,
+    "pred": 54,
+    "gold": 60
+   },
+   "RESOLVED_BY": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 58,
+    "pred": 58,
+    "gold": 58
+   },
+   "RESOLVED_BY (stated in text)": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 27,
+    "pred": 27,
+    "gold": 27
+   },
+   "SHOULD_FOLLOW": {
+    "precision": 1.0,
+    "recall": 0.9,
+    "f1": 0.947,
+    "tp": 54,
+    "pred": 54,
+    "gold": 60
+   },
+   "HAS_SYMPTOM": {
+    "precision": 0.94,
+    "recall": 0.953,
+    "f1": 0.947,
+    "tp": 142,
+    "pred": 151,
+    "gold": 149
+   },
+   "PERFORMED_ON (WO -> asset)": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 282,
+    "pred": 282,
+    "gold": 282
+   }
+  },
+  "affected_by_reference_style": {
+   "registered": {
+    "n": 23,
+    "correct": 23
+   },
+   "descriptive": {
+    "n": 26,
+    "correct": 26
+   },
+   "ambiguous": {
+    "n": 3,
+    "correct": 2,
+    "unlinked": 1
+   },
+   "unregistered": {
+    "n": 8,
+    "correct": 8
+   }
+  },
+  "review_queue": {
+   "total": 74,
+   "by_kind": {
+    "asset_mention": 54,
+    "symptom": 20
+   },
+   "asset_mentions_whose_incident_was_unresolved": 4
+  },
+  "errors": {
+   "affected_wrong": [],
+   "affected_missing": [
+    {
+     "incident": "INC-0060",
+     "true": "AHU-04",
+     "ref": "one of the level 2 air handlers"
+    }
+   ],
+   "stated_cause_wrong": [],
+   "stated_cause_missed": []
+  }
+ },
+ "maintie": {
+  "n_texts": 100,
+  "seed": 42,
+  "prompt_version": "extract_maintie.md@1",
+  "class_mapping": {
+   "PhysicalObject": "Equipment",
+   "Activity": "Action",
+   "State": "Symptom",
+   "Process": "Symptom",
+   "Property": "Symptom"
+  },
+  "exact_span": {
+   "precision": 0.825,
+   "recall": 0.645,
+   "f1": 0.724,
+   "tp": 198,
+   "pred": 240,
+   "gold": 307
+  },
+  "per_class_exact": {
+   "Equipment": {
+    "precision": 0.678,
+    "recall": 0.461,
+    "f1": 0.548,
+    "tp": 82,
+    "pred": 121,
+    "gold": 178
+   },
+   "Action": {
+    "precision": 0.968,
+    "recall": 0.91,
+    "f1": 0.938,
+    "tp": 61,
+    "pred": 63,
+    "gold": 67
+   },
+   "Symptom": {
+    "precision": 0.982,
+    "recall": 0.887,
+    "f1": 0.932,
+    "tp": 55,
+    "pred": 56,
+    "gold": 62
+   }
+  },
+  "overlap_span": {
+   "precision": 1.0,
+   "recall": 0.971,
+   "f1": 0.985
+  }
+ }
+}

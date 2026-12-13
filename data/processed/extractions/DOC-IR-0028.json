@@ -1,0 +1,161 @@
+{
+ "doc_id": "DOC-IR-0028",
+ "type": "incident_report",
+ "sha256": "23a61bdbc1343a6a1c8d3338bcc2dd7ae14b4809ac8ff66112e794089a4d975a",
+ "prompt_version": "extract_incident.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Report No.": "IR-0028",
+  "Date/Time": "2025-09-28 15:15",
+  "Location": "L3 North",
+  "Reported by": "M. Okafor (Terminal Ops)",
+  "Severity": "Medium",
+  "Equipment": "AHU 05"
+ },
+ "header_chunk": "DOC-IR-0028#c0",
+ "chunks": [
+  "DOC-IR-0028#c0",
+  "DOC-IR-0028#c1"
+ ],
+ "title": "Leaking CHW valve causing cold gate area",
+ "summary": "Passengers at Gate 3N-2 reported cold conditions because the chilled water valve on the Level 3 North air handler's cooling coil was leaking by about 25% while commanded closed.",
+ "asset_mentions": [
+  {
+   "text": "AHU 05",
+   "chunk_id": "DOC-IR-0028#c0",
+   "role": "affected",
+   "confidence": 1.0,
+   "from": "header",
+   "span_start": 184,
+   "span_end": 190,
+   "span_match": 1.0
+  },
+  {
+   "text": "The air handler feeding Level 3 North",
+   "chunk_id": "DOC-IR-0028#c0",
+   "role": "affected",
+   "confidence": 0.95,
+   "span_start": 330,
+   "span_end": 367,
+   "span_match": 1.0
+  },
+  {
+   "text": "the unit",
+   "chunk_id": "DOC-IR-0028#c0",
+   "role": "affected",
+   "confidence": 0.6,
+   "span_start": 515,
+   "span_end": 523,
+   "span_match": 1.0
+  },
+  {
+   "text": "CHW valve",
+   "chunk_id": "DOC-IR-0028#c1",
+   "role": "affected",
+   "confidence": 0.7,
+   "span_start": 139,
+   "span_end": 148,
+   "span_match": 1.0
+  },
+  {
+   "text": "The chilled water valve on the cooling coil",
+   "chunk_id": "DOC-IR-0028#c1",
+   "role": "affected",
+   "confidence": 0.85,
+   "span_start": 583,
+   "span_end": 626,
+   "span_match": 1.0
+  }
+ ],
+ "symptoms": [
+  {
+   "symptom_id": "SYM-ZONE-COLD",
+   "text": "passengers reporting it was cold at the gate",
+   "chunk_id": "DOC-IR-0028#c0",
+   "confidence": 0.95,
+   "span_start": 249,
+   "span_end": 293,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-SAT-LOW",
+   "text": "supply air temp stayed below setpoint even with cooling commanded off",
+   "chunk_id": "DOC-IR-0028#c0",
+   "confidence": 0.9,
+   "span_start": 375,
+   "span_end": 444,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-SIMUL",
+   "text": "heating and cooling were both active at the same time",
+   "chunk_id": "DOC-IR-0028#c0",
+   "confidence": 0.9,
+   "span_start": 457,
+   "span_end": 510,
+   "span_match": 1.0
+  }
+ ],
+ "root_cause": {
+  "status": "stated",
+  "failure_mode_id": "FM-CCV-LEAK",
+  "text": "The chilled water valve on the cooling coil was leaking by about 25%, passing water even when commanded closed.",
+  "chunk_id": "DOC-IR-0028#c1",
+  "confidence": 0.97,
+  "span_start": 583,
+  "span_end": 694,
+  "span_match": 1.0
+ },
+ "wo_references": [],
+ "actions": [
+  {
+   "text": "Acknowledged the alarm and recorded valve command, feedback and coil entering/leaving air temperatures.",
+   "chunk_id": "DOC-IR-0028#c1",
+   "span_start": 19,
+   "span_end": 122,
+   "span_match": 1.0
+  },
+  {
+   "text": "Commanded the CHW valve to 0% and measured the air temperature drop across the coil.",
+   "chunk_id": "DOC-IR-0028#c1",
+   "span_start": 125,
+   "span_end": 209,
+   "span_match": 1.0
+  },
+  {
+   "text": "Isolated the coil using the manual isolation valves after the drop exceeded 3\u00b0F with the valve closed.",
+   "chunk_id": "DOC-IR-0028#c1",
+   "span_start": 212,
+   "span_end": 314,
+   "span_match": 1.0
+  },
+  {
+   "text": "Applied lockout/tagout and drained the coil section as required.",
+   "chunk_id": "DOC-IR-0028#c1",
+   "span_start": 317,
+   "span_end": 381,
+   "span_match": 1.0
+  },
+  {
+   "text": "Inspected and rebuilt the valve seat or replaced the valve body.",
+   "chunk_id": "DOC-IR-0028#c1",
+   "span_start": 384,
+   "span_end": 448,
+   "span_match": 1.0
+  },
+  {
+   "text": "Restored the coil and confirmed no temperature drop at 0% command.",
+   "chunk_id": "DOC-IR-0028#c1",
+   "span_start": 451,
+   "span_end": 517,
+   "span_match": 1.0
+  },
+  {
+   "text": "Raised a CM work order and closed the incident.",
+   "chunk_id": "DOC-IR-0028#c1",
+   "span_start": 520,
+   "span_end": 567,
+   "span_match": 1.0
+  }
+ ]
+}

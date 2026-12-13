@@ -1,0 +1,144 @@
+{
+ "doc_id": "DOC-IR-0035",
+ "type": "incident_report",
+ "sha256": "494ddebbf523ffb57bad76efb2dd2282306e06b5da0e60cffb068cdfccaa6b67",
+ "prompt_version": "extract_incident.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Report No.": "IR-0035",
+  "Date/Time": "2026-01-02 12:34",
+  "Location": "Level 3 - North side",
+  "Reported by": "R. Mendes (Facilities Day Shift)",
+  "Severity": "High",
+  "Equipment": "the air handler serving L3 east"
+ },
+ "header_chunk": "DOC-IR-0035#c0",
+ "chunks": [
+  "DOC-IR-0035#c0",
+  "DOC-IR-0035#c1",
+  "DOC-IR-0035#c2"
+ ],
+ "title": "AHU-05 OA Temperature Sensor Bias Cold Complaints",
+ "summary": "Cold complaints at Level 3 North Gate 3N-1 were traced to AHU-05's outside air temperature sensor reading about 3 degrees off, causing excess economiser opening, and the sensor was recalibrated or replaced.",
+ "asset_mentions": [
+  {
+   "text": "the air handler serving L3 east",
+   "chunk_id": "DOC-IR-0035#c0",
+   "role": "affected",
+   "confidence": 1.0,
+   "from": "header",
+   "span_start": 202,
+   "span_end": 233,
+   "span_match": 1.0
+  },
+  {
+   "text": "AHU-05",
+   "chunk_id": "DOC-IR-0035#c1",
+   "role": "affected",
+   "confidence": 0.97,
+   "span_start": 186,
+   "span_end": 192,
+   "span_match": 1.0
+  }
+ ],
+ "symptoms": [
+  {
+   "symptom_id": "SYM-ZONE-COLD",
+   "text": "cold complaints from Gate 3N-1",
+   "chunk_id": "DOC-IR-0035#c1",
+   "confidence": 0.95,
+   "span_start": 68,
+   "span_end": 98,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-SAT-LOW",
+   "text": "supply air felt cold at the diffusers",
+   "chunk_id": "DOC-IR-0035#c1",
+   "confidence": 0.75,
+   "span_start": 247,
+   "span_end": 284,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-SENSOR",
+   "text": "the sensor value did not match the spot check, it was off by a few degrees",
+   "chunk_id": "DOC-IR-0035#c1",
+   "confidence": 0.92,
+   "span_start": 346,
+   "span_end": 420,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-ECON",
+   "text": "Economiser was opening more than it should for the conditions",
+   "chunk_id": "DOC-IR-0035#c1",
+   "confidence": 0.9,
+   "span_start": 422,
+   "span_end": 483,
+   "span_match": 1.0
+  }
+ ],
+ "root_cause": {
+  "status": "stated",
+  "failure_mode_id": "FM-OAT-BIAS",
+  "text": "The outside air temperature sensor was faulty and out of calibration by about 3 degrees.",
+  "chunk_id": "DOC-IR-0035#c2",
+  "confidence": 0.96,
+  "span_start": 693,
+  "span_end": 781,
+  "span_match": 1.0
+ },
+ "wo_references": [],
+ "actions": [
+  {
+   "text": "Acknowledged the BMS alarm and recorded OA temperature, mixed air temperature and damper positions.",
+   "chunk_id": "DOC-IR-0035#c2",
+   "span_start": 19,
+   "span_end": 118,
+   "span_match": 1.0
+  },
+  {
+   "text": "Compared the BMS OA temperature with the site weather station or a calibrated handheld probe.",
+   "chunk_id": "DOC-IR-0035#c2",
+   "span_start": 121,
+   "span_end": 214,
+   "span_match": 1.0
+  },
+  {
+   "text": "Placed the economiser in fixed minimum-OA mode and notified the BMS contractor because the difference exceeded 1.0\u00b0C.",
+   "chunk_id": "DOC-IR-0035#c2",
+   "span_start": 217,
+   "span_end": 334,
+   "span_match": 1.0
+  },
+  {
+   "text": "Inspected sensor wiring, housing and radiation shield for damage or direct sun exposure.",
+   "chunk_id": "DOC-IR-0035#c2",
+   "span_start": 337,
+   "span_end": 425,
+   "span_match": 1.0
+  },
+  {
+   "text": "Recalibrated or replaced the sensor and recorded the as-found and as-left readings.",
+   "chunk_id": "DOC-IR-0035#c2",
+   "span_start": 428,
+   "span_end": 511,
+   "span_match": 1.0
+  },
+  {
+   "text": "Returned the economiser to auto and verified mixed air temperature control for 30 minutes.",
+   "chunk_id": "DOC-IR-0035#c2",
+   "span_start": 514,
+   "span_end": 604,
+   "span_match": 1.0
+  },
+  {
+   "text": "Raised a CM work order and closed the incident with readings attached.",
+   "chunk_id": "DOC-IR-0035#c2",
+   "span_start": 607,
+   "span_end": 677,
+   "span_match": 1.0
+  }
+ ]
+}

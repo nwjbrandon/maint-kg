@@ -1,0 +1,161 @@
+{
+ "doc_id": "DOC-IR-0036",
+ "type": "incident_report",
+ "sha256": "0d7996abae7737689ff66b0ca5329e906a0acb957b1bbfce2efc7a84e4719fb0",
+ "prompt_version": "extract_incident.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Report No.": "IR-0036",
+  "Date/Time": "2026-01-04 06:07",
+  "Location": "West Corridor 1, L1 West",
+  "Reported by": "S. Rahman (BMS Operator)",
+  "Severity": "Critical",
+  "Equipment": "AHU-02"
+ },
+ "header_chunk": "DOC-IR-0036#c0",
+ "chunks": [
+  "DOC-IR-0036#c0",
+  "DOC-IR-0036#c1"
+ ],
+ "title": "CHW valve stuck on L1 south air handler",
+ "summary": "The air handler serving L1 south ran high supply air temperature because the CHW valve feedback stayed at about 75% regardless of command, and the actuator was replaced.",
+ "asset_mentions": [
+  {
+   "text": "AHU-02",
+   "chunk_id": "DOC-IR-0036#c0",
+   "role": "affected",
+   "confidence": 1.0,
+   "from": "header",
+   "span_start": 202,
+   "span_end": 208,
+   "span_match": 1.0
+  },
+  {
+   "text": "the air handler serving L1 south",
+   "chunk_id": "DOC-IR-0036#c0",
+   "role": "affected",
+   "confidence": 0.95,
+   "span_start": 245,
+   "span_end": 277,
+   "span_match": 1.0
+  },
+  {
+   "text": "CHW valve",
+   "chunk_id": "DOC-IR-0036#c0",
+   "role": "other",
+   "confidence": 0.6,
+   "span_start": 488,
+   "span_end": 497,
+   "span_match": 1.0
+  },
+  {
+   "text": "the unit",
+   "chunk_id": "DOC-IR-0036#c0",
+   "role": "affected",
+   "confidence": 0.5,
+   "span_start": 682,
+   "span_end": 690,
+   "span_match": 1.0
+  },
+  {
+   "text": "CHW valve",
+   "chunk_id": "DOC-IR-0036#c1",
+   "role": "other",
+   "confidence": 0.6,
+   "span_start": 97,
+   "span_end": 106,
+   "span_match": 1.0
+  }
+ ],
+ "symptoms": [
+  {
+   "symptom_id": "SYM-SAT-HIGH",
+   "text": "Supply air temp was running high, about 62\u00b0F against a 55\u00b0F setpoint",
+   "chunk_id": "DOC-IR-0036#c0",
+   "confidence": 0.95,
+   "span_start": 293,
+   "span_end": 361,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-ZONE-HOT",
+   "text": "Hot complaints came in from West Corridor 1",
+   "chunk_id": "DOC-IR-0036#c0",
+   "confidence": 0.9,
+   "span_start": 363,
+   "span_end": 406,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-HUMID",
+   "text": "the space felt humid and stuffy",
+   "chunk_id": "DOC-IR-0036#c0",
+   "confidence": 0.8,
+   "span_start": 429,
+   "span_end": 460,
+   "span_match": 1.0
+  }
+ ],
+ "root_cause": {
+  "status": "implied",
+  "failure_mode_id": "FM-CCV-STUCK",
+  "text": "the CHW valve feedback stayed at about 75% no matter what the BMS commanded",
+  "chunk_id": "DOC-IR-0036#c0",
+  "confidence": 0.8,
+  "span_start": 484,
+  "span_end": 559,
+  "span_match": 1.0
+ },
+ "wo_references": [],
+ "actions": [
+  {
+   "text": "Acknowledged the alarm and recorded valve command and feedback.",
+   "chunk_id": "DOC-IR-0036#c1",
+   "span_start": 19,
+   "span_end": 82,
+   "span_match": 1.0
+  },
+  {
+   "text": "Stroked the CHW valve 0-100% from the BMS and observed the feedback and coil leaving air temperature.",
+   "chunk_id": "DOC-IR-0036#c1",
+   "span_start": 85,
+   "span_end": 186,
+   "span_match": 1.0
+  },
+  {
+   "text": "Applied lockout/tagout before working on the actuator.",
+   "chunk_id": "DOC-IR-0036#c1",
+   "span_start": 189,
+   "span_end": 243,
+   "span_match": 1.0
+  },
+  {
+   "text": "Inspected the actuator and stem; freed and exercised the valve manually.",
+   "chunk_id": "DOC-IR-0036#c1",
+   "span_start": 246,
+   "span_end": 318,
+   "span_match": 1.0
+  },
+  {
+   "text": "Replaced the actuator, which had failed to drive the valve.",
+   "chunk_id": "DOC-IR-0036#c1",
+   "span_start": 321,
+   "span_end": 380,
+   "span_match": 1.0
+  },
+  {
+   "text": "Confirmed the supply air temperature returned to setpoint in auto.",
+   "chunk_id": "DOC-IR-0036#c1",
+   "span_start": 383,
+   "span_end": 449,
+   "span_match": 1.0
+  },
+  {
+   "text": "Raised a CM work order and closed the incident.",
+   "chunk_id": "DOC-IR-0036#c1",
+   "span_start": 452,
+   "span_end": 499,
+   "span_match": 1.0
+  }
+ ]
+}

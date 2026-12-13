@@ -1,0 +1,152 @@
+{
+ "doc_id": "DOC-IR-0009",
+ "type": "incident_report",
+ "sha256": "e044b3ee0538edadb4c14beee4fb748b9a51473cab01f385fdc5c4ab75b375db:pdf2",
+ "prompt_version": "extract_incident.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Report No.": "IR-0009",
+  "Date/Time": "2025-03-06 19:22",
+  "Location": "Restrooms 2E, L2 East",
+  "Reported by": "L. Fischer (Facilities Day Shift)",
+  "Severity": "Medium"
+ },
+ "header_chunk": "DOC-IR-0009#c0",
+ "chunks": [
+  "DOC-IR-0009#c0",
+  "DOC-IR-0009#c1"
+ ],
+ "title": "AHU 03 High Supply Air Temperature, Seized CHW Valve",
+ "summary": "AHU 03 serving Level 2 East delivered supply air well above setpoint, leaving restrooms too warm, because the CHW valve actuator seized at 50% and was replaced.",
+ "asset_mentions": [
+  {
+   "text": "AHU 03",
+   "chunk_id": "DOC-IR-0009#c0",
+   "role": "affected",
+   "confidence": 0.97,
+   "span_start": 206,
+   "span_end": 212,
+   "span_match": 1.0
+  },
+  {
+   "text": "the unit",
+   "chunk_id": "DOC-IR-0009#c0",
+   "role": "affected",
+   "confidence": 0.6,
+   "span_start": 604,
+   "span_end": 612,
+   "span_match": 1.0
+  },
+  {
+   "text": "the valve",
+   "chunk_id": "DOC-IR-0009#c0",
+   "role": "affected",
+   "confidence": 0.6,
+   "span_start": 617,
+   "span_end": 626,
+   "span_match": 1.0
+  },
+  {
+   "text": "CHW valve",
+   "chunk_id": "DOC-IR-0009#c1",
+   "role": "affected",
+   "confidence": 0.85,
+   "span_start": 97,
+   "span_end": 106,
+   "span_match": 1.0
+  },
+  {
+   "text": "The CHW valve actuator",
+   "chunk_id": "DOC-IR-0009#c1",
+   "role": "affected",
+   "confidence": 0.85,
+   "span_start": 455,
+   "span_end": 477,
+   "span_match": 1.0
+  }
+ ],
+ "symptoms": [
+  {
+   "symptom_id": "SYM-SAT-HIGH",
+   "text": "found SAT sat well above\nsetpoint",
+   "chunk_id": "DOC-IR-0009#c0",
+   "confidence": 0.9,
+   "span_start": 253,
+   "span_end": 286,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-ZONE-HOT",
+   "text": "occupants complained it was too warm",
+   "chunk_id": "DOC-IR-0009#c0",
+   "confidence": 0.92,
+   "span_start": 326,
+   "span_end": 362,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-SAT-HIGH",
+   "text": "the discharge air just was not cold enough",
+   "chunk_id": "DOC-IR-0009#c0",
+   "confidence": 0.8,
+   "span_start": 498,
+   "span_end": 540,
+   "span_match": 1.0
+  }
+ ],
+ "root_cause": {
+  "status": "stated",
+  "failure_mode_id": "FM-CCV-STUCK",
+  "text": "The CHW valve actuator had seized, leaving the valve stuck at 50%.",
+  "chunk_id": "DOC-IR-0009#c1",
+  "confidence": 0.95,
+  "span_start": 455,
+  "span_end": 521,
+  "span_match": 1.0
+ },
+ "wo_references": [],
+ "actions": [
+  {
+   "text": "Acknowledged the alarm and recorded valve command and feedback.",
+   "chunk_id": "DOC-IR-0009#c1",
+   "span_start": 19,
+   "span_end": 82,
+   "span_match": 1.0
+  },
+  {
+   "text": "Stroked the CHW valve 0-100% from the BMS and observed the feedback and coil leaving air temperature.",
+   "chunk_id": "DOC-IR-0009#c1",
+   "span_start": 85,
+   "span_end": 186,
+   "span_match": 1.0
+  },
+  {
+   "text": "Inspected the actuator and stem; freed and exercised the valve manually.",
+   "chunk_id": "DOC-IR-0009#c1",
+   "span_start": 189,
+   "span_end": 261,
+   "span_match": 1.0
+  },
+  {
+   "text": "Replaced the actuator when it failed to drive the valve.",
+   "chunk_id": "DOC-IR-0009#c1",
+   "span_start": 264,
+   "span_end": 320,
+   "span_match": 1.0
+  },
+  {
+   "text": "Confirmed the supply air temperature returned to setpoint in auto.",
+   "chunk_id": "DOC-IR-0009#c1",
+   "span_start": 323,
+   "span_end": 389,
+   "span_match": 1.0
+  },
+  {
+   "text": "Raised a CM work order and closed the incident.",
+   "chunk_id": "DOC-IR-0009#c1",
+   "span_start": 392,
+   "span_end": 439,
+   "span_match": 1.0
+  }
+ ]
+}

@@ -1,0 +1,3415 @@
+{
+ "seed": 42,
+ "site": {
+  "id": "SITE-TX",
+  "name": "Terminal X",
+  "brick_class": "Site"
+ },
+ "levels": [
+  {
+   "id": "LVL-L1",
+   "name": "Level 1",
+   "short": "L1",
+   "site": "SITE-TX"
+  },
+  {
+   "id": "LVL-L2",
+   "name": "Level 2",
+   "short": "L2",
+   "site": "SITE-TX"
+  },
+  {
+   "id": "LVL-L3",
+   "name": "Level 3",
+   "short": "L3",
+   "site": "SITE-TX"
+  }
+ ],
+ "zones": [
+  {
+   "id": "ZONE-L1-N",
+   "name": "L1 North",
+   "long_name": "Level 1 North",
+   "level": "LVL-L1",
+   "orientation": "North"
+  },
+  {
+   "id": "ZONE-L1-E",
+   "name": "L1 East",
+   "long_name": "Level 1 East",
+   "level": "LVL-L1",
+   "orientation": "East"
+  },
+  {
+   "id": "ZONE-L1-S",
+   "name": "L1 South",
+   "long_name": "Level 1 South",
+   "level": "LVL-L1",
+   "orientation": "South"
+  },
+  {
+   "id": "ZONE-L1-W",
+   "name": "L1 West",
+   "long_name": "Level 1 West",
+   "level": "LVL-L1",
+   "orientation": "West"
+  },
+  {
+   "id": "ZONE-L2-N",
+   "name": "L2 North",
+   "long_name": "Level 2 North",
+   "level": "LVL-L2",
+   "orientation": "North"
+  },
+  {
+   "id": "ZONE-L2-E",
+   "name": "L2 East",
+   "long_name": "Level 2 East",
+   "level": "LVL-L2",
+   "orientation": "East"
+  },
+  {
+   "id": "ZONE-L2-S",
+   "name": "L2 South",
+   "long_name": "Level 2 South",
+   "level": "LVL-L2",
+   "orientation": "South"
+  },
+  {
+   "id": "ZONE-L2-W",
+   "name": "L2 West",
+   "long_name": "Level 2 West",
+   "level": "LVL-L2",
+   "orientation": "West"
+  },
+  {
+   "id": "ZONE-L3-N",
+   "name": "L3 North",
+   "long_name": "Level 3 North",
+   "level": "LVL-L3",
+   "orientation": "North"
+  },
+  {
+   "id": "ZONE-L3-E",
+   "name": "L3 East",
+   "long_name": "Level 3 East",
+   "level": "LVL-L3",
+   "orientation": "East"
+  },
+  {
+   "id": "ZONE-L3-S",
+   "name": "L3 South",
+   "long_name": "Level 3 South",
+   "level": "LVL-L3",
+   "orientation": "South"
+  },
+  {
+   "id": "ZONE-L3-W",
+   "name": "L3 West",
+   "long_name": "Level 3 West",
+   "level": "LVL-L3",
+   "orientation": "West"
+  }
+ ],
+ "spaces": [
+  {
+   "id": "SPC-L1-E-01",
+   "name": "East Concourse 1",
+   "zone": "ZONE-L1-E"
+  },
+  {
+   "id": "SPC-L1-E-02",
+   "name": "Food Court 1E",
+   "zone": "ZONE-L1-E"
+  },
+  {
+   "id": "SPC-L1-E-03",
+   "name": "Restrooms 1E",
+   "zone": "ZONE-L1-E"
+  },
+  {
+   "id": "SPC-L1-N-01",
+   "name": "Gate 1N-1",
+   "zone": "ZONE-L1-N"
+  },
+  {
+   "id": "SPC-L1-N-02",
+   "name": "Gate 1N-2",
+   "zone": "ZONE-L1-N"
+  },
+  {
+   "id": "SPC-L1-N-03",
+   "name": "North Holdroom 1",
+   "zone": "ZONE-L1-N"
+  },
+  {
+   "id": "SPC-L1-S-01",
+   "name": "Retail 1S-A",
+   "zone": "ZONE-L1-S"
+  },
+  {
+   "id": "SPC-L1-S-02",
+   "name": "Retail 1S-B",
+   "zone": "ZONE-L1-S"
+  },
+  {
+   "id": "SPC-L1-S-03",
+   "name": "South Corridor 1",
+   "zone": "ZONE-L1-S"
+  },
+  {
+   "id": "SPC-L1-W-01",
+   "name": "Lounge 1W",
+   "zone": "ZONE-L1-W"
+  },
+  {
+   "id": "SPC-L1-W-02",
+   "name": "Baggage Office 1W",
+   "zone": "ZONE-L1-W"
+  },
+  {
+   "id": "SPC-L1-W-03",
+   "name": "West Corridor 1",
+   "zone": "ZONE-L1-W"
+  },
+  {
+   "id": "SPC-L2-E-01",
+   "name": "East Concourse 2",
+   "zone": "ZONE-L2-E"
+  },
+  {
+   "id": "SPC-L2-E-02",
+   "name": "Food Court 2E",
+   "zone": "ZONE-L2-E"
+  },
+  {
+   "id": "SPC-L2-E-03",
+   "name": "Restrooms 2E",
+   "zone": "ZONE-L2-E"
+  },
+  {
+   "id": "SPC-L2-N-01",
+   "name": "Gate 2N-1",
+   "zone": "ZONE-L2-N"
+  },
+  {
+   "id": "SPC-L2-N-02",
+   "name": "Gate 2N-2",
+   "zone": "ZONE-L2-N"
+  },
+  {
+   "id": "SPC-L2-N-03",
+   "name": "North Holdroom 2",
+   "zone": "ZONE-L2-N"
+  },
+  {
+   "id": "SPC-L2-S-01",
+   "name": "Retail 2S-A",
+   "zone": "ZONE-L2-S"
+  },
+  {
+   "id": "SPC-L2-S-02",
+   "name": "Retail 2S-B",
+   "zone": "ZONE-L2-S"
+  },
+  {
+   "id": "SPC-L2-S-03",
+   "name": "South Corridor 2",
+   "zone": "ZONE-L2-S"
+  },
+  {
+   "id": "SPC-L2-W-01",
+   "name": "Lounge 2W",
+   "zone": "ZONE-L2-W"
+  },
+  {
+   "id": "SPC-L2-W-02",
+   "name": "Baggage Office 2W",
+   "zone": "ZONE-L2-W"
+  },
+  {
+   "id": "SPC-L2-W-03",
+   "name": "West Corridor 2",
+   "zone": "ZONE-L2-W"
+  },
+  {
+   "id": "SPC-L3-E-01",
+   "name": "East Concourse 3",
+   "zone": "ZONE-L3-E"
+  },
+  {
+   "id": "SPC-L3-E-02",
+   "name": "Food Court 3E",
+   "zone": "ZONE-L3-E"
+  },
+  {
+   "id": "SPC-L3-E-03",
+   "name": "Restrooms 3E",
+   "zone": "ZONE-L3-E"
+  },
+  {
+   "id": "SPC-L3-N-01",
+   "name": "Gate 3N-1",
+   "zone": "ZONE-L3-N"
+  },
+  {
+   "id": "SPC-L3-N-02",
+   "name": "Gate 3N-2",
+   "zone": "ZONE-L3-N"
+  },
+  {
+   "id": "SPC-L3-N-03",
+   "name": "North Holdroom 3",
+   "zone": "ZONE-L3-N"
+  },
+  {
+   "id": "SPC-L3-S-01",
+   "name": "Retail 3S-A",
+   "zone": "ZONE-L3-S"
+  },
+  {
+   "id": "SPC-L3-S-02",
+   "name": "Retail 3S-B",
+   "zone": "ZONE-L3-S"
+  },
+  {
+   "id": "SPC-L3-S-03",
+   "name": "South Corridor 3",
+   "zone": "ZONE-L3-S"
+  },
+  {
+   "id": "SPC-L3-W-01",
+   "name": "Lounge 3W",
+   "zone": "ZONE-L3-W"
+  },
+  {
+   "id": "SPC-L3-W-02",
+   "name": "Baggage Office 3W",
+   "zone": "ZONE-L3-W"
+  },
+  {
+   "id": "SPC-L3-W-03",
+   "name": "West Corridor 3",
+   "zone": "ZONE-L3-W"
+  }
+ ],
+ "equipment": [
+  {
+   "id": "CH-01",
+   "name": "Chiller 1",
+   "label": "Equipment",
+   "brick_class": "Chiller",
+   "parent": null,
+   "located_in": "LVL-L1",
+   "feeds": [
+    "AHU-01-CC",
+    "AHU-02-CC",
+    "AHU-03-CC",
+    "AHU-04-CC",
+    "AHU-05-CC",
+    "AHU-06-CC"
+   ],
+   "aliases": [
+    "CH-01",
+    "Chiller 1",
+    "CH1"
+   ]
+  },
+  {
+   "id": "BLR-01",
+   "name": "Boiler 1",
+   "label": "Equipment",
+   "brick_class": "Boiler",
+   "parent": null,
+   "located_in": "LVL-L1",
+   "feeds": [
+    "AHU-01-HC",
+    "AHU-02-HC",
+    "AHU-03-HC",
+    "AHU-04-HC",
+    "AHU-05-HC",
+    "AHU-06-HC"
+   ],
+   "aliases": [
+    "BLR-01",
+    "Boiler 1",
+    "B1"
+   ]
+  },
+  {
+   "id": "AHU-01",
+   "name": "Air Handling Unit 1",
+   "label": "AHU",
+   "brick_class": "AHU",
+   "template": "SDAHU",
+   "template_node": "bldg-59#AHU",
+   "parent": null,
+   "located_in": "LVL-L1",
+   "feeds": [
+    "VAV-01-1",
+    "VAV-01-2",
+    "VAV-01-3",
+    "VAV-01-4"
+   ],
+   "aliases": [
+    "AHU-01",
+    "AHU-1",
+    "AHU 1",
+    "AHU1",
+    "AHU 01",
+    "Air Handling Unit 1",
+    "Air Handling Unit 01"
+   ],
+   "serves_zones": [
+    "ZONE-L1-N",
+    "ZONE-L1-E"
+   ]
+  },
+  {
+   "id": "AHU-01-SF",
+   "name": "AHU-01 Supply Fan",
+   "label": "Fan",
+   "brick_class": "Supply_Fan",
+   "parent": "AHU-01",
+   "located_in": "LVL-L1",
+   "feeds": [],
+   "aliases": [
+    "AHU-01 Supply Fan",
+    "AHU 1 supply fan"
+   ]
+  },
+  {
+   "id": "AHU-01-RF",
+   "name": "AHU-01 Return Fan",
+   "label": "Fan",
+   "brick_class": "Return_Fan",
+   "parent": "AHU-01",
+   "located_in": "LVL-L1",
+   "feeds": [],
+   "aliases": [
+    "AHU-01 Return Fan",
+    "AHU 1 return fan"
+   ]
+  },
+  {
+   "id": "AHU-01-CC",
+   "name": "AHU-01 Cooling Coil",
+   "label": "Coil",
+   "brick_class": "Chilled_Water_Coil",
+   "parent": "AHU-01",
+   "located_in": "LVL-L1",
+   "feeds": [],
+   "aliases": [
+    "AHU-01 Cooling Coil",
+    "AHU 1 cooling coil"
+   ]
+  },
+  {
+   "id": "AHU-01-HC",
+   "name": "AHU-01 Heating Coil",
+   "label": "Coil",
+   "brick_class": "Hot_Water_Coil",
+   "parent": "AHU-01",
+   "located_in": "LVL-L1",
+   "feeds": [],
+   "aliases": [
+    "AHU-01 Heating Coil",
+    "AHU 1 heating coil"
+   ]
+  },
+  {
+   "id": "AHU-01-OAD",
+   "name": "AHU-01 Outdoor Air Damper",
+   "label": "Damper",
+   "brick_class": "Outside_Damper",
+   "parent": "AHU-01",
+   "located_in": "LVL-L1",
+   "feeds": [],
+   "aliases": [
+    "AHU-01 Outdoor Air Damper",
+    "AHU 1 outdoor air damper"
+   ]
+  },
+  {
+   "id": "AHU-01-RAD",
+   "name": "AHU-01 Return Air Damper",
+   "label": "Damper",
+   "brick_class": "Return_Damper",
+   "parent": "AHU-01",
+   "located_in": "LVL-L1",
+   "feeds": [],
+   "aliases": [
+    "AHU-01 Return Air Damper",
+    "AHU 1 return air damper"
+   ]
+  },
+  {
+   "id": "AHU-01-FLT",
+   "name": "AHU-01 Filter Bank",
+   "label": "Filter",
+   "brick_class": "Filter",
+   "parent": "AHU-01",
+   "located_in": "LVL-L1",
+   "feeds": [],
+   "aliases": [
+    "AHU-01 Filter Bank",
+    "AHU 1 filter bank"
+   ]
+  },
+  {
+   "id": "AHU-01-OATS",
+   "name": "AHU-01 OA Temperature Sensor",
+   "label": "Sensor",
+   "brick_class": "Outside_Air_Temperature_Sensor",
+   "parent": "AHU-01",
+   "located_in": "LVL-L1",
+   "feeds": [],
+   "aliases": [
+    "AHU-01 OA Temperature Sensor",
+    "AHU 1 oa temperature sensor"
+   ]
+  },
+  {
+   "id": "AHU-01-SATS",
+   "name": "AHU-01 SA Temperature Sensor",
+   "label": "Sensor",
+   "brick_class": "Supply_Air_Temperature_Sensor",
+   "parent": "AHU-01",
+   "located_in": "LVL-L1",
+   "feeds": [],
+   "aliases": [
+    "AHU-01 SA Temperature Sensor",
+    "AHU 1 sa temperature sensor"
+   ]
+  },
+  {
+   "id": "VAV-01-1",
+   "name": "VAV 01-1",
+   "label": "VAV",
+   "brick_class": "VAV",
+   "parent": null,
+   "located_in": "ZONE-L1-N",
+   "feeds": [
+    "ZONE-L1-N"
+   ],
+   "aliases": [
+    "VAV-01-1",
+    "VAV 01-1",
+    "VAV box 01-1"
+   ]
+  },
+  {
+   "id": "VAV-01-2",
+   "name": "VAV 01-2",
+   "label": "VAV",
+   "brick_class": "VAV",
+   "parent": null,
+   "located_in": "ZONE-L1-N",
+   "feeds": [
+    "ZONE-L1-N"
+   ],
+   "aliases": [
+    "VAV-01-2",
+    "VAV 01-2",
+    "VAV box 01-2"
+   ]
+  },
+  {
+   "id": "VAV-01-3",
+   "name": "VAV 01-3",
+   "label": "VAV",
+   "brick_class": "VAV",
+   "parent": null,
+   "located_in": "ZONE-L1-E",
+   "feeds": [
+    "ZONE-L1-E"
+   ],
+   "aliases": [
+    "VAV-01-3",
+    "VAV 01-3",
+    "VAV box 01-3"
+   ]
+  },
+  {
+   "id": "VAV-01-4",
+   "name": "VAV 01-4",
+   "label": "VAV",
+   "brick_class": "VAV",
+   "parent": null,
+   "located_in": "ZONE-L1-E",
+   "feeds": [
+    "ZONE-L1-E"
+   ],
+   "aliases": [
+    "VAV-01-4",
+    "VAV 01-4",
+    "VAV box 01-4"
+   ]
+  },
+  {
+   "id": "AHU-02",
+   "name": "Air Handling Unit 2",
+   "label": "AHU",
+   "brick_class": "AHU",
+   "template": "DDAHU",
+   "template_node": "bldg-59#DDAHU",
+   "parent": null,
+   "located_in": "LVL-L1",
+   "feeds": [
+    "VAV-02-1",
+    "VAV-02-2",
+    "VAV-02-3",
+    "VAV-02-4"
+   ],
+   "aliases": [
+    "AHU-02",
+    "AHU-2",
+    "AHU 2",
+    "AHU2",
+    "AHU 02",
+    "Air Handling Unit 2",
+    "Air Handling Unit 02"
+   ],
+   "serves_zones": [
+    "ZONE-L1-S",
+    "ZONE-L1-W"
+   ]
+  },
+  {
+   "id": "AHU-02-SF",
+   "name": "AHU-02 Supply Fan",
+   "label": "Fan",
+   "brick_class": "Supply_Fan",
+   "parent": "AHU-02",
+   "located_in": "LVL-L1",
+   "feeds": [],
+   "aliases": [
+    "AHU-02 Supply Fan",
+    "AHU 2 supply fan"
+   ]
+  },
+  {
+   "id": "AHU-02-RF",
+   "name": "AHU-02 Return Fan",
+   "label": "Fan",
+   "brick_class": "Return_Fan",
+   "parent": "AHU-02",
+   "located_in": "LVL-L1",
+   "feeds": [],
+   "aliases": [
+    "AHU-02 Return Fan",
+    "AHU 2 return fan"
+   ]
+  },
+  {
+   "id": "AHU-02-CC",
+   "name": "AHU-02 Cooling Coil",
+   "label": "Coil",
+   "brick_class": "Chilled_Water_Coil",
+   "parent": "AHU-02",
+   "located_in": "LVL-L1",
+   "feeds": [],
+   "aliases": [
+    "AHU-02 Cooling Coil",
+    "AHU 2 cooling coil"
+   ]
+  },
+  {
+   "id": "AHU-02-HC",
+   "name": "AHU-02 Heating Coil",
+   "label": "Coil",
+   "brick_class": "Hot_Water_Coil",
+   "parent": "AHU-02",
+   "located_in": "LVL-L1",
+   "feeds": [],
+   "aliases": [
+    "AHU-02 Heating Coil",
+    "AHU 2 heating coil"
+   ]
+  },
+  {
+   "id": "AHU-02-OAD",
+   "name": "AHU-02 Outdoor Air Damper",
+   "label": "Damper",
+   "brick_class": "Outside_Damper",
+   "parent": "AHU-02",
+   "located_in": "LVL-L1",
+   "feeds": [],
+   "aliases": [
+    "AHU-02 Outdoor Air Damper",
+    "AHU 2 outdoor air damper"
+   ]
+  },
+  {
+   "id": "AHU-02-RAD",
+   "name": "AHU-02 Return Air Damper",
+   "label": "Damper",
+   "brick_class": "Return_Damper",
+   "parent": "AHU-02",
+   "located_in": "LVL-L1",
+   "feeds": [],
+   "aliases": [
+    "AHU-02 Return Air Damper",
+    "AHU 2 return air damper"
+   ]
+  },
+  {
+   "id": "AHU-02-FLT",
+   "name": "AHU-02 Filter Bank",
+   "label": "Filter",
+   "brick_class": "Filter",
+   "parent": "AHU-02",
+   "located_in": "LVL-L1",
+   "feeds": [],
+   "aliases": [
+    "AHU-02 Filter Bank",
+    "AHU 2 filter bank"
+   ]
+  },
+  {
+   "id": "AHU-02-OATS",
+   "name": "AHU-02 OA Temperature Sensor",
+   "label": "Sensor",
+   "brick_class": "Outside_Air_Temperature_Sensor",
+   "parent": "AHU-02",
+   "located_in": "LVL-L1",
+   "feeds": [],
+   "aliases": [
+    "AHU-02 OA Temperature Sensor",
+    "AHU 2 oa temperature sensor"
+   ]
+  },
+  {
+   "id": "AHU-02-SATS",
+   "name": "AHU-02 SA Temperature Sensor",
+   "label": "Sensor",
+   "brick_class": "Supply_Air_Temperature_Sensor",
+   "parent": "AHU-02",
+   "located_in": "LVL-L1",
+   "feeds": [],
+   "aliases": [
+    "AHU-02 SA Temperature Sensor",
+    "AHU 2 sa temperature sensor"
+   ]
+  },
+  {
+   "id": "VAV-02-1",
+   "name": "VAV 02-1",
+   "label": "VAV",
+   "brick_class": "VAV",
+   "parent": null,
+   "located_in": "ZONE-L1-S",
+   "feeds": [
+    "ZONE-L1-S"
+   ],
+   "aliases": [
+    "VAV-02-1",
+    "VAV 02-1",
+    "VAV box 02-1"
+   ]
+  },
+  {
+   "id": "VAV-02-2",
+   "name": "VAV 02-2",
+   "label": "VAV",
+   "brick_class": "VAV",
+   "parent": null,
+   "located_in": "ZONE-L1-S",
+   "feeds": [
+    "ZONE-L1-S"
+   ],
+   "aliases": [
+    "VAV-02-2",
+    "VAV 02-2",
+    "VAV box 02-2"
+   ]
+  },
+  {
+   "id": "VAV-02-3",
+   "name": "VAV 02-3",
+   "label": "VAV",
+   "brick_class": "VAV",
+   "parent": null,
+   "located_in": "ZONE-L1-W",
+   "feeds": [
+    "ZONE-L1-W"
+   ],
+   "aliases": [
+    "VAV-02-3",
+    "VAV 02-3",
+    "VAV box 02-3"
+   ]
+  },
+  {
+   "id": "VAV-02-4",
+   "name": "VAV 02-4",
+   "label": "VAV",
+   "brick_class": "VAV",
+   "parent": null,
+   "located_in": "ZONE-L1-W",
+   "feeds": [
+    "ZONE-L1-W"
+   ],
+   "aliases": [
+    "VAV-02-4",
+    "VAV 02-4",
+    "VAV box 02-4"
+   ]
+  },
+  {
+   "id": "AHU-03",
+   "name": "Air Handling Unit 3",
+   "label": "AHU",
+   "brick_class": "AHU",
+   "template": "SDAHU",
+   "template_node": "bldg-59#AHU",
+   "parent": null,
+   "located_in": "LVL-L2",
+   "feeds": [
+    "VAV-03-1",
+    "VAV-03-2",
+    "VAV-03-3",
+    "VAV-03-4"
+   ],
+   "aliases": [
+    "AHU-03",
+    "AHU-3",
+    "AHU 3",
+    "AHU3",
+    "AHU 03",
+    "Air Handling Unit 3",
+    "Air Handling Unit 03"
+   ],
+   "serves_zones": [
+    "ZONE-L2-N",
+    "ZONE-L2-E"
+   ]
+  },
+  {
+   "id": "AHU-03-SF",
+   "name": "AHU-03 Supply Fan",
+   "label": "Fan",
+   "brick_class": "Supply_Fan",
+   "parent": "AHU-03",
+   "located_in": "LVL-L2",
+   "feeds": [],
+   "aliases": [
+    "AHU-03 Supply Fan",
+    "AHU 3 supply fan"
+   ]
+  },
+  {
+   "id": "AHU-03-RF",
+   "name": "AHU-03 Return Fan",
+   "label": "Fan",
+   "brick_class": "Return_Fan",
+   "parent": "AHU-03",
+   "located_in": "LVL-L2",
+   "feeds": [],
+   "aliases": [
+    "AHU-03 Return Fan",
+    "AHU 3 return fan"
+   ]
+  },
+  {
+   "id": "AHU-03-CC",
+   "name": "AHU-03 Cooling Coil",
+   "label": "Coil",
+   "brick_class": "Chilled_Water_Coil",
+   "parent": "AHU-03",
+   "located_in": "LVL-L2",
+   "feeds": [],
+   "aliases": [
+    "AHU-03 Cooling Coil",
+    "AHU 3 cooling coil"
+   ]
+  },
+  {
+   "id": "AHU-03-HC",
+   "name": "AHU-03 Heating Coil",
+   "label": "Coil",
+   "brick_class": "Hot_Water_Coil",
+   "parent": "AHU-03",
+   "located_in": "LVL-L2",
+   "feeds": [],
+   "aliases": [
+    "AHU-03 Heating Coil",
+    "AHU 3 heating coil"
+   ]
+  },
+  {
+   "id": "AHU-03-OAD",
+   "name": "AHU-03 Outdoor Air Damper",
+   "label": "Damper",
+   "brick_class": "Outside_Damper",
+   "parent": "AHU-03",
+   "located_in": "LVL-L2",
+   "feeds": [],
+   "aliases": [
+    "AHU-03 Outdoor Air Damper",
+    "AHU 3 outdoor air damper"
+   ]
+  },
+  {
+   "id": "AHU-03-RAD",
+   "name": "AHU-03 Return Air Damper",
+   "label": "Damper",
+   "brick_class": "Return_Damper",
+   "parent": "AHU-03",
+   "located_in": "LVL-L2",
+   "feeds": [],
+   "aliases": [
+    "AHU-03 Return Air Damper",
+    "AHU 3 return air damper"
+   ]
+  },
+  {
+   "id": "AHU-03-FLT",
+   "name": "AHU-03 Filter Bank",
+   "label": "Filter",
+   "brick_class": "Filter",
+   "parent": "AHU-03",
+   "located_in": "LVL-L2",
+   "feeds": [],
+   "aliases": [
+    "AHU-03 Filter Bank",
+    "AHU 3 filter bank"
+   ]
+  },
+  {
+   "id": "AHU-03-OATS",
+   "name": "AHU-03 OA Temperature Sensor",
+   "label": "Sensor",
+   "brick_class": "Outside_Air_Temperature_Sensor",
+   "parent": "AHU-03",
+   "located_in": "LVL-L2",
+   "feeds": [],
+   "aliases": [
+    "AHU-03 OA Temperature Sensor",
+    "AHU 3 oa temperature sensor"
+   ]
+  },
+  {
+   "id": "AHU-03-SATS",
+   "name": "AHU-03 SA Temperature Sensor",
+   "label": "Sensor",
+   "brick_class": "Supply_Air_Temperature_Sensor",
+   "parent": "AHU-03",
+   "located_in": "LVL-L2",
+   "feeds": [],
+   "aliases": [
+    "AHU-03 SA Temperature Sensor",
+    "AHU 3 sa temperature sensor"
+   ]
+  },
+  {
+   "id": "VAV-03-1",
+   "name": "VAV 03-1",
+   "label": "VAV",
+   "brick_class": "VAV",
+   "parent": null,
+   "located_in": "ZONE-L2-N",
+   "feeds": [
+    "ZONE-L2-N"
+   ],
+   "aliases": [
+    "VAV-03-1",
+    "VAV 03-1",
+    "VAV box 03-1"
+   ]
+  },
+  {
+   "id": "VAV-03-2",
+   "name": "VAV 03-2",
+   "label": "VAV",
+   "brick_class": "VAV",
+   "parent": null,
+   "located_in": "ZONE-L2-N",
+   "feeds": [
+    "ZONE-L2-N"
+   ],
+   "aliases": [
+    "VAV-03-2",
+    "VAV 03-2",
+    "VAV box 03-2"
+   ]
+  },
+  {
+   "id": "VAV-03-3",
+   "name": "VAV 03-3",
+   "label": "VAV",
+   "brick_class": "VAV",
+   "parent": null,
+   "located_in": "ZONE-L2-E",
+   "feeds": [
+    "ZONE-L2-E"
+   ],
+   "aliases": [
+    "VAV-03-3",
+    "VAV 03-3",
+    "VAV box 03-3"
+   ]
+  },
+  {
+   "id": "VAV-03-4",
+   "name": "VAV 03-4",
+   "label": "VAV",
+   "brick_class": "VAV",
+   "parent": null,
+   "located_in": "ZONE-L2-E",
+   "feeds": [
+    "ZONE-L2-E"
+   ],
+   "aliases": [
+    "VAV-03-4",
+    "VAV 03-4",
+    "VAV box 03-4"
+   ]
+  },
+  {
+   "id": "AHU-04",
+   "name": "Air Handling Unit 4",
+   "label": "AHU",
+   "brick_class": "AHU",
+   "template": "SDAHU",
+   "template_node": "bldg-59#AHU",
+   "parent": null,
+   "located_in": "LVL-L2",
+   "feeds": [
+    "VAV-04-1",
+    "VAV-04-2",
+    "VAV-04-3",
+    "VAV-04-4"
+   ],
+   "aliases": [
+    "AHU-04",
+    "AHU-4",
+    "AHU 4",
+    "AHU4",
+    "AHU 04",
+    "Air Handling Unit 4",
+    "Air Handling Unit 04"
+   ],
+   "serves_zones": [
+    "ZONE-L2-S",
+    "ZONE-L2-W"
+   ]
+  },
+  {
+   "id": "AHU-04-SF",
+   "name": "AHU-04 Supply Fan",
+   "label": "Fan",
+   "brick_class": "Supply_Fan",
+   "parent": "AHU-04",
+   "located_in": "LVL-L2",
+   "feeds": [],
+   "aliases": [
+    "AHU-04 Supply Fan",
+    "AHU 4 supply fan"
+   ]
+  },
+  {
+   "id": "AHU-04-RF",
+   "name": "AHU-04 Return Fan",
+   "label": "Fan",
+   "brick_class": "Return_Fan",
+   "parent": "AHU-04",
+   "located_in": "LVL-L2",
+   "feeds": [],
+   "aliases": [
+    "AHU-04 Return Fan",
+    "AHU 4 return fan"
+   ]
+  },
+  {
+   "id": "AHU-04-CC",
+   "name": "AHU-04 Cooling Coil",
+   "label": "Coil",
+   "brick_class": "Chilled_Water_Coil",
+   "parent": "AHU-04",
+   "located_in": "LVL-L2",
+   "feeds": [],
+   "aliases": [
+    "AHU-04 Cooling Coil",
+    "AHU 4 cooling coil"
+   ]
+  },
+  {
+   "id": "AHU-04-HC",
+   "name": "AHU-04 Heating Coil",
+   "label": "Coil",
+   "brick_class": "Hot_Water_Coil",
+   "parent": "AHU-04",
+   "located_in": "LVL-L2",
+   "feeds": [],
+   "aliases": [
+    "AHU-04 Heating Coil",
+    "AHU 4 heating coil"
+   ]
+  },
+  {
+   "id": "AHU-04-OAD",
+   "name": "AHU-04 Outdoor Air Damper",
+   "label": "Damper",
+   "brick_class": "Outside_Damper",
+   "parent": "AHU-04",
+   "located_in": "LVL-L2",
+   "feeds": [],
+   "aliases": [
+    "AHU-04 Outdoor Air Damper",
+    "AHU 4 outdoor air damper"
+   ]
+  },
+  {
+   "id": "AHU-04-RAD",
+   "name": "AHU-04 Return Air Damper",
+   "label": "Damper",
+   "brick_class": "Return_Damper",
+   "parent": "AHU-04",
+   "located_in": "LVL-L2",
+   "feeds": [],
+   "aliases": [
+    "AHU-04 Return Air Damper",
+    "AHU 4 return air damper"
+   ]
+  },
+  {
+   "id": "AHU-04-FLT",
+   "name": "AHU-04 Filter Bank",
+   "label": "Filter",
+   "brick_class": "Filter",
+   "parent": "AHU-04",
+   "located_in": "LVL-L2",
+   "feeds": [],
+   "aliases": [
+    "AHU-04 Filter Bank",
+    "AHU 4 filter bank"
+   ]
+  },
+  {
+   "id": "AHU-04-OATS",
+   "name": "AHU-04 OA Temperature Sensor",
+   "label": "Sensor",
+   "brick_class": "Outside_Air_Temperature_Sensor",
+   "parent": "AHU-04",
+   "located_in": "LVL-L2",
+   "feeds": [],
+   "aliases": [
+    "AHU-04 OA Temperature Sensor",
+    "AHU 4 oa temperature sensor"
+   ]
+  },
+  {
+   "id": "AHU-04-SATS",
+   "name": "AHU-04 SA Temperature Sensor",
+   "label": "Sensor",
+   "brick_class": "Supply_Air_Temperature_Sensor",
+   "parent": "AHU-04",
+   "located_in": "LVL-L2",
+   "feeds": [],
+   "aliases": [
+    "AHU-04 SA Temperature Sensor",
+    "AHU 4 sa temperature sensor"
+   ]
+  },
+  {
+   "id": "VAV-04-1",
+   "name": "VAV 04-1",
+   "label": "VAV",
+   "brick_class": "VAV",
+   "parent": null,
+   "located_in": "ZONE-L2-S",
+   "feeds": [
+    "ZONE-L2-S"
+   ],
+   "aliases": [
+    "VAV-04-1",
+    "VAV 04-1",
+    "VAV box 04-1"
+   ]
+  },
+  {
+   "id": "VAV-04-2",
+   "name": "VAV 04-2",
+   "label": "VAV",
+   "brick_class": "VAV",
+   "parent": null,
+   "located_in": "ZONE-L2-S",
+   "feeds": [
+    "ZONE-L2-S"
+   ],
+   "aliases": [
+    "VAV-04-2",
+    "VAV 04-2",
+    "VAV box 04-2"
+   ]
+  },
+  {
+   "id": "VAV-04-3",
+   "name": "VAV 04-3",
+   "label": "VAV",
+   "brick_class": "VAV",
+   "parent": null,
+   "located_in": "ZONE-L2-W",
+   "feeds": [
+    "ZONE-L2-W"
+   ],
+   "aliases": [
+    "VAV-04-3",
+    "VAV 04-3",
+    "VAV box 04-3"
+   ]
+  },
+  {
+   "id": "VAV-04-4",
+   "name": "VAV 04-4",
+   "label": "VAV",
+   "brick_class": "VAV",
+   "parent": null,
+   "located_in": "ZONE-L2-W",
+   "feeds": [
+    "ZONE-L2-W"
+   ],
+   "aliases": [
+    "VAV-04-4",
+    "VAV 04-4",
+    "VAV box 04-4"
+   ]
+  },
+  {
+   "id": "AHU-05",
+   "name": "Air Handling Unit 5",
+   "label": "AHU",
+   "brick_class": "AHU",
+   "template": "DDAHU",
+   "template_node": "bldg-59#DDAHU",
+   "parent": null,
+   "located_in": "LVL-L3",
+   "feeds": [
+    "VAV-05-1",
+    "VAV-05-2",
+    "VAV-05-3",
+    "VAV-05-4"
+   ],
+   "aliases": [
+    "AHU-05",
+    "AHU-5",
+    "AHU 5",
+    "AHU5",
+    "AHU 05",
+    "Air Handling Unit 5",
+    "Air Handling Unit 05"
+   ],
+   "serves_zones": [
+    "ZONE-L3-N",
+    "ZONE-L3-E"
+   ]
+  },
+  {
+   "id": "AHU-05-SF",
+   "name": "AHU-05 Supply Fan",
+   "label": "Fan",
+   "brick_class": "Supply_Fan",
+   "parent": "AHU-05",
+   "located_in": "LVL-L3",
+   "feeds": [],
+   "aliases": [
+    "AHU-05 Supply Fan",
+    "AHU 5 supply fan"
+   ]
+  },
+  {
+   "id": "AHU-05-RF",
+   "name": "AHU-05 Return Fan",
+   "label": "Fan",
+   "brick_class": "Return_Fan",
+   "parent": "AHU-05",
+   "located_in": "LVL-L3",
+   "feeds": [],
+   "aliases": [
+    "AHU-05 Return Fan",
+    "AHU 5 return fan"
+   ]
+  },
+  {
+   "id": "AHU-05-CC",
+   "name": "AHU-05 Cooling Coil",
+   "label": "Coil",
+   "brick_class": "Chilled_Water_Coil",
+   "parent": "AHU-05",
+   "located_in": "LVL-L3",
+   "feeds": [],
+   "aliases": [
+    "AHU-05 Cooling Coil",
+    "AHU 5 cooling coil"
+   ]
+  },
+  {
+   "id": "AHU-05-HC",
+   "name": "AHU-05 Heating Coil",
+   "label": "Coil",
+   "brick_class": "Hot_Water_Coil",
+   "parent": "AHU-05",
+   "located_in": "LVL-L3",
+   "feeds": [],
+   "aliases": [
+    "AHU-05 Heating Coil",
+    "AHU 5 heating coil"
+   ]
+  },
+  {
+   "id": "AHU-05-OAD",
+   "name": "AHU-05 Outdoor Air Damper",
+   "label": "Damper",
+   "brick_class": "Outside_Damper",
+   "parent": "AHU-05",
+   "located_in": "LVL-L3",
+   "feeds": [],
+   "aliases": [
+    "AHU-05 Outdoor Air Damper",
+    "AHU 5 outdoor air damper"
+   ]
+  },
+  {
+   "id": "AHU-05-RAD",
+   "name": "AHU-05 Return Air Damper",
+   "label": "Damper",
+   "brick_class": "Return_Damper",
+   "parent": "AHU-05",
+   "located_in": "LVL-L3",
+   "feeds": [],
+   "aliases": [
+    "AHU-05 Return Air Damper",
+    "AHU 5 return air damper"
+   ]
+  },
+  {
+   "id": "AHU-05-FLT",
+   "name": "AHU-05 Filter Bank",
+   "label": "Filter",
+   "brick_class": "Filter",
+   "parent": "AHU-05",
+   "located_in": "LVL-L3",
+   "feeds": [],
+   "aliases": [
+    "AHU-05 Filter Bank",
+    "AHU 5 filter bank"
+   ]
+  },
+  {
+   "id": "AHU-05-OATS",
+   "name": "AHU-05 OA Temperature Sensor",
+   "label": "Sensor",
+   "brick_class": "Outside_Air_Temperature_Sensor",
+   "parent": "AHU-05",
+   "located_in": "LVL-L3",
+   "feeds": [],
+   "aliases": [
+    "AHU-05 OA Temperature Sensor",
+    "AHU 5 oa temperature sensor"
+   ]
+  },
+  {
+   "id": "AHU-05-SATS",
+   "name": "AHU-05 SA Temperature Sensor",
+   "label": "Sensor",
+   "brick_class": "Supply_Air_Temperature_Sensor",
+   "parent": "AHU-05",
+   "located_in": "LVL-L3",
+   "feeds": [],
+   "aliases": [
+    "AHU-05 SA Temperature Sensor",
+    "AHU 5 sa temperature sensor"
+   ]
+  },
+  {
+   "id": "VAV-05-1",
+   "name": "VAV 05-1",
+   "label": "VAV",
+   "brick_class": "VAV",
+   "parent": null,
+   "located_in": "ZONE-L3-N",
+   "feeds": [
+    "ZONE-L3-N"
+   ],
+   "aliases": [
+    "VAV-05-1",
+    "VAV 05-1",
+    "VAV box 05-1"
+   ]
+  },
+  {
+   "id": "VAV-05-2",
+   "name": "VAV 05-2",
+   "label": "VAV",
+   "brick_class": "VAV",
+   "parent": null,
+   "located_in": "ZONE-L3-N",
+   "feeds": [
+    "ZONE-L3-N"
+   ],
+   "aliases": [
+    "VAV-05-2",
+    "VAV 05-2",
+    "VAV box 05-2"
+   ]
+  },
+  {
+   "id": "VAV-05-3",
+   "name": "VAV 05-3",
+   "label": "VAV",
+   "brick_class": "VAV",
+   "parent": null,
+   "located_in": "ZONE-L3-E",
+   "feeds": [
+    "ZONE-L3-E"
+   ],
+   "aliases": [
+    "VAV-05-3",
+    "VAV 05-3",
+    "VAV box 05-3"
+   ]
+  },
+  {
+   "id": "VAV-05-4",
+   "name": "VAV 05-4",
+   "label": "VAV",
+   "brick_class": "VAV",
+   "parent": null,
+   "located_in": "ZONE-L3-E",
+   "feeds": [
+    "ZONE-L3-E"
+   ],
+   "aliases": [
+    "VAV-05-4",
+    "VAV 05-4",
+    "VAV box 05-4"
+   ]
+  },
+  {
+   "id": "AHU-06",
+   "name": "Air Handling Unit 6",
+   "label": "AHU",
+   "brick_class": "AHU",
+   "template": "SDAHU",
+   "template_node": "bldg-59#AHU",
+   "parent": null,
+   "located_in": "LVL-L3",
+   "feeds": [
+    "VAV-06-1",
+    "VAV-06-2",
+    "VAV-06-3",
+    "VAV-06-4"
+   ],
+   "aliases": [
+    "AHU-06",
+    "AHU-6",
+    "AHU 6",
+    "AHU6",
+    "AHU 06",
+    "Air Handling Unit 6",
+    "Air Handling Unit 06"
+   ],
+   "serves_zones": [
+    "ZONE-L3-S",
+    "ZONE-L3-W"
+   ]
+  },
+  {
+   "id": "AHU-06-SF",
+   "name": "AHU-06 Supply Fan",
+   "label": "Fan",
+   "brick_class": "Supply_Fan",
+   "parent": "AHU-06",
+   "located_in": "LVL-L3",
+   "feeds": [],
+   "aliases": [
+    "AHU-06 Supply Fan",
+    "AHU 6 supply fan"
+   ]
+  },
+  {
+   "id": "AHU-06-RF",
+   "name": "AHU-06 Return Fan",
+   "label": "Fan",
+   "brick_class": "Return_Fan",
+   "parent": "AHU-06",
+   "located_in": "LVL-L3",
+   "feeds": [],
+   "aliases": [
+    "AHU-06 Return Fan",
+    "AHU 6 return fan"
+   ]
+  },
+  {
+   "id": "AHU-06-CC",
+   "name": "AHU-06 Cooling Coil",
+   "label": "Coil",
+   "brick_class": "Chilled_Water_Coil",
+   "parent": "AHU-06",
+   "located_in": "LVL-L3",
+   "feeds": [],
+   "aliases": [
+    "AHU-06 Cooling Coil",
+    "AHU 6 cooling coil"
+   ]
+  },
+  {
+   "id": "AHU-06-HC",
+   "name": "AHU-06 Heating Coil",
+   "label": "Coil",
+   "brick_class": "Hot_Water_Coil",
+   "parent": "AHU-06",
+   "located_in": "LVL-L3",
+   "feeds": [],
+   "aliases": [
+    "AHU-06 Heating Coil",
+    "AHU 6 heating coil"
+   ]
+  },
+  {
+   "id": "AHU-06-OAD",
+   "name": "AHU-06 Outdoor Air Damper",
+   "label": "Damper",
+   "brick_class": "Outside_Damper",
+   "parent": "AHU-06",
+   "located_in": "LVL-L3",
+   "feeds": [],
+   "aliases": [
+    "AHU-06 Outdoor Air Damper",
+    "AHU 6 outdoor air damper"
+   ]
+  },
+  {
+   "id": "AHU-06-RAD",
+   "name": "AHU-06 Return Air Damper",
+   "label": "Damper",
+   "brick_class": "Return_Damper",
+   "parent": "AHU-06",
+   "located_in": "LVL-L3",
+   "feeds": [],
+   "aliases": [
+    "AHU-06 Return Air Damper",
+    "AHU 6 return air damper"
+   ]
+  },
+  {
+   "id": "AHU-06-FLT",
+   "name": "AHU-06 Filter Bank",
+   "label": "Filter",
+   "brick_class": "Filter",
+   "parent": "AHU-06",
+   "located_in": "LVL-L3",
+   "feeds": [],
+   "aliases": [
+    "AHU-06 Filter Bank",
+    "AHU 6 filter bank"
+   ]
+  },
+  {
+   "id": "AHU-06-OATS",
+   "name": "AHU-06 OA Temperature Sensor",
+   "label": "Sensor",
+   "brick_class": "Outside_Air_Temperature_Sensor",
+   "parent": "AHU-06",
+   "located_in": "LVL-L3",
+   "feeds": [],
+   "aliases": [
+    "AHU-06 OA Temperature Sensor",
+    "AHU 6 oa temperature sensor"
+   ]
+  },
+  {
+   "id": "AHU-06-SATS",
+   "name": "AHU-06 SA Temperature Sensor",
+   "label": "Sensor",
+   "brick_class": "Supply_Air_Temperature_Sensor",
+   "parent": "AHU-06",
+   "located_in": "LVL-L3",
+   "feeds": [],
+   "aliases": [
+    "AHU-06 SA Temperature Sensor",
+    "AHU 6 sa temperature sensor"
+   ]
+  },
+  {
+   "id": "VAV-06-1",
+   "name": "VAV 06-1",
+   "label": "VAV",
+   "brick_class": "VAV",
+   "parent": null,
+   "located_in": "ZONE-L3-S",
+   "feeds": [
+    "ZONE-L3-S"
+   ],
+   "aliases": [
+    "VAV-06-1",
+    "VAV 06-1",
+    "VAV box 06-1"
+   ]
+  },
+  {
+   "id": "VAV-06-2",
+   "name": "VAV 06-2",
+   "label": "VAV",
+   "brick_class": "VAV",
+   "parent": null,
+   "located_in": "ZONE-L3-S",
+   "feeds": [
+    "ZONE-L3-S"
+   ],
+   "aliases": [
+    "VAV-06-2",
+    "VAV 06-2",
+    "VAV box 06-2"
+   ]
+  },
+  {
+   "id": "VAV-06-3",
+   "name": "VAV 06-3",
+   "label": "VAV",
+   "brick_class": "VAV",
+   "parent": null,
+   "located_in": "ZONE-L3-W",
+   "feeds": [
+    "ZONE-L3-W"
+   ],
+   "aliases": [
+    "VAV-06-3",
+    "VAV 06-3",
+    "VAV box 06-3"
+   ]
+  },
+  {
+   "id": "VAV-06-4",
+   "name": "VAV 06-4",
+   "label": "VAV",
+   "brick_class": "VAV",
+   "parent": null,
+   "located_in": "ZONE-L3-W",
+   "feeds": [
+    "ZONE-L3-W"
+   ],
+   "aliases": [
+    "VAV-06-4",
+    "VAV 06-4",
+    "VAV box 06-4"
+   ]
+  }
+ ],
+ "points": [
+  {
+   "id": "CH-01.CHWST",
+   "name": "CHWST",
+   "brick_class": "Chilled_Water_Supply_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "CH-01"
+  },
+  {
+   "id": "CH-01.CHW_STATUS",
+   "name": "CHW_STATUS",
+   "brick_class": "Run_Status",
+   "unit": "bool",
+   "equipment": "CH-01"
+  },
+  {
+   "id": "BLR-01.HWST",
+   "name": "HWST",
+   "brick_class": "Hot_Water_Supply_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "BLR-01"
+  },
+  {
+   "id": "BLR-01.HW_STATUS",
+   "name": "HW_STATUS",
+   "brick_class": "Run_Status",
+   "unit": "bool",
+   "equipment": "BLR-01"
+  },
+  {
+   "id": "AHU-01.MA_TEMP",
+   "name": "MA_TEMP",
+   "brick_class": "Mixed_Air_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "AHU-01"
+  },
+  {
+   "id": "AHU-01.OA_CFM",
+   "name": "OA_CFM",
+   "brick_class": "Outside_Air_Flow_Sensor",
+   "unit": "cfm",
+   "equipment": "AHU-01"
+  },
+  {
+   "id": "AHU-01.RA_CFM",
+   "name": "RA_CFM",
+   "brick_class": "Return_Air_Flow_Sensor",
+   "unit": "cfm",
+   "equipment": "AHU-01"
+  },
+  {
+   "id": "AHU-01.RA_TEMP",
+   "name": "RA_TEMP",
+   "brick_class": "Return_Air_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "AHU-01"
+  },
+  {
+   "id": "AHU-01.SA_CFM",
+   "name": "SA_CFM",
+   "brick_class": "Supply_Air_Flow_Sensor",
+   "unit": "cfm",
+   "equipment": "AHU-01"
+  },
+  {
+   "id": "AHU-01.SA_SP",
+   "name": "SA_SP",
+   "brick_class": "Supply_Air_Static_Pressure_Sensor",
+   "unit": "inH2O",
+   "equipment": "AHU-01"
+  },
+  {
+   "id": "AHU-01.SA_SPSPT",
+   "name": "SA_SPSPT",
+   "brick_class": "Supply_Air_Static_Pressure_Setpoint",
+   "unit": "inH2O",
+   "equipment": "AHU-01"
+  },
+  {
+   "id": "AHU-01.SA_TEMPSPT",
+   "name": "SA_TEMPSPT",
+   "brick_class": "Supply_Air_Temperature_Setpoint",
+   "unit": "degF",
+   "equipment": "AHU-01"
+  },
+  {
+   "id": "AHU-01.SYS_CTL",
+   "name": "SYS_CTL",
+   "brick_class": "Occupancy_Status",
+   "unit": "bool",
+   "equipment": "AHU-01"
+  },
+  {
+   "id": "AHU-01-SF.SF_CS",
+   "name": "SF_CS",
+   "brick_class": "Speed_Setpoint",
+   "unit": "%",
+   "equipment": "AHU-01-SF"
+  },
+  {
+   "id": "AHU-01-SF.SF_SPD",
+   "name": "SF_SPD",
+   "brick_class": "Speed_status",
+   "unit": "%",
+   "equipment": "AHU-01-SF"
+  },
+  {
+   "id": "AHU-01-SF.SF_SPD_DM",
+   "name": "SF_SPD_DM",
+   "brick_class": "Fan_On_Off_Status",
+   "unit": "bool",
+   "equipment": "AHU-01-SF"
+  },
+  {
+   "id": "AHU-01-SF.SF_WAT",
+   "name": "SF_WAT",
+   "brick_class": "Electrical_Power_Sensor",
+   "unit": "kW",
+   "equipment": "AHU-01-SF"
+  },
+  {
+   "id": "AHU-01-RF.RF_CS",
+   "name": "RF_CS",
+   "brick_class": "Speed_Setpoint",
+   "unit": "%",
+   "equipment": "AHU-01-RF"
+  },
+  {
+   "id": "AHU-01-RF.RF_SPD",
+   "name": "RF_SPD",
+   "brick_class": "Speed_status",
+   "unit": "%",
+   "equipment": "AHU-01-RF"
+  },
+  {
+   "id": "AHU-01-RF.RF_SPD_DM",
+   "name": "RF_SPD_DM",
+   "brick_class": "Fan_On_Off_Status",
+   "unit": "bool",
+   "equipment": "AHU-01-RF"
+  },
+  {
+   "id": "AHU-01-RF.RF_WAT",
+   "name": "RF_WAT",
+   "brick_class": "Electrical_Power_Sensor",
+   "unit": "kW",
+   "equipment": "AHU-01-RF"
+  },
+  {
+   "id": "AHU-01-CC.CHWC_VLV",
+   "name": "CHWC_VLV",
+   "brick_class": "Valve_Position_Sensor",
+   "unit": "%",
+   "equipment": "AHU-01-CC"
+  },
+  {
+   "id": "AHU-01-CC.CHWC_VLV_DM",
+   "name": "CHWC_VLV_DM",
+   "brick_class": "Valve_Position_Command",
+   "unit": "%",
+   "equipment": "AHU-01-CC"
+  },
+  {
+   "id": "AHU-01-HC.HWC_VLV",
+   "name": "HWC_VLV",
+   "brick_class": "Valve_Position_Sensor",
+   "unit": "%",
+   "equipment": "AHU-01-HC"
+  },
+  {
+   "id": "AHU-01-HC.HWC_VLV_DM",
+   "name": "HWC_VLV_DM",
+   "brick_class": "Valve_Command",
+   "unit": "%",
+   "equipment": "AHU-01-HC"
+  },
+  {
+   "id": "AHU-01-OAD.OA_DMPR",
+   "name": "OA_DMPR",
+   "brick_class": "Damper_Position_Sensor",
+   "unit": "%",
+   "equipment": "AHU-01-OAD"
+  },
+  {
+   "id": "AHU-01-OAD.OA_DMPR_DM",
+   "name": "OA_DMPR_DM",
+   "brick_class": "Damper_Position_Command",
+   "unit": "%",
+   "equipment": "AHU-01-OAD"
+  },
+  {
+   "id": "AHU-01-RAD.RA_DMPR",
+   "name": "RA_DMPR",
+   "brick_class": "Damper_Position_Sensor",
+   "unit": "%",
+   "equipment": "AHU-01-RAD"
+  },
+  {
+   "id": "AHU-01-RAD.RA_DMPR_DM",
+   "name": "RA_DMPR_DM",
+   "brick_class": "Damper_Position_Command",
+   "unit": "%",
+   "equipment": "AHU-01-RAD"
+  },
+  {
+   "id": "AHU-01-FLT.FLT_DP",
+   "name": "FLT_DP",
+   "brick_class": "Filter_Differential_Pressure_Sensor",
+   "unit": "inH2O",
+   "equipment": "AHU-01-FLT"
+  },
+  {
+   "id": "AHU-01-OATS.OA_TEMP",
+   "name": "OA_TEMP",
+   "brick_class": "Outside_Air_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "AHU-01-OATS"
+  },
+  {
+   "id": "AHU-01-SATS.SA_TEMP",
+   "name": "SA_TEMP",
+   "brick_class": "Supply_Air_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "AHU-01-SATS"
+  },
+  {
+   "id": "VAV-01-1.ZN_TEMP",
+   "name": "ZN_TEMP",
+   "brick_class": "Zone_Air_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "VAV-01-1"
+  },
+  {
+   "id": "VAV-01-1.DA_CFM",
+   "name": "DA_CFM",
+   "brick_class": "Supply_Air_Flow_Sensor",
+   "unit": "cfm",
+   "equipment": "VAV-01-1"
+  },
+  {
+   "id": "VAV-01-1.DMPR",
+   "name": "DMPR",
+   "brick_class": "Damper_Position_Sensor",
+   "unit": "%",
+   "equipment": "VAV-01-1"
+  },
+  {
+   "id": "VAV-01-2.ZN_TEMP",
+   "name": "ZN_TEMP",
+   "brick_class": "Zone_Air_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "VAV-01-2"
+  },
+  {
+   "id": "VAV-01-2.DA_CFM",
+   "name": "DA_CFM",
+   "brick_class": "Supply_Air_Flow_Sensor",
+   "unit": "cfm",
+   "equipment": "VAV-01-2"
+  },
+  {
+   "id": "VAV-01-2.DMPR",
+   "name": "DMPR",
+   "brick_class": "Damper_Position_Sensor",
+   "unit": "%",
+   "equipment": "VAV-01-2"
+  },
+  {
+   "id": "VAV-01-3.ZN_TEMP",
+   "name": "ZN_TEMP",
+   "brick_class": "Zone_Air_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "VAV-01-3"
+  },
+  {
+   "id": "VAV-01-3.DA_CFM",
+   "name": "DA_CFM",
+   "brick_class": "Supply_Air_Flow_Sensor",
+   "unit": "cfm",
+   "equipment": "VAV-01-3"
+  },
+  {
+   "id": "VAV-01-3.DMPR",
+   "name": "DMPR",
+   "brick_class": "Damper_Position_Sensor",
+   "unit": "%",
+   "equipment": "VAV-01-3"
+  },
+  {
+   "id": "VAV-01-4.ZN_TEMP",
+   "name": "ZN_TEMP",
+   "brick_class": "Zone_Air_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "VAV-01-4"
+  },
+  {
+   "id": "VAV-01-4.DA_CFM",
+   "name": "DA_CFM",
+   "brick_class": "Supply_Air_Flow_Sensor",
+   "unit": "cfm",
+   "equipment": "VAV-01-4"
+  },
+  {
+   "id": "VAV-01-4.DMPR",
+   "name": "DMPR",
+   "brick_class": "Damper_Position_Sensor",
+   "unit": "%",
+   "equipment": "VAV-01-4"
+  },
+  {
+   "id": "AHU-02.MA_TEMP",
+   "name": "MA_TEMP",
+   "brick_class": "Mixed_Air_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "AHU-02"
+  },
+  {
+   "id": "AHU-02.OA_CFM",
+   "name": "OA_CFM",
+   "brick_class": "Outside_Air_Flow_Sensor",
+   "unit": "cfm",
+   "equipment": "AHU-02"
+  },
+  {
+   "id": "AHU-02.OA_HUMD",
+   "name": "OA_HUMD",
+   "brick_class": "Outside_Air_Humidity_Sensor",
+   "unit": "%RH",
+   "equipment": "AHU-02"
+  },
+  {
+   "id": "AHU-02.RA_CFM",
+   "name": "RA_CFM",
+   "brick_class": "Return_Air_Flow_Sensor",
+   "unit": "cfm",
+   "equipment": "AHU-02"
+  },
+  {
+   "id": "AHU-02.RA_HUMD",
+   "name": "RA_HUMD",
+   "brick_class": "Return_Air_Humidity_Sensor",
+   "unit": "%RH",
+   "equipment": "AHU-02"
+  },
+  {
+   "id": "AHU-02.RA_TEMP",
+   "name": "RA_TEMP",
+   "brick_class": "Return_Air_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "AHU-02"
+  },
+  {
+   "id": "AHU-02.RF_DP",
+   "name": "RF_DP",
+   "brick_class": "Return_Air_Differential_Pressure_Sensor",
+   "unit": "inH2O",
+   "equipment": "AHU-02"
+  },
+  {
+   "id": "AHU-02.SYS_CTL",
+   "name": "SYS_CTL",
+   "brick_class": "Occupied_Mode_Status",
+   "unit": "bool",
+   "equipment": "AHU-02"
+  },
+  {
+   "id": "AHU-02-SF.CSF_CS",
+   "name": "CSF_CS",
+   "brick_class": "Fan_On_Off_Status",
+   "unit": "bool",
+   "equipment": "AHU-02-SF"
+  },
+  {
+   "id": "AHU-02-SF.CSF_SPD",
+   "name": "CSF_SPD",
+   "brick_class": "Speed_Status",
+   "unit": "%",
+   "equipment": "AHU-02-SF"
+  },
+  {
+   "id": "AHU-02-SF.CSF_WAT",
+   "name": "CSF_WAT",
+   "brick_class": "Electrical_Power_Sensor",
+   "unit": "kW",
+   "equipment": "AHU-02-SF"
+  },
+  {
+   "id": "AHU-02-RF.RF_SPD",
+   "name": "RF_SPD",
+   "brick_class": "Speed_Status",
+   "unit": "%",
+   "equipment": "AHU-02-RF"
+  },
+  {
+   "id": "AHU-02-RF.RF_WAT",
+   "name": "RF_WAT",
+   "brick_class": "Electrical_Power_Sensor",
+   "unit": "kW",
+   "equipment": "AHU-02-RF"
+  },
+  {
+   "id": "AHU-02-CC.CHWC_DAT",
+   "name": "CHWC_DAT",
+   "brick_class": "Discharge_Air_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "AHU-02-CC"
+  },
+  {
+   "id": "AHU-02-CC.CHWC_EAH",
+   "name": "CHWC_EAH",
+   "brick_class": "Relative_Humidity_Sensor",
+   "unit": "%RH",
+   "equipment": "AHU-02-CC"
+  },
+  {
+   "id": "AHU-02-CC.CHWC_EWT",
+   "name": "CHWC_EWT",
+   "brick_class": "Entering_Water_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "AHU-02-CC"
+  },
+  {
+   "id": "AHU-02-CC.CHWC_LWT",
+   "name": "CHWC_LWT",
+   "brick_class": "Leaving_Water_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "AHU-02-CC"
+  },
+  {
+   "id": "AHU-02-CC.CHWC_MWT",
+   "name": "CHWC_MWT",
+   "brick_class": "Water_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "AHU-02-CC"
+  },
+  {
+   "id": "AHU-02-CC.CHWC_VLV",
+   "name": "CHWC_VLV",
+   "brick_class": "Valve_Position_Sensor",
+   "unit": "%",
+   "equipment": "AHU-02-CC"
+  },
+  {
+   "id": "AHU-02-CC.CHWC_VLV_DM",
+   "name": "CHWC_VLV_DM",
+   "brick_class": "Valve_Command",
+   "unit": "%",
+   "equipment": "AHU-02-CC"
+  },
+  {
+   "id": "AHU-02-HC.HWC_DAT",
+   "name": "HWC_DAT",
+   "brick_class": "Discharge_Air_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "AHU-02-HC"
+  },
+  {
+   "id": "AHU-02-HC.HWC_EWT",
+   "name": "HWC_EWT",
+   "brick_class": "Entering_Water_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "AHU-02-HC"
+  },
+  {
+   "id": "AHU-02-HC.HWC_LWT",
+   "name": "HWC_LWT",
+   "brick_class": "Leaving_Water_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "AHU-02-HC"
+  },
+  {
+   "id": "AHU-02-HC.HWC_MWT",
+   "name": "HWC_MWT",
+   "brick_class": "Water_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "AHU-02-HC"
+  },
+  {
+   "id": "AHU-02-HC.HWC_VLV",
+   "name": "HWC_VLV",
+   "brick_class": "Valve_Position_Sensor",
+   "unit": "%",
+   "equipment": "AHU-02-HC"
+  },
+  {
+   "id": "AHU-02-HC.HWC_VLV_DM",
+   "name": "HWC_VLV_DM",
+   "brick_class": "Valve_Command",
+   "unit": "%",
+   "equipment": "AHU-02-HC"
+  },
+  {
+   "id": "AHU-02-OAD.OA_DMPR",
+   "name": "OA_DMPR",
+   "brick_class": "Damper_Position_Sensor",
+   "unit": "%",
+   "equipment": "AHU-02-OAD"
+  },
+  {
+   "id": "AHU-02-OAD.OA_DMPR_DM",
+   "name": "OA_DMPR_DM",
+   "brick_class": "Damper_Position_Command",
+   "unit": "%",
+   "equipment": "AHU-02-OAD"
+  },
+  {
+   "id": "AHU-02-RAD.RA_DMPR",
+   "name": "RA_DMPR",
+   "brick_class": "Damper_Position_Sensor",
+   "unit": "%",
+   "equipment": "AHU-02-RAD"
+  },
+  {
+   "id": "AHU-02-RAD.RA_DMPR_DM",
+   "name": "RA_DMPR_DM",
+   "brick_class": "Damper_Position_Command",
+   "unit": "%",
+   "equipment": "AHU-02-RAD"
+  },
+  {
+   "id": "AHU-02-FLT.FLT_DP",
+   "name": "FLT_DP",
+   "brick_class": "Filter_Differential_Pressure_Sensor",
+   "unit": "inH2O",
+   "equipment": "AHU-02-FLT"
+  },
+  {
+   "id": "AHU-02-OATS.OA_TEMP",
+   "name": "OA_TEMP",
+   "brick_class": "Outside_Air_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "AHU-02-OATS"
+  },
+  {
+   "id": "AHU-02-SATS.SA_TEMP",
+   "name": "SA_TEMP",
+   "brick_class": "Supply_Air_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "AHU-02-SATS"
+  },
+  {
+   "id": "VAV-02-1.ZN_TEMP",
+   "name": "ZN_TEMP",
+   "brick_class": "Zone_Air_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "VAV-02-1"
+  },
+  {
+   "id": "VAV-02-1.DA_CFM",
+   "name": "DA_CFM",
+   "brick_class": "Supply_Air_Flow_Sensor",
+   "unit": "cfm",
+   "equipment": "VAV-02-1"
+  },
+  {
+   "id": "VAV-02-1.DMPR",
+   "name": "DMPR",
+   "brick_class": "Damper_Position_Sensor",
+   "unit": "%",
+   "equipment": "VAV-02-1"
+  },
+  {
+   "id": "VAV-02-2.ZN_TEMP",
+   "name": "ZN_TEMP",
+   "brick_class": "Zone_Air_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "VAV-02-2"
+  },
+  {
+   "id": "VAV-02-2.DA_CFM",
+   "name": "DA_CFM",
+   "brick_class": "Supply_Air_Flow_Sensor",
+   "unit": "cfm",
+   "equipment": "VAV-02-2"
+  },
+  {
+   "id": "VAV-02-2.DMPR",
+   "name": "DMPR",
+   "brick_class": "Damper_Position_Sensor",
+   "unit": "%",
+   "equipment": "VAV-02-2"
+  },
+  {
+   "id": "VAV-02-3.ZN_TEMP",
+   "name": "ZN_TEMP",
+   "brick_class": "Zone_Air_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "VAV-02-3"
+  },
+  {
+   "id": "VAV-02-3.DA_CFM",
+   "name": "DA_CFM",
+   "brick_class": "Supply_Air_Flow_Sensor",
+   "unit": "cfm",
+   "equipment": "VAV-02-3"
+  },
+  {
+   "id": "VAV-02-3.DMPR",
+   "name": "DMPR",
+   "brick_class": "Damper_Position_Sensor",
+   "unit": "%",
+   "equipment": "VAV-02-3"
+  },
+  {
+   "id": "VAV-02-4.ZN_TEMP",
+   "name": "ZN_TEMP",
+   "brick_class": "Zone_Air_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "VAV-02-4"
+  },
+  {
+   "id": "VAV-02-4.DA_CFM",
+   "name": "DA_CFM",
+   "brick_class": "Supply_Air_Flow_Sensor",
+   "unit": "cfm",
+   "equipment": "VAV-02-4"
+  },
+  {
+   "id": "VAV-02-4.DMPR",
+   "name": "DMPR",
+   "brick_class": "Damper_Position_Sensor",
+   "unit": "%",
+   "equipment": "VAV-02-4"
+  },
+  {
+   "id": "AHU-03.MA_TEMP",
+   "name": "MA_TEMP",
+   "brick_class": "Mixed_Air_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "AHU-03"
+  },
+  {
+   "id": "AHU-03.OA_CFM",
+   "name": "OA_CFM",
+   "brick_class": "Outside_Air_Flow_Sensor",
+   "unit": "cfm",
+   "equipment": "AHU-03"
+  },
+  {
+   "id": "AHU-03.RA_CFM",
+   "name": "RA_CFM",
+   "brick_class": "Return_Air_Flow_Sensor",
+   "unit": "cfm",
+   "equipment": "AHU-03"
+  },
+  {
+   "id": "AHU-03.RA_TEMP",
+   "name": "RA_TEMP",
+   "brick_class": "Return_Air_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "AHU-03"
+  },
+  {
+   "id": "AHU-03.SA_CFM",
+   "name": "SA_CFM",
+   "brick_class": "Supply_Air_Flow_Sensor",
+   "unit": "cfm",
+   "equipment": "AHU-03"
+  },
+  {
+   "id": "AHU-03.SA_SP",
+   "name": "SA_SP",
+   "brick_class": "Supply_Air_Static_Pressure_Sensor",
+   "unit": "inH2O",
+   "equipment": "AHU-03"
+  },
+  {
+   "id": "AHU-03.SA_SPSPT",
+   "name": "SA_SPSPT",
+   "brick_class": "Supply_Air_Static_Pressure_Setpoint",
+   "unit": "inH2O",
+   "equipment": "AHU-03"
+  },
+  {
+   "id": "AHU-03.SA_TEMPSPT",
+   "name": "SA_TEMPSPT",
+   "brick_class": "Supply_Air_Temperature_Setpoint",
+   "unit": "degF",
+   "equipment": "AHU-03"
+  },
+  {
+   "id": "AHU-03.SYS_CTL",
+   "name": "SYS_CTL",
+   "brick_class": "Occupancy_Status",
+   "unit": "bool",
+   "equipment": "AHU-03"
+  },
+  {
+   "id": "AHU-03-SF.SF_CS",
+   "name": "SF_CS",
+   "brick_class": "Speed_Setpoint",
+   "unit": "%",
+   "equipment": "AHU-03-SF"
+  },
+  {
+   "id": "AHU-03-SF.SF_SPD",
+   "name": "SF_SPD",
+   "brick_class": "Speed_status",
+   "unit": "%",
+   "equipment": "AHU-03-SF"
+  },
+  {
+   "id": "AHU-03-SF.SF_SPD_DM",
+   "name": "SF_SPD_DM",
+   "brick_class": "Fan_On_Off_Status",
+   "unit": "bool",
+   "equipment": "AHU-03-SF"
+  },
+  {
+   "id": "AHU-03-SF.SF_WAT",
+   "name": "SF_WAT",
+   "brick_class": "Electrical_Power_Sensor",
+   "unit": "kW",
+   "equipment": "AHU-03-SF"
+  },
+  {
+   "id": "AHU-03-RF.RF_CS",
+   "name": "RF_CS",
+   "brick_class": "Speed_Setpoint",
+   "unit": "%",
+   "equipment": "AHU-03-RF"
+  },
+  {
+   "id": "AHU-03-RF.RF_SPD",
+   "name": "RF_SPD",
+   "brick_class": "Speed_status",
+   "unit": "%",
+   "equipment": "AHU-03-RF"
+  },
+  {
+   "id": "AHU-03-RF.RF_SPD_DM",
+   "name": "RF_SPD_DM",
+   "brick_class": "Fan_On_Off_Status",
+   "unit": "bool",
+   "equipment": "AHU-03-RF"
+  },
+  {
+   "id": "AHU-03-RF.RF_WAT",
+   "name": "RF_WAT",
+   "brick_class": "Electrical_Power_Sensor",
+   "unit": "kW",
+   "equipment": "AHU-03-RF"
+  },
+  {
+   "id": "AHU-03-CC.CHWC_VLV",
+   "name": "CHWC_VLV",
+   "brick_class": "Valve_Position_Sensor",
+   "unit": "%",
+   "equipment": "AHU-03-CC"
+  },
+  {
+   "id": "AHU-03-CC.CHWC_VLV_DM",
+   "name": "CHWC_VLV_DM",
+   "brick_class": "Valve_Position_Command",
+   "unit": "%",
+   "equipment": "AHU-03-CC"
+  },
+  {
+   "id": "AHU-03-HC.HWC_VLV",
+   "name": "HWC_VLV",
+   "brick_class": "Valve_Position_Sensor",
+   "unit": "%",
+   "equipment": "AHU-03-HC"
+  },
+  {
+   "id": "AHU-03-HC.HWC_VLV_DM",
+   "name": "HWC_VLV_DM",
+   "brick_class": "Valve_Command",
+   "unit": "%",
+   "equipment": "AHU-03-HC"
+  },
+  {
+   "id": "AHU-03-OAD.OA_DMPR",
+   "name": "OA_DMPR",
+   "brick_class": "Damper_Position_Sensor",
+   "unit": "%",
+   "equipment": "AHU-03-OAD"
+  },
+  {
+   "id": "AHU-03-OAD.OA_DMPR_DM",
+   "name": "OA_DMPR_DM",
+   "brick_class": "Damper_Position_Command",
+   "unit": "%",
+   "equipment": "AHU-03-OAD"
+  },
+  {
+   "id": "AHU-03-RAD.RA_DMPR",
+   "name": "RA_DMPR",
+   "brick_class": "Damper_Position_Sensor",
+   "unit": "%",
+   "equipment": "AHU-03-RAD"
+  },
+  {
+   "id": "AHU-03-RAD.RA_DMPR_DM",
+   "name": "RA_DMPR_DM",
+   "brick_class": "Damper_Position_Command",
+   "unit": "%",
+   "equipment": "AHU-03-RAD"
+  },
+  {
+   "id": "AHU-03-FLT.FLT_DP",
+   "name": "FLT_DP",
+   "brick_class": "Filter_Differential_Pressure_Sensor",
+   "unit": "inH2O",
+   "equipment": "AHU-03-FLT"
+  },
+  {
+   "id": "AHU-03-OATS.OA_TEMP",
+   "name": "OA_TEMP",
+   "brick_class": "Outside_Air_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "AHU-03-OATS"
+  },
+  {
+   "id": "AHU-03-SATS.SA_TEMP",
+   "name": "SA_TEMP",
+   "brick_class": "Supply_Air_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "AHU-03-SATS"
+  },
+  {
+   "id": "VAV-03-1.ZN_TEMP",
+   "name": "ZN_TEMP",
+   "brick_class": "Zone_Air_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "VAV-03-1"
+  },
+  {
+   "id": "VAV-03-1.DA_CFM",
+   "name": "DA_CFM",
+   "brick_class": "Supply_Air_Flow_Sensor",
+   "unit": "cfm",
+   "equipment": "VAV-03-1"
+  },
+  {
+   "id": "VAV-03-1.DMPR",
+   "name": "DMPR",
+   "brick_class": "Damper_Position_Sensor",
+   "unit": "%",
+   "equipment": "VAV-03-1"
+  },
+  {
+   "id": "VAV-03-2.ZN_TEMP",
+   "name": "ZN_TEMP",
+   "brick_class": "Zone_Air_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "VAV-03-2"
+  },
+  {
+   "id": "VAV-03-2.DA_CFM",
+   "name": "DA_CFM",
+   "brick_class": "Supply_Air_Flow_Sensor",
+   "unit": "cfm",
+   "equipment": "VAV-03-2"
+  },
+  {
+   "id": "VAV-03-2.DMPR",
+   "name": "DMPR",
+   "brick_class": "Damper_Position_Sensor",
+   "unit": "%",
+   "equipment": "VAV-03-2"
+  },
+  {
+   "id": "VAV-03-3.ZN_TEMP",
+   "name": "ZN_TEMP",
+   "brick_class": "Zone_Air_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "VAV-03-3"
+  },
+  {
+   "id": "VAV-03-3.DA_CFM",
+   "name": "DA_CFM",
+   "brick_class": "Supply_Air_Flow_Sensor",
+   "unit": "cfm",
+   "equipment": "VAV-03-3"
+  },
+  {
+   "id": "VAV-03-3.DMPR",
+   "name": "DMPR",
+   "brick_class": "Damper_Position_Sensor",
+   "unit": "%",
+   "equipment": "VAV-03-3"
+  },
+  {
+   "id": "VAV-03-4.ZN_TEMP",
+   "name": "ZN_TEMP",
+   "brick_class": "Zone_Air_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "VAV-03-4"
+  },
+  {
+   "id": "VAV-03-4.DA_CFM",
+   "name": "DA_CFM",
+   "brick_class": "Supply_Air_Flow_Sensor",
+   "unit": "cfm",
+   "equipment": "VAV-03-4"
+  },
+  {
+   "id": "VAV-03-4.DMPR",
+   "name": "DMPR",
+   "brick_class": "Damper_Position_Sensor",
+   "unit": "%",
+   "equipment": "VAV-03-4"
+  },
+  {
+   "id": "AHU-04.MA_TEMP",
+   "name": "MA_TEMP",
+   "brick_class": "Mixed_Air_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "AHU-04"
+  },
+  {
+   "id": "AHU-04.OA_CFM",
+   "name": "OA_CFM",
+   "brick_class": "Outside_Air_Flow_Sensor",
+   "unit": "cfm",
+   "equipment": "AHU-04"
+  },
+  {
+   "id": "AHU-04.RA_CFM",
+   "name": "RA_CFM",
+   "brick_class": "Return_Air_Flow_Sensor",
+   "unit": "cfm",
+   "equipment": "AHU-04"
+  },
+  {
+   "id": "AHU-04.RA_TEMP",
+   "name": "RA_TEMP",
+   "brick_class": "Return_Air_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "AHU-04"
+  },
+  {
+   "id": "AHU-04.SA_CFM",
+   "name": "SA_CFM",
+   "brick_class": "Supply_Air_Flow_Sensor",
+   "unit": "cfm",
+   "equipment": "AHU-04"
+  },
+  {
+   "id": "AHU-04.SA_SP",
+   "name": "SA_SP",
+   "brick_class": "Supply_Air_Static_Pressure_Sensor",
+   "unit": "inH2O",
+   "equipment": "AHU-04"
+  },
+  {
+   "id": "AHU-04.SA_SPSPT",
+   "name": "SA_SPSPT",
+   "brick_class": "Supply_Air_Static_Pressure_Setpoint",
+   "unit": "inH2O",
+   "equipment": "AHU-04"
+  },
+  {
+   "id": "AHU-04.SA_TEMPSPT",
+   "name": "SA_TEMPSPT",
+   "brick_class": "Supply_Air_Temperature_Setpoint",
+   "unit": "degF",
+   "equipment": "AHU-04"
+  },
+  {
+   "id": "AHU-04.SYS_CTL",
+   "name": "SYS_CTL",
+   "brick_class": "Occupancy_Status",
+   "unit": "bool",
+   "equipment": "AHU-04"
+  },
+  {
+   "id": "AHU-04-SF.SF_CS",
+   "name": "SF_CS",
+   "brick_class": "Speed_Setpoint",
+   "unit": "%",
+   "equipment": "AHU-04-SF"
+  },
+  {
+   "id": "AHU-04-SF.SF_SPD",
+   "name": "SF_SPD",
+   "brick_class": "Speed_status",
+   "unit": "%",
+   "equipment": "AHU-04-SF"
+  },
+  {
+   "id": "AHU-04-SF.SF_SPD_DM",
+   "name": "SF_SPD_DM",
+   "brick_class": "Fan_On_Off_Status",
+   "unit": "bool",
+   "equipment": "AHU-04-SF"
+  },
+  {
+   "id": "AHU-04-SF.SF_WAT",
+   "name": "SF_WAT",
+   "brick_class": "Electrical_Power_Sensor",
+   "unit": "kW",
+   "equipment": "AHU-04-SF"
+  },
+  {
+   "id": "AHU-04-RF.RF_CS",
+   "name": "RF_CS",
+   "brick_class": "Speed_Setpoint",
+   "unit": "%",
+   "equipment": "AHU-04-RF"
+  },
+  {
+   "id": "AHU-04-RF.RF_SPD",
+   "name": "RF_SPD",
+   "brick_class": "Speed_status",
+   "unit": "%",
+   "equipment": "AHU-04-RF"
+  },
+  {
+   "id": "AHU-04-RF.RF_SPD_DM",
+   "name": "RF_SPD_DM",
+   "brick_class": "Fan_On_Off_Status",
+   "unit": "bool",
+   "equipment": "AHU-04-RF"
+  },
+  {
+   "id": "AHU-04-RF.RF_WAT",
+   "name": "RF_WAT",
+   "brick_class": "Electrical_Power_Sensor",
+   "unit": "kW",
+   "equipment": "AHU-04-RF"
+  },
+  {
+   "id": "AHU-04-CC.CHWC_VLV",
+   "name": "CHWC_VLV",
+   "brick_class": "Valve_Position_Sensor",
+   "unit": "%",
+   "equipment": "AHU-04-CC"
+  },
+  {
+   "id": "AHU-04-CC.CHWC_VLV_DM",
+   "name": "CHWC_VLV_DM",
+   "brick_class": "Valve_Position_Command",
+   "unit": "%",
+   "equipment": "AHU-04-CC"
+  },
+  {
+   "id": "AHU-04-HC.HWC_VLV",
+   "name": "HWC_VLV",
+   "brick_class": "Valve_Position_Sensor",
+   "unit": "%",
+   "equipment": "AHU-04-HC"
+  },
+  {
+   "id": "AHU-04-HC.HWC_VLV_DM",
+   "name": "HWC_VLV_DM",
+   "brick_class": "Valve_Command",
+   "unit": "%",
+   "equipment": "AHU-04-HC"
+  },
+  {
+   "id": "AHU-04-OAD.OA_DMPR",
+   "name": "OA_DMPR",
+   "brick_class": "Damper_Position_Sensor",
+   "unit": "%",
+   "equipment": "AHU-04-OAD"
+  },
+  {
+   "id": "AHU-04-OAD.OA_DMPR_DM",
+   "name": "OA_DMPR_DM",
+   "brick_class": "Damper_Position_Command",
+   "unit": "%",
+   "equipment": "AHU-04-OAD"
+  },
+  {
+   "id": "AHU-04-RAD.RA_DMPR",
+   "name": "RA_DMPR",
+   "brick_class": "Damper_Position_Sensor",
+   "unit": "%",
+   "equipment": "AHU-04-RAD"
+  },
+  {
+   "id": "AHU-04-RAD.RA_DMPR_DM",
+   "name": "RA_DMPR_DM",
+   "brick_class": "Damper_Position_Command",
+   "unit": "%",
+   "equipment": "AHU-04-RAD"
+  },
+  {
+   "id": "AHU-04-FLT.FLT_DP",
+   "name": "FLT_DP",
+   "brick_class": "Filter_Differential_Pressure_Sensor",
+   "unit": "inH2O",
+   "equipment": "AHU-04-FLT"
+  },
+  {
+   "id": "AHU-04-OATS.OA_TEMP",
+   "name": "OA_TEMP",
+   "brick_class": "Outside_Air_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "AHU-04-OATS"
+  },
+  {
+   "id": "AHU-04-SATS.SA_TEMP",
+   "name": "SA_TEMP",
+   "brick_class": "Supply_Air_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "AHU-04-SATS"
+  },
+  {
+   "id": "VAV-04-1.ZN_TEMP",
+   "name": "ZN_TEMP",
+   "brick_class": "Zone_Air_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "VAV-04-1"
+  },
+  {
+   "id": "VAV-04-1.DA_CFM",
+   "name": "DA_CFM",
+   "brick_class": "Supply_Air_Flow_Sensor",
+   "unit": "cfm",
+   "equipment": "VAV-04-1"
+  },
+  {
+   "id": "VAV-04-1.DMPR",
+   "name": "DMPR",
+   "brick_class": "Damper_Position_Sensor",
+   "unit": "%",
+   "equipment": "VAV-04-1"
+  },
+  {
+   "id": "VAV-04-2.ZN_TEMP",
+   "name": "ZN_TEMP",
+   "brick_class": "Zone_Air_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "VAV-04-2"
+  },
+  {
+   "id": "VAV-04-2.DA_CFM",
+   "name": "DA_CFM",
+   "brick_class": "Supply_Air_Flow_Sensor",
+   "unit": "cfm",
+   "equipment": "VAV-04-2"
+  },
+  {
+   "id": "VAV-04-2.DMPR",
+   "name": "DMPR",
+   "brick_class": "Damper_Position_Sensor",
+   "unit": "%",
+   "equipment": "VAV-04-2"
+  },
+  {
+   "id": "VAV-04-3.ZN_TEMP",
+   "name": "ZN_TEMP",
+   "brick_class": "Zone_Air_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "VAV-04-3"
+  },
+  {
+   "id": "VAV-04-3.DA_CFM",
+   "name": "DA_CFM",
+   "brick_class": "Supply_Air_Flow_Sensor",
+   "unit": "cfm",
+   "equipment": "VAV-04-3"
+  },
+  {
+   "id": "VAV-04-3.DMPR",
+   "name": "DMPR",
+   "brick_class": "Damper_Position_Sensor",
+   "unit": "%",
+   "equipment": "VAV-04-3"
+  },
+  {
+   "id": "VAV-04-4.ZN_TEMP",
+   "name": "ZN_TEMP",
+   "brick_class": "Zone_Air_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "VAV-04-4"
+  },
+  {
+   "id": "VAV-04-4.DA_CFM",
+   "name": "DA_CFM",
+   "brick_class": "Supply_Air_Flow_Sensor",
+   "unit": "cfm",
+   "equipment": "VAV-04-4"
+  },
+  {
+   "id": "VAV-04-4.DMPR",
+   "name": "DMPR",
+   "brick_class": "Damper_Position_Sensor",
+   "unit": "%",
+   "equipment": "VAV-04-4"
+  },
+  {
+   "id": "AHU-05.MA_TEMP",
+   "name": "MA_TEMP",
+   "brick_class": "Mixed_Air_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "AHU-05"
+  },
+  {
+   "id": "AHU-05.OA_CFM",
+   "name": "OA_CFM",
+   "brick_class": "Outside_Air_Flow_Sensor",
+   "unit": "cfm",
+   "equipment": "AHU-05"
+  },
+  {
+   "id": "AHU-05.OA_HUMD",
+   "name": "OA_HUMD",
+   "brick_class": "Outside_Air_Humidity_Sensor",
+   "unit": "%RH",
+   "equipment": "AHU-05"
+  },
+  {
+   "id": "AHU-05.RA_CFM",
+   "name": "RA_CFM",
+   "brick_class": "Return_Air_Flow_Sensor",
+   "unit": "cfm",
+   "equipment": "AHU-05"
+  },
+  {
+   "id": "AHU-05.RA_HUMD",
+   "name": "RA_HUMD",
+   "brick_class": "Return_Air_Humidity_Sensor",
+   "unit": "%RH",
+   "equipment": "AHU-05"
+  },
+  {
+   "id": "AHU-05.RA_TEMP",
+   "name": "RA_TEMP",
+   "brick_class": "Return_Air_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "AHU-05"
+  },
+  {
+   "id": "AHU-05.RF_DP",
+   "name": "RF_DP",
+   "brick_class": "Return_Air_Differential_Pressure_Sensor",
+   "unit": "inH2O",
+   "equipment": "AHU-05"
+  },
+  {
+   "id": "AHU-05.SYS_CTL",
+   "name": "SYS_CTL",
+   "brick_class": "Occupied_Mode_Status",
+   "unit": "bool",
+   "equipment": "AHU-05"
+  },
+  {
+   "id": "AHU-05-SF.CSF_CS",
+   "name": "CSF_CS",
+   "brick_class": "Fan_On_Off_Status",
+   "unit": "bool",
+   "equipment": "AHU-05-SF"
+  },
+  {
+   "id": "AHU-05-SF.CSF_SPD",
+   "name": "CSF_SPD",
+   "brick_class": "Speed_Status",
+   "unit": "%",
+   "equipment": "AHU-05-SF"
+  },
+  {
+   "id": "AHU-05-SF.CSF_WAT",
+   "name": "CSF_WAT",
+   "brick_class": "Electrical_Power_Sensor",
+   "unit": "kW",
+   "equipment": "AHU-05-SF"
+  },
+  {
+   "id": "AHU-05-RF.RF_SPD",
+   "name": "RF_SPD",
+   "brick_class": "Speed_Status",
+   "unit": "%",
+   "equipment": "AHU-05-RF"
+  },
+  {
+   "id": "AHU-05-RF.RF_WAT",
+   "name": "RF_WAT",
+   "brick_class": "Electrical_Power_Sensor",
+   "unit": "kW",
+   "equipment": "AHU-05-RF"
+  },
+  {
+   "id": "AHU-05-CC.CHWC_DAT",
+   "name": "CHWC_DAT",
+   "brick_class": "Discharge_Air_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "AHU-05-CC"
+  },
+  {
+   "id": "AHU-05-CC.CHWC_EAH",
+   "name": "CHWC_EAH",
+   "brick_class": "Relative_Humidity_Sensor",
+   "unit": "%RH",
+   "equipment": "AHU-05-CC"
+  },
+  {
+   "id": "AHU-05-CC.CHWC_EWT",
+   "name": "CHWC_EWT",
+   "brick_class": "Entering_Water_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "AHU-05-CC"
+  },
+  {
+   "id": "AHU-05-CC.CHWC_LWT",
+   "name": "CHWC_LWT",
+   "brick_class": "Leaving_Water_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "AHU-05-CC"
+  },
+  {
+   "id": "AHU-05-CC.CHWC_MWT",
+   "name": "CHWC_MWT",
+   "brick_class": "Water_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "AHU-05-CC"
+  },
+  {
+   "id": "AHU-05-CC.CHWC_VLV",
+   "name": "CHWC_VLV",
+   "brick_class": "Valve_Position_Sensor",
+   "unit": "%",
+   "equipment": "AHU-05-CC"
+  },
+  {
+   "id": "AHU-05-CC.CHWC_VLV_DM",
+   "name": "CHWC_VLV_DM",
+   "brick_class": "Valve_Command",
+   "unit": "%",
+   "equipment": "AHU-05-CC"
+  },
+  {
+   "id": "AHU-05-HC.HWC_DAT",
+   "name": "HWC_DAT",
+   "brick_class": "Discharge_Air_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "AHU-05-HC"
+  },
+  {
+   "id": "AHU-05-HC.HWC_EWT",
+   "name": "HWC_EWT",
+   "brick_class": "Entering_Water_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "AHU-05-HC"
+  },
+  {
+   "id": "AHU-05-HC.HWC_LWT",
+   "name": "HWC_LWT",
+   "brick_class": "Leaving_Water_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "AHU-05-HC"
+  },
+  {
+   "id": "AHU-05-HC.HWC_MWT",
+   "name": "HWC_MWT",
+   "brick_class": "Water_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "AHU-05-HC"
+  },
+  {
+   "id": "AHU-05-HC.HWC_VLV",
+   "name": "HWC_VLV",
+   "brick_class": "Valve_Position_Sensor",
+   "unit": "%",
+   "equipment": "AHU-05-HC"
+  },
+  {
+   "id": "AHU-05-HC.HWC_VLV_DM",
+   "name": "HWC_VLV_DM",
+   "brick_class": "Valve_Command",
+   "unit": "%",
+   "equipment": "AHU-05-HC"
+  },
+  {
+   "id": "AHU-05-OAD.OA_DMPR",
+   "name": "OA_DMPR",
+   "brick_class": "Damper_Position_Sensor",
+   "unit": "%",
+   "equipment": "AHU-05-OAD"
+  },
+  {
+   "id": "AHU-05-OAD.OA_DMPR_DM",
+   "name": "OA_DMPR_DM",
+   "brick_class": "Damper_Position_Command",
+   "unit": "%",
+   "equipment": "AHU-05-OAD"
+  },
+  {
+   "id": "AHU-05-RAD.RA_DMPR",
+   "name": "RA_DMPR",
+   "brick_class": "Damper_Position_Sensor",
+   "unit": "%",
+   "equipment": "AHU-05-RAD"
+  },
+  {
+   "id": "AHU-05-RAD.RA_DMPR_DM",
+   "name": "RA_DMPR_DM",
+   "brick_class": "Damper_Position_Command",
+   "unit": "%",
+   "equipment": "AHU-05-RAD"
+  },
+  {
+   "id": "AHU-05-FLT.FLT_DP",
+   "name": "FLT_DP",
+   "brick_class": "Filter_Differential_Pressure_Sensor",
+   "unit": "inH2O",
+   "equipment": "AHU-05-FLT"
+  },
+  {
+   "id": "AHU-05-OATS.OA_TEMP",
+   "name": "OA_TEMP",
+   "brick_class": "Outside_Air_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "AHU-05-OATS"
+  },
+  {
+   "id": "AHU-05-SATS.SA_TEMP",
+   "name": "SA_TEMP",
+   "brick_class": "Supply_Air_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "AHU-05-SATS"
+  },
+  {
+   "id": "VAV-05-1.ZN_TEMP",
+   "name": "ZN_TEMP",
+   "brick_class": "Zone_Air_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "VAV-05-1"
+  },
+  {
+   "id": "VAV-05-1.DA_CFM",
+   "name": "DA_CFM",
+   "brick_class": "Supply_Air_Flow_Sensor",
+   "unit": "cfm",
+   "equipment": "VAV-05-1"
+  },
+  {
+   "id": "VAV-05-1.DMPR",
+   "name": "DMPR",
+   "brick_class": "Damper_Position_Sensor",
+   "unit": "%",
+   "equipment": "VAV-05-1"
+  },
+  {
+   "id": "VAV-05-2.ZN_TEMP",
+   "name": "ZN_TEMP",
+   "brick_class": "Zone_Air_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "VAV-05-2"
+  },
+  {
+   "id": "VAV-05-2.DA_CFM",
+   "name": "DA_CFM",
+   "brick_class": "Supply_Air_Flow_Sensor",
+   "unit": "cfm",
+   "equipment": "VAV-05-2"
+  },
+  {
+   "id": "VAV-05-2.DMPR",
+   "name": "DMPR",
+   "brick_class": "Damper_Position_Sensor",
+   "unit": "%",
+   "equipment": "VAV-05-2"
+  },
+  {
+   "id": "VAV-05-3.ZN_TEMP",
+   "name": "ZN_TEMP",
+   "brick_class": "Zone_Air_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "VAV-05-3"
+  },
+  {
+   "id": "VAV-05-3.DA_CFM",
+   "name": "DA_CFM",
+   "brick_class": "Supply_Air_Flow_Sensor",
+   "unit": "cfm",
+   "equipment": "VAV-05-3"
+  },
+  {
+   "id": "VAV-05-3.DMPR",
+   "name": "DMPR",
+   "brick_class": "Damper_Position_Sensor",
+   "unit": "%",
+   "equipment": "VAV-05-3"
+  },
+  {
+   "id": "VAV-05-4.ZN_TEMP",
+   "name": "ZN_TEMP",
+   "brick_class": "Zone_Air_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "VAV-05-4"
+  },
+  {
+   "id": "VAV-05-4.DA_CFM",
+   "name": "DA_CFM",
+   "brick_class": "Supply_Air_Flow_Sensor",
+   "unit": "cfm",
+   "equipment": "VAV-05-4"
+  },
+  {
+   "id": "VAV-05-4.DMPR",
+   "name": "DMPR",
+   "brick_class": "Damper_Position_Sensor",
+   "unit": "%",
+   "equipment": "VAV-05-4"
+  },
+  {
+   "id": "AHU-06.MA_TEMP",
+   "name": "MA_TEMP",
+   "brick_class": "Mixed_Air_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "AHU-06"
+  },
+  {
+   "id": "AHU-06.OA_CFM",
+   "name": "OA_CFM",
+   "brick_class": "Outside_Air_Flow_Sensor",
+   "unit": "cfm",
+   "equipment": "AHU-06"
+  },
+  {
+   "id": "AHU-06.RA_CFM",
+   "name": "RA_CFM",
+   "brick_class": "Return_Air_Flow_Sensor",
+   "unit": "cfm",
+   "equipment": "AHU-06"
+  },
+  {
+   "id": "AHU-06.RA_TEMP",
+   "name": "RA_TEMP",
+   "brick_class": "Return_Air_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "AHU-06"
+  },
+  {
+   "id": "AHU-06.SA_CFM",
+   "name": "SA_CFM",
+   "brick_class": "Supply_Air_Flow_Sensor",
+   "unit": "cfm",
+   "equipment": "AHU-06"
+  },
+  {
+   "id": "AHU-06.SA_SP",
+   "name": "SA_SP",
+   "brick_class": "Supply_Air_Static_Pressure_Sensor",
+   "unit": "inH2O",
+   "equipment": "AHU-06"
+  },
+  {
+   "id": "AHU-06.SA_SPSPT",
+   "name": "SA_SPSPT",
+   "brick_class": "Supply_Air_Static_Pressure_Setpoint",
+   "unit": "inH2O",
+   "equipment": "AHU-06"
+  },
+  {
+   "id": "AHU-06.SA_TEMPSPT",
+   "name": "SA_TEMPSPT",
+   "brick_class": "Supply_Air_Temperature_Setpoint",
+   "unit": "degF",
+   "equipment": "AHU-06"
+  },
+  {
+   "id": "AHU-06.SYS_CTL",
+   "name": "SYS_CTL",
+   "brick_class": "Occupancy_Status",
+   "unit": "bool",
+   "equipment": "AHU-06"
+  },
+  {
+   "id": "AHU-06-SF.SF_CS",
+   "name": "SF_CS",
+   "brick_class": "Speed_Setpoint",
+   "unit": "%",
+   "equipment": "AHU-06-SF"
+  },
+  {
+   "id": "AHU-06-SF.SF_SPD",
+   "name": "SF_SPD",
+   "brick_class": "Speed_status",
+   "unit": "%",
+   "equipment": "AHU-06-SF"
+  },
+  {
+   "id": "AHU-06-SF.SF_SPD_DM",
+   "name": "SF_SPD_DM",
+   "brick_class": "Fan_On_Off_Status",
+   "unit": "bool",
+   "equipment": "AHU-06-SF"
+  },
+  {
+   "id": "AHU-06-SF.SF_WAT",
+   "name": "SF_WAT",
+   "brick_class": "Electrical_Power_Sensor",
+   "unit": "kW",
+   "equipment": "AHU-06-SF"
+  },
+  {
+   "id": "AHU-06-RF.RF_CS",
+   "name": "RF_CS",
+   "brick_class": "Speed_Setpoint",
+   "unit": "%",
+   "equipment": "AHU-06-RF"
+  },
+  {
+   "id": "AHU-06-RF.RF_SPD",
+   "name": "RF_SPD",
+   "brick_class": "Speed_status",
+   "unit": "%",
+   "equipment": "AHU-06-RF"
+  },
+  {
+   "id": "AHU-06-RF.RF_SPD_DM",
+   "name": "RF_SPD_DM",
+   "brick_class": "Fan_On_Off_Status",
+   "unit": "bool",
+   "equipment": "AHU-06-RF"
+  },
+  {
+   "id": "AHU-06-RF.RF_WAT",
+   "name": "RF_WAT",
+   "brick_class": "Electrical_Power_Sensor",
+   "unit": "kW",
+   "equipment": "AHU-06-RF"
+  },
+  {
+   "id": "AHU-06-CC.CHWC_VLV",
+   "name": "CHWC_VLV",
+   "brick_class": "Valve_Position_Sensor",
+   "unit": "%",
+   "equipment": "AHU-06-CC"
+  },
+  {
+   "id": "AHU-06-CC.CHWC_VLV_DM",
+   "name": "CHWC_VLV_DM",
+   "brick_class": "Valve_Position_Command",
+   "unit": "%",
+   "equipment": "AHU-06-CC"
+  },
+  {
+   "id": "AHU-06-HC.HWC_VLV",
+   "name": "HWC_VLV",
+   "brick_class": "Valve_Position_Sensor",
+   "unit": "%",
+   "equipment": "AHU-06-HC"
+  },
+  {
+   "id": "AHU-06-HC.HWC_VLV_DM",
+   "name": "HWC_VLV_DM",
+   "brick_class": "Valve_Command",
+   "unit": "%",
+   "equipment": "AHU-06-HC"
+  },
+  {
+   "id": "AHU-06-OAD.OA_DMPR",
+   "name": "OA_DMPR",
+   "brick_class": "Damper_Position_Sensor",
+   "unit": "%",
+   "equipment": "AHU-06-OAD"
+  },
+  {
+   "id": "AHU-06-OAD.OA_DMPR_DM",
+   "name": "OA_DMPR_DM",
+   "brick_class": "Damper_Position_Command",
+   "unit": "%",
+   "equipment": "AHU-06-OAD"
+  },
+  {
+   "id": "AHU-06-RAD.RA_DMPR",
+   "name": "RA_DMPR",
+   "brick_class": "Damper_Position_Sensor",
+   "unit": "%",
+   "equipment": "AHU-06-RAD"
+  },
+  {
+   "id": "AHU-06-RAD.RA_DMPR_DM",
+   "name": "RA_DMPR_DM",
+   "brick_class": "Damper_Position_Command",
+   "unit": "%",
+   "equipment": "AHU-06-RAD"
+  },
+  {
+   "id": "AHU-06-FLT.FLT_DP",
+   "name": "FLT_DP",
+   "brick_class": "Filter_Differential_Pressure_Sensor",
+   "unit": "inH2O",
+   "equipment": "AHU-06-FLT"
+  },
+  {
+   "id": "AHU-06-OATS.OA_TEMP",
+   "name": "OA_TEMP",
+   "brick_class": "Outside_Air_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "AHU-06-OATS"
+  },
+  {
+   "id": "AHU-06-SATS.SA_TEMP",
+   "name": "SA_TEMP",
+   "brick_class": "Supply_Air_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "AHU-06-SATS"
+  },
+  {
+   "id": "VAV-06-1.ZN_TEMP",
+   "name": "ZN_TEMP",
+   "brick_class": "Zone_Air_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "VAV-06-1"
+  },
+  {
+   "id": "VAV-06-1.DA_CFM",
+   "name": "DA_CFM",
+   "brick_class": "Supply_Air_Flow_Sensor",
+   "unit": "cfm",
+   "equipment": "VAV-06-1"
+  },
+  {
+   "id": "VAV-06-1.DMPR",
+   "name": "DMPR",
+   "brick_class": "Damper_Position_Sensor",
+   "unit": "%",
+   "equipment": "VAV-06-1"
+  },
+  {
+   "id": "VAV-06-2.ZN_TEMP",
+   "name": "ZN_TEMP",
+   "brick_class": "Zone_Air_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "VAV-06-2"
+  },
+  {
+   "id": "VAV-06-2.DA_CFM",
+   "name": "DA_CFM",
+   "brick_class": "Supply_Air_Flow_Sensor",
+   "unit": "cfm",
+   "equipment": "VAV-06-2"
+  },
+  {
+   "id": "VAV-06-2.DMPR",
+   "name": "DMPR",
+   "brick_class": "Damper_Position_Sensor",
+   "unit": "%",
+   "equipment": "VAV-06-2"
+  },
+  {
+   "id": "VAV-06-3.ZN_TEMP",
+   "name": "ZN_TEMP",
+   "brick_class": "Zone_Air_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "VAV-06-3"
+  },
+  {
+   "id": "VAV-06-3.DA_CFM",
+   "name": "DA_CFM",
+   "brick_class": "Supply_Air_Flow_Sensor",
+   "unit": "cfm",
+   "equipment": "VAV-06-3"
+  },
+  {
+   "id": "VAV-06-3.DMPR",
+   "name": "DMPR",
+   "brick_class": "Damper_Position_Sensor",
+   "unit": "%",
+   "equipment": "VAV-06-3"
+  },
+  {
+   "id": "VAV-06-4.ZN_TEMP",
+   "name": "ZN_TEMP",
+   "brick_class": "Zone_Air_Temperature_Sensor",
+   "unit": "degF",
+   "equipment": "VAV-06-4"
+  },
+  {
+   "id": "VAV-06-4.DA_CFM",
+   "name": "DA_CFM",
+   "brick_class": "Supply_Air_Flow_Sensor",
+   "unit": "cfm",
+   "equipment": "VAV-06-4"
+  },
+  {
+   "id": "VAV-06-4.DMPR",
+   "name": "DMPR",
+   "brick_class": "Damper_Position_Sensor",
+   "unit": "%",
+   "equipment": "VAV-06-4"
+  }
+ ],
+ "vendors": [
+  {
+   "id": "VEN-01",
+   "name": "Coolair Mechanical Services",
+   "speciality": "coils, filters, fans"
+  },
+  {
+   "id": "VEN-02",
+   "name": "Brightline HVAC Ltd",
+   "speciality": "dampers, actuators, sensors"
+  },
+  {
+   "id": "VEN-03",
+   "name": "Polar Controls Pte",
+   "speciality": "BMS and controls"
+  }
+ ],
+ "teams": [
+  {
+   "id": "TEAM-DAY",
+   "name": "Facilities Day Shift"
+  },
+  {
+   "id": "TEAM-NIGHT",
+   "name": "Facilities Night Shift"
+  }
+ ],
+ "timeline": {
+  "start": "2024-12-01",
+  "end": "2026-11-30"
+ },
+ "templates": {
+  "SDAHU": "data/raw/lbnl/SDAHU_ttl/LBNL_FDD_Data_Sets_SDAHU_ttl.ttl",
+  "DDAHU": "data/raw/lbnl/DDAHU_ttl/LBNL_FDD_Data_Sets_DDAHU_ttl.ttl"
+ }
+}

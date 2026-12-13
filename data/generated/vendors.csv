@@ -1,0 +1,6 @@
+id,name,kind,speciality
+VEN-01,Coolair Mechanical Services,vendor,"coils, filters, fans"
+VEN-02,Brightline HVAC Ltd,vendor,"dampers, actuators, sensors"
+VEN-03,Polar Controls Pte,vendor,"BMS and controls"
+TEAM-DAY,Facilities Day Shift,team,
+TEAM-NIGHT,Facilities Night Shift,team,

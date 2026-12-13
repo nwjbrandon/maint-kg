@@ -1,0 +1,171 @@
+{
+ "doc_id": "DOC-IR-0018",
+ "type": "incident_report",
+ "sha256": "aab1bdeb928a4235ff66860e9dee6efebfdc55614b1fb9f0e9ba5dc4017abb50",
+ "prompt_version": "extract_incident.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Report No.": "IR-0018",
+  "Date/Time": "2025-06-10 06:04",
+  "Location": "Level 2 North",
+  "Reported by": "A. Kowalski (BMS Operator)",
+  "Severity": "Medium",
+  "Equipment": "the AHU on level 2 that serves the East side"
+ },
+ "header_chunk": "DOC-IR-0018#c0",
+ "chunks": [
+  "DOC-IR-0018#c0",
+  "DOC-IR-0018#c1",
+  "DOC-IR-0018#c2"
+ ],
+ "title": "AHU-3 OA Damper Feedback Stuck",
+ "summary": "AHU-3 serving North Holdroom 2 alarmed with abnormal mixed air temperature and higher energy use, and the OA damper feedback did not move when commanded, pointing to a stuck outdoor air damper.",
+ "asset_mentions": [
+  {
+   "text": "the AHU on level 2 that serves the East side",
+   "chunk_id": "DOC-IR-0018#c0",
+   "role": "affected",
+   "confidence": 1.0,
+   "from": "header",
+   "span_start": 191,
+   "span_end": 235,
+   "span_match": 1.0
+  },
+  {
+   "text": "AHU-3",
+   "chunk_id": "DOC-IR-0018#c1",
+   "role": "affected",
+   "confidence": 0.97,
+   "span_start": 39,
+   "span_end": 44,
+   "span_match": 1.0
+  },
+  {
+   "text": "the AHU",
+   "chunk_id": "DOC-IR-0018#c2",
+   "role": "affected",
+   "confidence": 0.7,
+   "span_start": 187,
+   "span_end": 194,
+   "span_match": 1.0
+  },
+  {
+   "text": "OA damper",
+   "chunk_id": "DOC-IR-0018#c1",
+   "role": "affected",
+   "confidence": 0.85,
+   "span_start": 364,
+   "span_end": 373,
+   "span_match": 1.0
+  },
+  {
+   "text": "actuator",
+   "chunk_id": "DOC-IR-0018#c2",
+   "role": "other",
+   "confidence": 0.5,
+   "span_start": 240,
+   "span_end": 248,
+   "span_match": 1.0
+  }
+ ],
+ "symptoms": [
+  {
+   "symptom_id": "SYM-ECON",
+   "text": "Mixed air temp did not track outside air the way it should",
+   "chunk_id": "DOC-IR-0018#c1",
+   "confidence": 0.6,
+   "span_start": 86,
+   "span_end": 144,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-ENERGY",
+   "text": "Chilled/hot water use jumped on the energy dashboard",
+   "chunk_id": "DOC-IR-0018#c1",
+   "confidence": 0.85,
+   "span_start": 198,
+   "span_end": 250,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-SENSOR",
+   "text": "it was reading off for the conditions outdoors",
+   "chunk_id": "DOC-IR-0018#c1",
+   "confidence": 0.4,
+   "span_start": 150,
+   "span_end": 196,
+   "span_match": 1.0
+  }
+ ],
+ "root_cause": {
+  "status": "implied",
+  "failure_mode_id": "FM-OAD-STUCK",
+  "text": "Commanded position changed, but the position feedback did not move at all.",
+  "chunk_id": "DOC-IR-0018#c1",
+  "confidence": 0.8,
+  "span_start": 390,
+  "span_end": 464,
+  "span_match": 1.0
+ },
+ "wo_references": [
+  {
+   "wo_id": "WO-10077",
+   "text": "Corrective work order WO-10077 raised (Facilities Day Shift).",
+   "chunk_id": "DOC-IR-0018#c2",
+   "span_start": 567,
+   "span_end": 628,
+   "span_match": 1.0
+  }
+ ],
+ "actions": [
+  {
+   "text": "Acknowledged the alarm and recorded the damper command and feedback.",
+   "chunk_id": "DOC-IR-0018#c2",
+   "span_start": 19,
+   "span_end": 87,
+   "span_match": 1.0
+  },
+  {
+   "text": "Stroked the OA damper 0-100% from the BMS and observed the feedback.",
+   "chunk_id": "DOC-IR-0018#c2",
+   "span_start": 90,
+   "span_end": 158,
+   "span_match": 1.0
+  },
+  {
+   "text": "Applied lockout/tagout on the AHU before accessing the damper.",
+   "chunk_id": "DOC-IR-0018#c2",
+   "span_start": 161,
+   "span_end": 223,
+   "span_match": 1.0
+  },
+  {
+   "text": "Inspected the actuator, linkage and blades, and freed and lubricated the linkage where possible.",
+   "chunk_id": "DOC-IR-0018#c2",
+   "span_start": 226,
+   "span_end": 322,
+   "span_match": 1.0
+  },
+  {
+   "text": "Replaced the actuator if it did not respond to a direct signal.",
+   "chunk_id": "DOC-IR-0018#c2",
+   "span_start": 325,
+   "span_end": 388,
+   "span_match": 1.0
+  },
+  {
+   "text": "Verified minimum outdoor airflow and CO2 levels in the served zones after repair.",
+   "chunk_id": "DOC-IR-0018#c2",
+   "span_start": 391,
+   "span_end": 472,
+   "span_match": 1.0
+  },
+  {
+   "text": "Raised a CM work order and closed the incident.",
+   "chunk_id": "DOC-IR-0018#c2",
+   "span_start": 475,
+   "span_end": 522,
+   "span_match": 1.0
+  }
+ ]
+}

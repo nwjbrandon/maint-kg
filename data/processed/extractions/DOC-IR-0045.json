@@ -1,0 +1,136 @@
+{
+ "doc_id": "DOC-IR-0045",
+ "type": "incident_report",
+ "sha256": "2ed994b4bcbeaa2fe89380db3f59ce54ac3af975239896ce1de24b0660309891",
+ "prompt_version": "extract_incident.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Report No.": "IR-0045",
+  "Date/Time": "2026-05-11 06:05",
+  "Location": "Level 2 - East side",
+  "Reported by": "L. Fischer (Facilities Day Shift)",
+  "Severity": "High",
+  "Equipment": "AHU 03"
+ },
+ "header_chunk": "DOC-IR-0045#c0",
+ "chunks": [
+  "DOC-IR-0045#c0",
+  "DOC-IR-0045#c1"
+ ],
+ "title": "OA temperature sensor bias on L2 north AHU",
+ "summary": "Occupants in Restrooms 2E complained of warmth while the L2 north AHU showed abnormal coil water use, and the cause was stated to be an outside air temperature sensor out of calibration by +2\u00b0C.",
+ "asset_mentions": [
+  {
+   "text": "AHU 03",
+   "chunk_id": "DOC-IR-0045#c0",
+   "role": "affected",
+   "confidence": 1.0,
+   "from": "header",
+   "span_start": 202,
+   "span_end": 208,
+   "span_match": 1.0
+  },
+  {
+   "text": "the L2 north AHU",
+   "chunk_id": "DOC-IR-0045#c0",
+   "role": "affected",
+   "confidence": 0.9,
+   "span_start": 557,
+   "span_end": 573,
+   "span_match": 1.0
+  }
+ ],
+ "symptoms": [
+  {
+   "symptom_id": "SYM-ZONE-HOT",
+   "text": "Occupants complained it was too warm",
+   "chunk_id": "DOC-IR-0045#c0",
+   "confidence": 0.9,
+   "span_start": 290,
+   "span_end": 326,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-SENSOR",
+   "text": "the BMS reading disagreed with it by a few degrees",
+   "chunk_id": "DOC-IR-0045#c0",
+   "confidence": 0.8,
+   "span_start": 391,
+   "span_end": 441,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-ENERGY",
+   "text": "The meter showed abnormal coil water consumption",
+   "chunk_id": "DOC-IR-0045#c0",
+   "confidence": 0.85,
+   "span_start": 504,
+   "span_end": 552,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-ECON",
+   "text": "Damper positions and mixed air temp did not look right for the conditions",
+   "chunk_id": "DOC-IR-0045#c0",
+   "confidence": 0.5,
+   "span_start": 644,
+   "span_end": 717,
+   "span_match": 1.0
+  }
+ ],
+ "root_cause": {
+  "status": "stated",
+  "failure_mode_id": "FM-OAT-BIAS",
+  "text": "The cause was a faulty outside air temperature sensor that was out of calibration by +2\u00b0C.",
+  "chunk_id": "DOC-IR-0045#c1",
+  "confidence": 0.95,
+  "span_start": 607,
+  "span_end": 697,
+  "span_match": 1.0
+ },
+ "wo_references": [],
+ "actions": [
+  {
+   "text": "Acknowledged the BMS alarm and recorded OA temperature, mixed air temperature and damper positions.",
+   "chunk_id": "DOC-IR-0045#c1",
+   "span_start": 19,
+   "span_end": 118,
+   "span_match": 1.0
+  },
+  {
+   "text": "Compared the BMS OA temperature with the site weather station or a calibrated handheld probe.",
+   "chunk_id": "DOC-IR-0045#c1",
+   "span_start": 121,
+   "span_end": 214,
+   "span_match": 1.0
+  },
+  {
+   "text": "Placed the economiser in fixed minimum-OA mode and notified the BMS contractor because the difference exceeded 1.0\u00b0C.",
+   "chunk_id": "DOC-IR-0045#c1",
+   "span_start": 217,
+   "span_end": 334,
+   "span_match": 1.0
+  },
+  {
+   "text": "Inspected sensor wiring, housing and radiation shield for damage or direct sun exposure.",
+   "chunk_id": "DOC-IR-0045#c1",
+   "span_start": 337,
+   "span_end": 425,
+   "span_match": 1.0
+  },
+  {
+   "text": "Returned the economiser to auto and verified mixed air temperature control for 30 minutes.",
+   "chunk_id": "DOC-IR-0045#c1",
+   "span_start": 428,
+   "span_end": 518,
+   "span_match": 1.0
+  },
+  {
+   "text": "Raised a CM work order and closed the incident with readings attached.",
+   "chunk_id": "DOC-IR-0045#c1",
+   "span_start": 521,
+   "span_end": 591,
+   "span_match": 1.0
+  }
+ ]
+}

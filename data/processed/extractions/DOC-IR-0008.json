@@ -1,0 +1,154 @@
+{
+ "doc_id": "DOC-IR-0008",
+ "type": "incident_report",
+ "sha256": "eb78b7bd43836b70da48bc591b386e079683a44eb7f11091950e971bc298f6c9",
+ "prompt_version": "extract_incident.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Report No.": "IR-0008",
+  "Date/Time": "2025-02-22 19:42",
+  "Location": "Level 3 - South side",
+  "Reported by": "M. Okafor (Terminal Ops)",
+  "Severity": "High",
+  "Equipment": "unit 6"
+ },
+ "header_chunk": "DOC-IR-0008#c0",
+ "chunks": [
+  "DOC-IR-0008#c0",
+  "DOC-IR-0008#c1"
+ ],
+ "title": "AHU-06 OA temperature sensor bias causing cold corridor",
+ "summary": "AHU-06 serving Level 3 South triggered a BMS alarm and cold complaints, with the BMS outside air temperature differing from the weather station, pointing to an OA temperature sensor bias that was recalibrated or replaced under WO-10030.",
+ "asset_mentions": [
+  {
+   "text": "unit 6",
+   "chunk_id": "DOC-IR-0008#c0",
+   "role": "affected",
+   "confidence": 1.0,
+   "from": "header",
+   "span_start": 194,
+   "span_end": 200,
+   "span_match": 1.0
+  },
+  {
+   "text": "AHU-06",
+   "chunk_id": "DOC-IR-0008#c0",
+   "role": "affected",
+   "confidence": 0.97,
+   "span_start": 243,
+   "span_end": 249,
+   "span_match": 1.0
+  },
+  {
+   "text": "the unit",
+   "chunk_id": "DOC-IR-0008#c0",
+   "role": "affected",
+   "confidence": 0.6,
+   "span_start": 339,
+   "span_end": 347,
+   "span_match": 1.0
+  },
+  {
+   "text": "the air handler",
+   "chunk_id": "DOC-IR-0008#c0",
+   "role": "affected",
+   "confidence": 0.6,
+   "span_start": 809,
+   "span_end": 824,
+   "span_match": 1.0
+  }
+ ],
+ "symptoms": [
+  {
+   "symptom_id": "SYM-ZONE-COLD",
+   "text": "got cold complaints from South Corridor 3",
+   "chunk_id": "DOC-IR-0008#c0",
+   "confidence": 0.95,
+   "span_start": 288,
+   "span_end": 329,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-ENERGY",
+   "text": "The meter showed abnormal coil water consumption for the load",
+   "chunk_id": "DOC-IR-0008#c0",
+   "confidence": 0.85,
+   "span_start": 391,
+   "span_end": 452,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-SENSOR",
+   "text": "The BMS outside air temperature was several degrees away from the airport weather station reading at the same time",
+   "chunk_id": "DOC-IR-0008#c0",
+   "confidence": 0.9,
+   "span_start": 574,
+   "span_end": 688,
+   "span_match": 1.0
+  }
+ ],
+ "root_cause": {
+  "status": "implied",
+  "failure_mode_id": "FM-OAT-BIAS",
+  "text": "The BMS outside air temperature was several degrees away from the airport weather station reading at the same time",
+  "chunk_id": "DOC-IR-0008#c0",
+  "confidence": 0.7,
+  "span_start": 574,
+  "span_end": 688,
+  "span_match": 1.0
+ },
+ "wo_references": [
+  {
+   "wo_id": "WO-10030",
+   "text": "WO-10030",
+   "chunk_id": "DOC-IR-0008#c1",
+   "span_start": 619,
+   "span_end": 627,
+   "span_match": 1.0
+  }
+ ],
+ "actions": [
+  {
+   "text": "Acknowledged the BMS alarm and recorded OA temperature, mixed air temperature and damper positions.",
+   "chunk_id": "DOC-IR-0008#c1",
+   "span_start": 19,
+   "span_end": 118,
+   "span_match": 1.0
+  },
+  {
+   "text": "Compared the BMS OA temperature with the site weather station or a calibrated handheld probe.",
+   "chunk_id": "DOC-IR-0008#c1",
+   "span_start": 121,
+   "span_end": 214,
+   "span_match": 1.0
+  },
+  {
+   "text": "Placed the economiser in fixed minimum-OA mode because the difference exceeded 1.5\u00b0C.",
+   "chunk_id": "DOC-IR-0008#c1",
+   "span_start": 217,
+   "span_end": 302,
+   "span_match": 1.0
+  },
+  {
+   "text": "Inspected sensor wiring, housing and radiation shield for damage or direct sun exposure.",
+   "chunk_id": "DOC-IR-0008#c1",
+   "span_start": 305,
+   "span_end": 393,
+   "span_match": 1.0
+  },
+  {
+   "text": "Recalibrated or replaced the sensor and recorded the as-found and as-left readings.",
+   "chunk_id": "DOC-IR-0008#c1",
+   "span_start": 396,
+   "span_end": 479,
+   "span_match": 1.0
+  },
+  {
+   "text": "Raised a CM work order and closed the incident with readings attached.",
+   "chunk_id": "DOC-IR-0008#c1",
+   "span_start": 482,
+   "span_end": 552,
+   "span_match": 1.0
+  }
+ ]
+}

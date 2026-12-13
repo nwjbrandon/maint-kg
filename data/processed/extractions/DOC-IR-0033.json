@@ -1,0 +1,137 @@
+{
+ "doc_id": "DOC-IR-0033",
+ "type": "incident_report",
+ "sha256": "eb8680a2df9c1dc5f2956177656e0f70058c218f0d442ab9a87444add347e08d",
+ "prompt_version": "extract_incident.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Report No.": "IR-0033",
+  "Date/Time": "2025-11-15 19:29",
+  "Location": "Level 2 - West side",
+  "Reported by": "P. Haddad (Facilities Day Shift)",
+  "Severity": "High",
+  "Equipment": "one of the level 2 air handlers"
+ },
+ "header_chunk": "DOC-IR-0033#c0",
+ "chunks": [
+  "DOC-IR-0033#c0",
+  "DOC-IR-0033#c1",
+  "DOC-IR-0033#c2"
+ ],
+ "title": "Cold Lounge Complaints at AHU 4 Level 2 West",
+ "summary": "A BMS alarm for AHU 4 serving Level 2 West led to cold-area complaints in Lounge 2W and a sensor/spot-check mismatch, but no fault was identified, so the unit was reset and monitored.",
+ "asset_mentions": [
+  {
+   "text": "one of the level 2 air handlers",
+   "chunk_id": "DOC-IR-0033#c0",
+   "role": "affected",
+   "confidence": 1.0,
+   "from": "header",
+   "span_start": 201,
+   "span_end": 232,
+   "span_match": 1.0
+  },
+  {
+   "text": "AHU 4",
+   "chunk_id": "DOC-IR-0033#c1",
+   "role": "affected",
+   "confidence": 0.97,
+   "span_start": 44,
+   "span_end": 49,
+   "span_match": 1.0
+  },
+  {
+   "text": "the unit",
+   "chunk_id": "DOC-IR-0033#c1",
+   "role": "affected",
+   "confidence": 0.5,
+   "span_start": 251,
+   "span_end": 259,
+   "span_match": 1.0
+  },
+  {
+   "text": "the AHU",
+   "chunk_id": "DOC-IR-0033#c2",
+   "role": "affected",
+   "confidence": 0.6,
+   "span_start": 82,
+   "span_end": 89,
+   "span_match": 1.0
+  }
+ ],
+ "symptoms": [
+  {
+   "symptom_id": "SYM-ZONE-COLD",
+   "text": "Passengers reported the area felt cold",
+   "chunk_id": "DOC-IR-0033#c1",
+   "confidence": 0.92,
+   "span_start": 93,
+   "span_end": 131,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-SENSOR",
+   "text": "the sensor value did not match the spot check",
+   "chunk_id": "DOC-IR-0033#c1",
+   "confidence": 0.8,
+   "span_start": 264,
+   "span_end": 309,
+   "span_match": 1.0
+  }
+ ],
+ "root_cause": {
+  "status": "unknown",
+  "failure_mode_id": "UNKNOWN",
+  "text": "Unknown at time of report.",
+  "chunk_id": "DOC-IR-0033#c2",
+  "confidence": 0.95,
+  "span_start": 452,
+  "span_end": 478,
+  "span_match": 1.0
+ },
+ "wo_references": [],
+ "actions": [
+  {
+   "text": "Acknowledged the alarm in the BMS within 15 minutes.",
+   "chunk_id": "DOC-IR-0033#c2",
+   "span_start": 19,
+   "span_end": 71,
+   "span_match": 1.0
+  },
+  {
+   "text": "Checked the AHU status, mode and recent trends.",
+   "chunk_id": "DOC-IR-0033#c2",
+   "span_start": 74,
+   "span_end": 121,
+   "span_match": 1.0
+  },
+  {
+   "text": "Walked the served zones and recorded occupant complaints.",
+   "chunk_id": "DOC-IR-0033#c2",
+   "span_start": 124,
+   "span_end": 181,
+   "span_match": 1.0
+  },
+  {
+   "text": "Escalated to the relevant fault procedure only if a component fault was identified; no fault was identified, so no escalation was made.",
+   "chunk_id": "DOC-IR-0033#c2",
+   "span_start": 184,
+   "span_end": 319,
+   "span_match": 1.0
+  },
+  {
+   "text": "Reset the unit and monitored it for 24 hours since no fault was found.",
+   "chunk_id": "DOC-IR-0033#c2",
+   "span_start": 322,
+   "span_end": 392,
+   "span_match": 1.0
+  },
+  {
+   "text": "Recorded findings in the incident report.",
+   "chunk_id": "DOC-IR-0033#c2",
+   "span_start": 395,
+   "span_end": 436,
+   "span_match": 1.0
+  }
+ ]
+}

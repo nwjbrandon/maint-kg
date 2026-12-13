@@ -1,0 +1,78 @@
+{
+ "doc_id": "DOC-SOP-103-v1",
+ "type": "sop",
+ "sha256": "b14994424d359dd31210895a348b31a6788dd0cd427b3f529ab54f35e93b8fc0",
+ "prompt_version": "extract_sop.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Document ID": "SOP-103",
+  "Version": "1",
+  "Effective date": "2024-06-01",
+  "Applicable equipment": "All air handling units at Terminal X (AHU-01 to AHU-06) and their components",
+  "Applies to fault": "Outdoor air damper stuck",
+  "Owner": "Facilities Engineering"
+ },
+ "header_chunk": "DOC-SOP-103-v1#c0",
+ "title": "SOP-103: Response to Outdoor Air Damper Stuck",
+ "steps": [
+  {
+   "n": 1,
+   "text": "Acknowledge the alarm and record damper command and feedback.",
+   "chunk_id": "DOC-SOP-103-v1#c2",
+   "span_start": 19,
+   "span_end": 80
+  },
+  {
+   "n": 2,
+   "text": "Stroke the OA damper 0-100% from the BMS and observe the feedback.",
+   "chunk_id": "DOC-SOP-103-v1#c2",
+   "span_start": 84,
+   "span_end": 150
+  },
+  {
+   "n": 3,
+   "text": "Apply lockout/tagout (SOP-112) on the AHU before accessing the damper.",
+   "chunk_id": "DOC-SOP-103-v1#c2",
+   "span_start": 154,
+   "span_end": 224
+  },
+  {
+   "n": 4,
+   "text": "Inspect actuator, linkage and blades; free and lubricate the linkage where possible.",
+   "chunk_id": "DOC-SOP-103-v1#c2",
+   "span_start": 228,
+   "span_end": 312
+  },
+  {
+   "n": 5,
+   "text": "Replace the actuator if it does not respond to a direct signal.",
+   "chunk_id": "DOC-SOP-103-v1#c2",
+   "span_start": 316,
+   "span_end": 379
+  },
+  {
+   "n": 6,
+   "text": "Verify minimum outdoor airflow and CO2 levels in served zones after repair.",
+   "chunk_id": "DOC-SOP-103-v1#c2",
+   "span_start": 383,
+   "span_end": 458
+  },
+  {
+   "n": 7,
+   "text": "Raise a CM work order and close the incident.",
+   "chunk_id": "DOC-SOP-103-v1#c2",
+   "span_start": 462,
+   "span_end": 507
+  }
+ ],
+ "applies_to": {
+  "failure_mode_id": "FM-OAD-STUCK",
+  "confidence": 0.98,
+  "text": "**Applies to fault:** Outdoor air damper stuck",
+  "chunk_id": "DOC-SOP-103-v1#c0",
+  "span_start": 223,
+  "span_end": 269,
+  "span_match": 1.0
+ },
+ "applicable_equipment": "All air handling units at Terminal X (AHU-01 to AHU-06) and their components"
+}

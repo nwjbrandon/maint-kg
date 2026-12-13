@@ -1,0 +1,150 @@
+{
+ "doc_id": "DOC-IR-0013",
+ "type": "incident_report",
+ "sha256": "429d487f08d8d105f6c8e8878d66db35eb641a20e7e82043b3086f7f43d317dc:pdf2",
+ "prompt_version": "extract_incident.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Report No.": "IR-0013",
+  "Date/Time": "2025-05-12 14:29",
+  "Location": "Food Court 2E, L2 East",
+  "Reported by": "A. Kowalski (Facilities Day Shift)",
+  "Severity": "Medium"
+ },
+ "header_chunk": "DOC-IR-0013#c0",
+ "chunks": [
+  "DOC-IR-0013#c0",
+  "DOC-IR-0013#c1"
+ ],
+ "title": "AHU-3 Cooling Coil Valve Leak Overcooling",
+ "summary": "AHU-3 serving Level 2 East Food Court 2E had low supply air temperature and abnormal coil water use due to a leaking chilled water valve passing roughly 25%, which was isolated and repaired.",
+ "asset_mentions": [
+  {
+   "text": "AHU-3",
+   "chunk_id": "DOC-IR-0013#c0",
+   "role": "affected",
+   "confidence": 0.97,
+   "span_start": 211,
+   "span_end": 216,
+   "span_match": 1.0
+  },
+  {
+   "text": "the unit",
+   "chunk_id": "DOC-IR-0013#c0",
+   "role": "affected",
+   "confidence": 0.6,
+   "span_start": 439,
+   "span_end": 447,
+   "span_match": 1.0
+  },
+  {
+   "text": "CHW valve",
+   "chunk_id": "DOC-IR-0013#c1",
+   "role": "affected",
+   "confidence": 0.7,
+   "span_start": 139,
+   "span_end": 148,
+   "span_match": 1.0
+  },
+  {
+   "text": "leaking chilled water valve on the cooling coil",
+   "chunk_id": "DOC-IR-0013#c1",
+   "role": "affected",
+   "confidence": 0.8,
+   "span_start": 595,
+   "span_end": 642,
+   "span_match": 1.0
+  }
+ ],
+ "symptoms": [
+  {
+   "symptom_id": "SYM-SAT-LOW",
+   "text": "Supply air temp stayed\nbelow setpoint even with cooling commanded off",
+   "chunk_id": "DOC-IR-0013#c0",
+   "confidence": 0.9,
+   "span_start": 254,
+   "span_end": 323,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-ZONE-COLD",
+   "text": "Passengers reported the area felt cold",
+   "chunk_id": "DOC-IR-0013#c0",
+   "confidence": 0.92,
+   "span_start": 325,
+   "span_end": 363,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-ENERGY",
+   "text": "The meter showed abnormal coil water consumption",
+   "chunk_id": "DOC-IR-0013#c0",
+   "confidence": 0.88,
+   "span_start": 472,
+   "span_end": 520,
+   "span_match": 1.0
+  }
+ ],
+ "root_cause": {
+  "status": "stated",
+  "failure_mode_id": "FM-CCV-LEAK",
+  "text": "Cause was a leaking chilled water valve on the cooling coil, passing roughly 25%.",
+  "chunk_id": "DOC-IR-0013#c1",
+  "confidence": 0.97,
+  "span_start": 583,
+  "span_end": 664,
+  "span_match": 1.0
+ },
+ "wo_references": [],
+ "actions": [
+  {
+   "text": "Acknowledged the alarm and recorded valve command, feedback and coil entering/leaving air temperatures.",
+   "chunk_id": "DOC-IR-0013#c1",
+   "span_start": 19,
+   "span_end": 122,
+   "span_match": 1.0
+  },
+  {
+   "text": "Commanded the CHW valve to 0% and measured the air temperature drop across the coil.",
+   "chunk_id": "DOC-IR-0013#c1",
+   "span_start": 125,
+   "span_end": 209,
+   "span_match": 1.0
+  },
+  {
+   "text": "Isolated the coil using the manual isolation valves after the drop exceeded 3\u00b0F with the valve closed.",
+   "chunk_id": "DOC-IR-0013#c1",
+   "span_start": 212,
+   "span_end": 314,
+   "span_match": 1.0
+  },
+  {
+   "text": "Applied lockout/tagout and drained the coil section as required.",
+   "chunk_id": "DOC-IR-0013#c1",
+   "span_start": 317,
+   "span_end": 381,
+   "span_match": 1.0
+  },
+  {
+   "text": "Inspected and rebuilt the valve seat or replaced the valve body.",
+   "chunk_id": "DOC-IR-0013#c1",
+   "span_start": 384,
+   "span_end": 448,
+   "span_match": 1.0
+  },
+  {
+   "text": "Restored the coil and confirmed no temperature drop at 0% command.",
+   "chunk_id": "DOC-IR-0013#c1",
+   "span_start": 451,
+   "span_end": 517,
+   "span_match": 1.0
+  },
+  {
+   "text": "Raised a CM work order and closed the incident.",
+   "chunk_id": "DOC-IR-0013#c1",
+   "span_start": 520,
+   "span_end": 567,
+   "span_match": 1.0
+  }
+ ]
+}

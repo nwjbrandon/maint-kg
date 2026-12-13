@@ -1,0 +1,116 @@
+{
+ "doc_id": "DOC-IR-0004",
+ "type": "incident_report",
+ "sha256": "5bb140cf5697eaaf83d66670512d759f8034c9ff6cde96351ff46519318aacca:pdf2",
+ "prompt_version": "extract_incident.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Report No.": "IR-0004",
+  "Date/Time": "2025-02-04 11:24",
+  "Location": "L1 South",
+  "Reported by": "T. Ng (Terminal Ops)",
+  "Severity": "Medium"
+ },
+ "header_chunk": "DOC-IR-0004#c0",
+ "chunks": [
+  "DOC-IR-0004#c0",
+  "DOC-IR-0004#c1"
+ ],
+ "title": "Level 1 South zones warm, cause undetermined",
+ "summary": "Zone temperatures in Level 1 South rose to 78-79\u00b0F with a jump in chilled/hot water use, and the serving AHU was reset and monitored with no cause found.",
+ "asset_mentions": [
+  {
+   "text": "AHU on level 1 that serves the West side",
+   "chunk_id": "DOC-IR-0004#c0",
+   "role": "affected",
+   "confidence": 0.8,
+   "span_start": 343,
+   "span_end": 383,
+   "span_match": 1.0
+  },
+  {
+   "text": "the unit",
+   "chunk_id": "DOC-IR-0004#c1",
+   "role": "affected",
+   "confidence": 0.3,
+   "span_start": 274,
+   "span_end": 282,
+   "span_match": 1.0
+  }
+ ],
+ "symptoms": [
+  {
+   "symptom_id": "SYM-ZONE-HOT",
+   "text": "zone temps in Level 1 South crept up to 78-79\u00b0F",
+   "chunk_id": "DOC-IR-0004#c0",
+   "confidence": 0.95,
+   "span_start": 182,
+   "span_end": 229,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-ENERGY",
+   "text": "Chilled/hot water use\njumped on the energy dashboard",
+   "chunk_id": "DOC-IR-0004#c0",
+   "confidence": 0.85,
+   "span_start": 231,
+   "span_end": 283,
+   "span_match": 1.0
+  }
+ ],
+ "root_cause": {
+  "status": "unknown",
+  "failure_mode_id": "UNKNOWN",
+  "text": "Under investigation. Nothing obvious found on site.",
+  "chunk_id": "DOC-IR-0004#c1",
+  "confidence": 0.9,
+  "span_start": 395,
+  "span_end": 446,
+  "span_match": 1.0
+ },
+ "wo_references": [],
+ "actions": [
+  {
+   "text": "Acknowledged the alarm in the BMS within 15 minutes.",
+   "chunk_id": "DOC-IR-0004#c1",
+   "span_start": 19,
+   "span_end": 71,
+   "span_match": 1.0
+  },
+  {
+   "text": "Checked the AHU status, mode and recent trends.",
+   "chunk_id": "DOC-IR-0004#c1",
+   "span_start": 74,
+   "span_end": 121,
+   "span_match": 1.0
+  },
+  {
+   "text": "Walked the served zones and recorded occupant complaints.",
+   "chunk_id": "DOC-IR-0004#c1",
+   "span_start": 124,
+   "span_end": 181,
+   "span_match": 1.0
+  },
+  {
+   "text": "Escalated to the relevant fault procedure after a component fault was identified.",
+   "chunk_id": "DOC-IR-0004#c1",
+   "span_start": 184,
+   "span_end": 265,
+   "span_match": 1.0
+  },
+  {
+   "text": "Reset the unit and monitored for 24 hours since no fault was found.",
+   "chunk_id": "DOC-IR-0004#c1",
+   "span_start": 268,
+   "span_end": 335,
+   "span_match": 1.0
+  },
+  {
+   "text": "Recorded findings in the incident report.",
+   "chunk_id": "DOC-IR-0004#c1",
+   "span_start": 338,
+   "span_end": 379,
+   "span_match": 1.0
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "doc_id": "DOC-IR-0044",
+ "type": "incident_report",
+ "sha256": "a23e1716adf81654f0b8902553e3b48b84d2204e427aeac9f3a0bd4911d8a8a9",
+ "prompt_version": "extract_incident.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Report No.": "IR-0044",
+  "Date/Time": "2026-05-09 17:28",
+  "Location": "L1 East",
+  "Reported by": "D. Novak (Facilities Day Shift)",
+  "Severity": "Medium"
+ },
+ "header_chunk": "DOC-IR-0044#c0",
+ "chunks": [
+  "DOC-IR-0044#c0",
+  "DOC-IR-0044#c1"
+ ],
+ "title": "AHU 1 Cold Supply Air from Leaking CHW Valve",
+ "summary": "AHU 1 serving Level 1 East delivered supply air below setpoint and caused cold complaints in East Concourse 1 because the chilled water valve was passing about 10% when commanded shut.",
+ "asset_mentions": [
+  {
+   "text": "AHU 1",
+   "chunk_id": "DOC-IR-0044#c0",
+   "role": "affected",
+   "confidence": 0.97,
+   "span_start": 214,
+   "span_end": 219,
+   "span_match": 1.0
+  },
+  {
+   "text": "the unit",
+   "chunk_id": "DOC-IR-0044#c0",
+   "role": "affected",
+   "confidence": 0.5,
+   "span_start": 541,
+   "span_end": 549,
+   "span_match": 1.0
+  },
+  {
+   "text": "CHW valve",
+   "chunk_id": "DOC-IR-0044#c1",
+   "role": "affected",
+   "confidence": 0.6,
+   "span_start": 139,
+   "span_end": 148,
+   "span_match": 1.0
+  },
+  {
+   "text": "The chilled water valve",
+   "chunk_id": "DOC-IR-0044#c1",
+   "role": "affected",
+   "confidence": 0.7,
+   "span_start": 584,
+   "span_end": 607,
+   "span_match": 1.0
+  }
+ ],
+ "symptoms": [
+  {
+   "symptom_id": "SYM-SAT-LOW",
+   "text": "Supply air temp stayed below setpoint even with cooling commanded off",
+   "chunk_id": "DOC-IR-0044#c0",
+   "confidence": 0.95,
+   "span_start": 242,
+   "span_end": 311,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-ZONE-COLD",
+   "text": "we started getting cold complaints from East Concourse 1",
+   "chunk_id": "DOC-IR-0044#c0",
+   "confidence": 0.93,
+   "span_start": 419,
+   "span_end": 475,
+   "span_match": 1.0
+  }
+ ],
+ "root_cause": {
+  "status": "stated",
+  "failure_mode_id": "FM-CCV-LEAK",
+  "text": "The chilled water valve was passing (about 10% leak-by) when commanded shut.",
+  "chunk_id": "DOC-IR-0044#c1",
+  "confidence": 0.96,
+  "span_start": 584,
+  "span_end": 660,
+  "span_match": 1.0
+ },
+ "wo_references": [],
+ "actions": [
+  {
+   "text": "Acknowledged the alarm and recorded valve command, feedback and coil entering/leaving air temperatures.",
+   "chunk_id": "DOC-IR-0044#c1",
+   "span_start": 19,
+   "span_end": 122,
+   "span_match": 1.0
+  },
+  {
+   "text": "Commanded the CHW valve to 0% and measured the air temperature drop across the coil.",
+   "chunk_id": "DOC-IR-0044#c1",
+   "span_start": 125,
+   "span_end": 209,
+   "span_match": 1.0
+  },
+  {
+   "text": "Isolated the coil using the manual isolation valves, since the drop exceeded 3\u00b0F with the valve closed.",
+   "chunk_id": "DOC-IR-0044#c1",
+   "span_start": 212,
+   "span_end": 315,
+   "span_match": 1.0
+  },
+  {
+   "text": "Applied lockout/tagout and drained the coil section as required.",
+   "chunk_id": "DOC-IR-0044#c1",
+   "span_start": 318,
+   "span_end": 382,
+   "span_match": 1.0
+  },
+  {
+   "text": "Inspected and rebuilt the valve seat or replaced the valve body.",
+   "chunk_id": "DOC-IR-0044#c1",
+   "span_start": 385,
+   "span_end": 449,
+   "span_match": 1.0
+  },
+  {
+   "text": "Restored the coil and confirmed no temperature drop at 0% command.",
+   "chunk_id": "DOC-IR-0044#c1",
+   "span_start": 452,
+   "span_end": 518,
+   "span_match": 1.0
+  },
+  {
+   "text": "Raised a CM work order and closed the incident.",
+   "chunk_id": "DOC-IR-0044#c1",
+   "span_start": 521,
+   "span_end": 568,
+   "span_match": 1.0
+  }
+ ]
+}

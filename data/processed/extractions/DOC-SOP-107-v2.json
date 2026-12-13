@@ -1,0 +1,72 @@
+{
+ "doc_id": "DOC-SOP-107-v2",
+ "type": "sop",
+ "sha256": "6d815994f63bf0f82127c20d31e83409d4eeaf78bf36ccda45d849043baf09df",
+ "prompt_version": "extract_sop.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Document ID": "SOP-107",
+  "Version": "2",
+  "Effective date": "2026-04-01",
+  "Supersedes": "SOP-107 version 1",
+  "Applicable equipment": "All air handling units at Terminal X (AHU-01 to AHU-06) and their components",
+  "Applies to fault": "Heating coil valve stuck",
+  "Owner": "Facilities Engineering"
+ },
+ "header_chunk": "DOC-SOP-107-v2#c0",
+ "title": "SOP-107: Response to Heating Coil Valve Stuck",
+ "steps": [
+  {
+   "n": 1,
+   "text": "Acknowledge the alarm and record heating valve command and feedback.",
+   "chunk_id": "DOC-SOP-107-v2#c2",
+   "span_start": 19,
+   "span_end": 87
+  },
+  {
+   "n": 2,
+   "text": "Stroke the HW valve from the BMS and observe the feedback.",
+   "chunk_id": "DOC-SOP-107-v2#c2",
+   "span_start": 91,
+   "span_end": 149
+  },
+  {
+   "n": 3,
+   "text": "Apply lockout/tagout (SOP-112) before working on the actuator.",
+   "chunk_id": "DOC-SOP-107-v2#c2",
+   "span_start": 153,
+   "span_end": 215
+  },
+  {
+   "n": 4,
+   "text": "Free and exercise the valve; replace the actuator if it does not drive.",
+   "chunk_id": "DOC-SOP-107-v2#c2",
+   "span_start": 219,
+   "span_end": 290
+  },
+  {
+   "n": 5,
+   "text": "Confirm zone temperatures return to the occupied band (70-75\u00b0F) for two hours, and check the boiler supply temperature.",
+   "chunk_id": "DOC-SOP-107-v2#c2",
+   "span_start": 294,
+   "span_end": 413
+  },
+  {
+   "n": 6,
+   "text": "Raise a CM work order and close the incident.",
+   "chunk_id": "DOC-SOP-107-v2#c2",
+   "span_start": 417,
+   "span_end": 462
+  }
+ ],
+ "applies_to": {
+  "failure_mode_id": "FM-HCV-STUCK",
+  "confidence": 0.98,
+  "text": "**Applies to fault:** Heating coil valve stuck",
+  "chunk_id": "DOC-SOP-107-v2#c0",
+  "span_start": 257,
+  "span_end": 303,
+  "span_match": 1.0
+ },
+ "applicable_equipment": "All air handling units at Terminal X (AHU-01 to AHU-06) and their components"
+}

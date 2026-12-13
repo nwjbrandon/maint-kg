@@ -1,0 +1,127 @@
+{
+ "doc_id": "DOC-IR-0026",
+ "type": "incident_report",
+ "sha256": "ccc2df7860c5589c59bc8317bdaa33f7ce3a33959d0869fcdd635b1299b3eba9",
+ "prompt_version": "extract_incident.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Report No.": "IR-0026",
+  "Date/Time": "2025-09-03 08:32",
+  "Location": "Gate 2N-1, L2 North",
+  "Reported by": "P. Haddad (Terminal Ops)",
+  "Severity": "Medium",
+  "Equipment": "AHU3"
+ },
+ "header_chunk": "DOC-IR-0026#c0",
+ "chunks": [
+  "DOC-IR-0026#c0",
+  "DOC-IR-0026#c1"
+ ],
+ "title": "AHU 3 High Supply Air Temperature Alarm",
+ "summary": "A BMS alarm on A.H.U. 3 serving Level 2 North showed high supply air temperature and increased chilled/hot water use, with no cause found and the unit reset and monitored.",
+ "asset_mentions": [
+  {
+   "text": "AHU3",
+   "chunk_id": "DOC-IR-0026#c0",
+   "role": "affected",
+   "confidence": 1.0,
+   "from": "header",
+   "span_start": 195,
+   "span_end": 199,
+   "span_match": 1.0
+  },
+  {
+   "text": "A.H.U. 3",
+   "chunk_id": "DOC-IR-0026#c0",
+   "role": "affected",
+   "confidence": 0.95,
+   "span_start": 253,
+   "span_end": 261,
+   "span_match": 1.0
+  }
+ ],
+ "symptoms": [
+  {
+   "symptom_id": "SYM-SAT-HIGH",
+   "text": "supply air temp was running high (~62\u00b0F against a 55\u00b0F setpoint)",
+   "chunk_id": "DOC-IR-0026#c0",
+   "confidence": 0.95,
+   "span_start": 326,
+   "span_end": 390,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-ENERGY",
+   "text": "Chilled/hot water use jumped on the energy dashboard",
+   "chunk_id": "DOC-IR-0026#c0",
+   "confidence": 0.85,
+   "span_start": 392,
+   "span_end": 444,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-ZONE-HOT",
+   "text": "Some said it felt warm near the gate area",
+   "chunk_id": "DOC-IR-0026#c0",
+   "confidence": 0.7,
+   "span_start": 589,
+   "span_end": 630,
+   "span_match": 1.0
+  }
+ ],
+ "root_cause": {
+  "status": "unknown",
+  "failure_mode_id": "UNKNOWN",
+  "text": "Unknown at time of report.",
+  "chunk_id": "DOC-IR-0026#c1",
+  "confidence": 0.9,
+  "span_start": 392,
+  "span_end": 418,
+  "span_match": 1.0
+ },
+ "wo_references": [],
+ "actions": [
+  {
+   "text": "Acknowledged the alarm in the BMS within 15 minutes.",
+   "chunk_id": "DOC-IR-0026#c1",
+   "span_start": 19,
+   "span_end": 71,
+   "span_match": 1.0
+  },
+  {
+   "text": "Checked the AHU status, mode and recent trends.",
+   "chunk_id": "DOC-IR-0026#c1",
+   "span_start": 74,
+   "span_end": 121,
+   "span_match": 1.0
+  },
+  {
+   "text": "Walked the served zones and recorded occupant complaints.",
+   "chunk_id": "DOC-IR-0026#c1",
+   "span_start": 124,
+   "span_end": 181,
+   "span_match": 1.0
+  },
+  {
+   "text": "Escalated to the relevant fault procedure if a component fault was identified.",
+   "chunk_id": "DOC-IR-0026#c1",
+   "span_start": 184,
+   "span_end": 262,
+   "span_match": 1.0
+  },
+  {
+   "text": "Reset the unit and monitored for 24 hours since no fault was found.",
+   "chunk_id": "DOC-IR-0026#c1",
+   "span_start": 265,
+   "span_end": 332,
+   "span_match": 1.0
+  },
+  {
+   "text": "Recorded findings in the incident report.",
+   "chunk_id": "DOC-IR-0026#c1",
+   "span_start": 335,
+   "span_end": 376,
+   "span_match": 1.0
+  }
+ ]
+}

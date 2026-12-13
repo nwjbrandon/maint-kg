@@ -1,0 +1,168 @@
+{
+ "doc_id": "DOC-IR-0021",
+ "type": "incident_report",
+ "sha256": "392aceae04e5782dd668be48feefdda4f8f75661c65cd56c01cf808247d52c2b:pdf2",
+ "prompt_version": "extract_incident.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Report No.": "IR-0021",
+  "Date/Time": "2025-07-03 08:28",
+  "Location": "Level 2 North",
+  "Reported by": "M. Okafor (Facilities Day Shift)",
+  "Severity": "High"
+ },
+ "header_chunk": "DOC-IR-0021#c0",
+ "chunks": [
+  "DOC-IR-0021#c0",
+  "DOC-IR-0021#c1"
+ ],
+ "title": "Cooling coil valve leaking at L2 north AHU",
+ "summary": "The L2 north AHU delivered overly cold supply air with simultaneous heating and cooling because the CHW valve read 0% yet the coil still removed heat from the airstream.",
+ "asset_mentions": [
+  {
+   "text": "L2 north AHU",
+   "chunk_id": "DOC-IR-0021#c0",
+   "role": "affected",
+   "confidence": 0.95,
+   "span_start": 202,
+   "span_end": 214,
+   "span_match": 1.0
+  },
+  {
+   "text": "CHW valve",
+   "chunk_id": "DOC-IR-0021#c0",
+   "role": "affected",
+   "confidence": 0.7,
+   "span_start": 435,
+   "span_end": 444,
+   "span_match": 1.0
+  },
+  {
+   "text": "cooling coil",
+   "chunk_id": "DOC-IR-0021#c0",
+   "role": "affected",
+   "confidence": 0.6,
+   "span_start": 489,
+   "span_end": 501,
+   "span_match": 1.0
+  },
+  {
+   "text": "the coil",
+   "chunk_id": "DOC-IR-0021#c1",
+   "role": "affected",
+   "confidence": 0.4,
+   "span_start": 200,
+   "span_end": 208,
+   "span_match": 1.0
+  },
+  {
+   "text": "CHW valve",
+   "chunk_id": "DOC-IR-0021#c1",
+   "role": "affected",
+   "confidence": 0.7,
+   "span_start": 139,
+   "span_end": 148,
+   "span_match": 1.0
+  }
+ ],
+ "symptoms": [
+  {
+   "symptom_id": "SYM-SAT-LOW",
+   "text": "SAT pulled down\nto about 50\u00b0F",
+   "chunk_id": "DOC-IR-0021#c0",
+   "confidence": 0.9,
+   "span_start": 253,
+   "span_end": 282,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-ZONE-COLD",
+   "text": "zone temps dropped to around 66\u00b0F",
+   "chunk_id": "DOC-IR-0021#c0",
+   "confidence": 0.9,
+   "span_start": 287,
+   "span_end": 320,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-SIMUL",
+   "text": "Heating and cooling were both active at the\nsame time",
+   "chunk_id": "DOC-IR-0021#c0",
+   "confidence": 0.9,
+   "span_start": 322,
+   "span_end": 375,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-ZONE-COLD",
+   "text": "Gate area was noticeably cool.",
+   "chunk_id": "DOC-IR-0021#c0",
+   "confidence": 0.7,
+   "span_start": 631,
+   "span_end": 661,
+   "span_match": 1.0
+  }
+ ],
+ "root_cause": {
+  "status": "implied",
+  "failure_mode_id": "FM-CCV-LEAK",
+  "text": "CHW valve feedback showed\n0%, yet the air leaving the cooling coil was still about 10\u00b0F colder than the mixed air.",
+  "chunk_id": "DOC-IR-0021#c0",
+  "confidence": 0.8,
+  "span_start": 435,
+  "span_end": 549,
+  "span_match": 1.0
+ },
+ "wo_references": [],
+ "actions": [
+  {
+   "text": "Acknowledged the alarm and recorded valve command, feedback and coil entering/leaving air temperatures.",
+   "chunk_id": "DOC-IR-0021#c1",
+   "span_start": 19,
+   "span_end": 122,
+   "span_match": 1.0
+  },
+  {
+   "text": "Commanded the CHW valve to 0% and measured the air temperature drop across the coil.",
+   "chunk_id": "DOC-IR-0021#c1",
+   "span_start": 125,
+   "span_end": 209,
+   "span_match": 1.0
+  },
+  {
+   "text": "Isolated the coil using the manual isolation valves after the drop exceeded 3\u00b0F with the valve closed.",
+   "chunk_id": "DOC-IR-0021#c1",
+   "span_start": 212,
+   "span_end": 314,
+   "span_match": 1.0
+  },
+  {
+   "text": "Applied lockout/tagout and drained the coil section as required.",
+   "chunk_id": "DOC-IR-0021#c1",
+   "span_start": 317,
+   "span_end": 381,
+   "span_match": 1.0
+  },
+  {
+   "text": "Inspected and rebuilt the valve seat or replaced the valve body.",
+   "chunk_id": "DOC-IR-0021#c1",
+   "span_start": 384,
+   "span_end": 448,
+   "span_match": 1.0
+  },
+  {
+   "text": "Restored the coil and confirmed no temperature drop at 0% command.",
+   "chunk_id": "DOC-IR-0021#c1",
+   "span_start": 451,
+   "span_end": 517,
+   "span_match": 1.0
+  },
+  {
+   "text": "Raised a CM work order and closed the incident.",
+   "chunk_id": "DOC-IR-0021#c1",
+   "span_start": 520,
+   "span_end": 567,
+   "span_match": 1.0
+  }
+ ]
+}

@@ -1,0 +1,173 @@
+{
+ "doc_id": "DOC-IR-0038",
+ "type": "incident_report",
+ "sha256": "06a394e845fc54fae2c4262c8f8dd33be3245570b3f56b04cbdee3ac14cd72c7:pdf2",
+ "prompt_version": "extract_incident.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Report No.": "IR-0038",
+  "Date/Time": "2026-02-12 12:45",
+  "Location": "Level 2 South",
+  "Reported by": "R. Mendes (Facilities Night Shift)",
+  "Severity": "High",
+  "Equipment": "the AHU on level 2 that serves the South side"
+ },
+ "header_chunk": "DOC-IR-0038#c0",
+ "chunks": [
+  "DOC-IR-0038#c0",
+  "DOC-IR-0038#c1",
+  "DOC-IR-0038#c2"
+ ],
+ "title": "AHU-4 Heating Coil Valve Stuck Open",
+ "summary": "AHU-4 serving Level 2 South showed high supply air temperature, simultaneous heating and cooling and abnormal coil water use because its heating coil valve was stuck about 50% open, and the valve was freed and the actuator checked under a corrective work order.",
+ "asset_mentions": [
+  {
+   "text": "the AHU on level 2 that serves the South side",
+   "chunk_id": "DOC-IR-0038#c0",
+   "role": "affected",
+   "confidence": 1.0,
+   "from": "header",
+   "span_start": 172,
+   "span_end": 217,
+   "span_match": 1.0
+  },
+  {
+   "text": "AHU-4",
+   "chunk_id": "DOC-IR-0038#c1",
+   "role": "affected",
+   "confidence": 0.97,
+   "span_start": 41,
+   "span_end": 46,
+   "span_match": 1.0
+  },
+  {
+   "text": "the unit",
+   "chunk_id": "DOC-IR-0038#c1",
+   "role": "affected",
+   "confidence": 0.5,
+   "span_start": 222,
+   "span_end": 230,
+   "span_match": 1.0
+  },
+  {
+   "text": "HW valve",
+   "chunk_id": "DOC-IR-0038#c2",
+   "role": "affected",
+   "confidence": 0.6,
+   "span_start": 105,
+   "span_end": 113,
+   "span_match": 1.0
+  },
+  {
+   "text": "heating coil valve",
+   "chunk_id": "DOC-IR-0038#c2",
+   "role": "affected",
+   "confidence": 0.8,
+   "span_start": 422,
+   "span_end": 440,
+   "span_match": 1.0
+  }
+ ],
+ "symptoms": [
+  {
+   "symptom_id": "SYM-ZONE-HOT",
+   "text": "Retail 2S-A was also reporting the\nspace running warm",
+   "chunk_id": "DOC-IR-0038#c1",
+   "confidence": 0.9,
+   "span_start": 70,
+   "span_end": 123,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-SAT-HIGH",
+   "text": "SAT sat well above setpoint",
+   "chunk_id": "DOC-IR-0038#c1",
+   "confidence": 0.9,
+   "span_start": 137,
+   "span_end": 164,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-SIMUL",
+   "text": "the BMS flagged simultaneous\nheating and cooling",
+   "chunk_id": "DOC-IR-0038#c1",
+   "confidence": 0.95,
+   "span_start": 169,
+   "span_end": 217,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-ENERGY",
+   "text": "abnormal coil water\nconsumption",
+   "chunk_id": "DOC-IR-0038#c1",
+   "confidence": 0.9,
+   "span_start": 269,
+   "span_end": 300,
+   "span_match": 1.0
+  }
+ ],
+ "root_cause": {
+  "status": "stated",
+  "failure_mode_id": "FM-HCV-STUCK",
+  "text": "The heating coil valve was stuck at about 50% open.",
+  "chunk_id": "DOC-IR-0038#c2",
+  "confidence": 0.95,
+  "span_start": 418,
+  "span_end": 469,
+  "span_match": 1.0
+ },
+ "wo_references": [
+  {
+   "wo_id": "WO-10165",
+   "text": "WO-10165",
+   "chunk_id": "DOC-IR-0038#c2",
+   "span_start": 506,
+   "span_end": 514,
+   "span_match": 1.0
+  }
+ ],
+ "actions": [
+  {
+   "text": "Acknowledged the alarm and recorded heating valve command and feedback.",
+   "chunk_id": "DOC-IR-0038#c2",
+   "span_start": 19,
+   "span_end": 90,
+   "span_match": 1.0
+  },
+  {
+   "text": "Stroked the HW valve from the BMS and observed the feedback.",
+   "chunk_id": "DOC-IR-0038#c2",
+   "span_start": 93,
+   "span_end": 153,
+   "span_match": 1.0
+  },
+  {
+   "text": "Applied lockout/tagout before working on the actuator.",
+   "chunk_id": "DOC-IR-0038#c2",
+   "span_start": 156,
+   "span_end": 210,
+   "span_match": 1.0
+  },
+  {
+   "text": "Freed and exercised the valve and replaced the actuator if it failed to drive.",
+   "chunk_id": "DOC-IR-0038#c2",
+   "span_start": 213,
+   "span_end": 291,
+   "span_match": 1.0
+  },
+  {
+   "text": "Confirmed zone temperatures returned to the occupied band.",
+   "chunk_id": "DOC-IR-0038#c2",
+   "span_start": 294,
+   "span_end": 352,
+   "span_match": 1.0
+  },
+  {
+   "text": "Raised a CM work order and closed the incident.",
+   "chunk_id": "DOC-IR-0038#c2",
+   "span_start": 355,
+   "span_end": 402,
+   "span_match": 1.0
+  }
+ ]
+}

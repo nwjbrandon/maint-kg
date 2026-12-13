@@ -1,0 +1,78 @@
+{
+ "doc_id": "DOC-SOP-105-v1",
+ "type": "sop",
+ "sha256": "ff43324f5e1e201eaa6a02424db11ade1498367ab257a0d73a968dc4d178085d",
+ "prompt_version": "extract_sop.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Document ID": "SOP-105",
+  "Version": "1",
+  "Effective date": "2024-06-01",
+  "Applicable equipment": "All air handling units at Terminal X (AHU-01 to AHU-06) and their components",
+  "Applies to fault": "Cooling coil valve stuck",
+  "Owner": "Facilities Engineering"
+ },
+ "header_chunk": "DOC-SOP-105-v1#c0",
+ "title": "SOP-105: Response to Cooling Coil Valve Stuck",
+ "steps": [
+  {
+   "n": 1,
+   "text": "Acknowledge the alarm and record valve command and feedback.",
+   "chunk_id": "DOC-SOP-105-v1#c2",
+   "span_start": 19,
+   "span_end": 79
+  },
+  {
+   "n": 2,
+   "text": "Stroke the CHW valve 0-100% from the BMS and observe the feedback and coil leaving air temperature.",
+   "chunk_id": "DOC-SOP-105-v1#c2",
+   "span_start": 83,
+   "span_end": 182
+  },
+  {
+   "n": 3,
+   "text": "Apply lockout/tagout (SOP-112) before working on the actuator.",
+   "chunk_id": "DOC-SOP-105-v1#c2",
+   "span_start": 186,
+   "span_end": 248
+  },
+  {
+   "n": 4,
+   "text": "Inspect the actuator and stem; free and exercise the valve manually.",
+   "chunk_id": "DOC-SOP-105-v1#c2",
+   "span_start": 252,
+   "span_end": 320
+  },
+  {
+   "n": 5,
+   "text": "Replace the actuator if it fails to drive the valve.",
+   "chunk_id": "DOC-SOP-105-v1#c2",
+   "span_start": 324,
+   "span_end": 376
+  },
+  {
+   "n": 6,
+   "text": "Confirm the supply air temperature returns to setpoint in auto.",
+   "chunk_id": "DOC-SOP-105-v1#c2",
+   "span_start": 380,
+   "span_end": 443
+  },
+  {
+   "n": 7,
+   "text": "Raise a CM work order and close the incident.",
+   "chunk_id": "DOC-SOP-105-v1#c2",
+   "span_start": 447,
+   "span_end": 492
+  }
+ ],
+ "applies_to": {
+  "failure_mode_id": "FM-CCV-STUCK",
+  "confidence": 0.98,
+  "text": "**Applies to fault:** Cooling coil valve stuck",
+  "chunk_id": "DOC-SOP-105-v1#c0",
+  "span_start": 223,
+  "span_end": 269,
+  "span_match": 1.0
+ },
+ "applicable_equipment": "All air handling units at Terminal X (AHU-01 to AHU-06) and their components"
+}

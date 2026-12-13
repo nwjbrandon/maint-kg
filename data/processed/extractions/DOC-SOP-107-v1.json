@@ -1,0 +1,71 @@
+{
+ "doc_id": "DOC-SOP-107-v1",
+ "type": "sop",
+ "sha256": "5249a76e68f48f015f54ff68db3737aa8e0712bfc11d29be7f2c370259e08765",
+ "prompt_version": "extract_sop.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Document ID": "SOP-107",
+  "Version": "1",
+  "Effective date": "2024-06-01",
+  "Applicable equipment": "All air handling units at Terminal X (AHU-01 to AHU-06) and their components",
+  "Applies to fault": "Heating coil valve stuck",
+  "Owner": "Facilities Engineering"
+ },
+ "header_chunk": "DOC-SOP-107-v1#c0",
+ "title": "SOP-107: Response to Heating Coil Valve Stuck",
+ "steps": [
+  {
+   "n": 1,
+   "text": "Acknowledge the alarm and record heating valve command and feedback.",
+   "chunk_id": "DOC-SOP-107-v1#c2",
+   "span_start": 19,
+   "span_end": 87
+  },
+  {
+   "n": 2,
+   "text": "Stroke the HW valve from the BMS and observe the feedback.",
+   "chunk_id": "DOC-SOP-107-v1#c2",
+   "span_start": 91,
+   "span_end": 149
+  },
+  {
+   "n": 3,
+   "text": "Apply lockout/tagout (SOP-112) before working on the actuator.",
+   "chunk_id": "DOC-SOP-107-v1#c2",
+   "span_start": 153,
+   "span_end": 215
+  },
+  {
+   "n": 4,
+   "text": "Free and exercise the valve; replace the actuator if it does not drive.",
+   "chunk_id": "DOC-SOP-107-v1#c2",
+   "span_start": 219,
+   "span_end": 290
+  },
+  {
+   "n": 5,
+   "text": "Confirm zone temperatures return to the occupied band.",
+   "chunk_id": "DOC-SOP-107-v1#c2",
+   "span_start": 294,
+   "span_end": 348
+  },
+  {
+   "n": 6,
+   "text": "Raise a CM work order and close the incident.",
+   "chunk_id": "DOC-SOP-107-v1#c2",
+   "span_start": 352,
+   "span_end": 397
+  }
+ ],
+ "applies_to": {
+  "failure_mode_id": "FM-HCV-STUCK",
+  "confidence": 0.98,
+  "text": "**Applies to fault:** Heating coil valve stuck",
+  "chunk_id": "DOC-SOP-107-v1#c0",
+  "span_start": 223,
+  "span_end": 269,
+  "span_match": 1.0
+ },
+ "applicable_equipment": "All air handling units at Terminal X (AHU-01 to AHU-06) and their components"
+}

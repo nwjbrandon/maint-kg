@@ -1,0 +1,64 @@
+{
+ "doc_id": "DOC-SOP-112-v1",
+ "type": "sop",
+ "sha256": "58dd71c0a10910a5198d79fc7701a52119cf2823cf49af994de44cde9c58dd6f",
+ "prompt_version": "extract_sop.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Document ID": "SOP-112",
+  "Version": "1",
+  "Effective date": "2024-06-01",
+  "Applicable equipment": "All air handling units at Terminal X (AHU-01 to AHU-06) and their components",
+  "Applies to fault": "General AHU operation (no specific fault)",
+  "Owner": "Facilities Engineering"
+ },
+ "header_chunk": "DOC-SOP-112-v1#c0",
+ "title": "SOP-112: Lockout/Tagout for AHU Maintenance",
+ "steps": [
+  {
+   "n": 1,
+   "text": "Notify terminal operations of the planned shutdown.",
+   "chunk_id": "DOC-SOP-112-v1#c2",
+   "span_start": 19,
+   "span_end": 70
+  },
+  {
+   "n": 2,
+   "text": "Stop the AHU from the BMS and switch to hand-off.",
+   "chunk_id": "DOC-SOP-112-v1#c2",
+   "span_start": 74,
+   "span_end": 123
+  },
+  {
+   "n": 3,
+   "text": "Isolate and lock the local isolator; attach a personal tag.",
+   "chunk_id": "DOC-SOP-112-v1#c2",
+   "span_start": 127,
+   "span_end": 186
+  },
+  {
+   "n": 4,
+   "text": "Verify zero energy: fans stopped, no voltage.",
+   "chunk_id": "DOC-SOP-112-v1#c2",
+   "span_start": 190,
+   "span_end": 235
+  },
+  {
+   "n": 5,
+   "text": "On completion, remove locks, return to auto and notify operations.",
+   "chunk_id": "DOC-SOP-112-v1#c2",
+   "span_start": 239,
+   "span_end": 305
+  }
+ ],
+ "applies_to": {
+  "failure_mode_id": "NONE",
+  "confidence": 0.97,
+  "text": "**Applies to fault:** General AHU operation (no specific fault)",
+  "chunk_id": "DOC-SOP-112-v1#c0",
+  "span_start": 221,
+  "span_end": 284,
+  "span_match": 1.0
+ },
+ "applicable_equipment": "All air handling units at Terminal X (AHU-01 to AHU-06) and their components"
+}

@@ -1,0 +1,12 @@
+data/raw/
+data/cache/
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+web/node_modules/
+web/dist/
+neo4j_data/
+.DS_Store
+*.tsbuildinfo

@@ -1,0 +1,162 @@
+{
+ "doc_id": "DOC-IR-0060",
+ "type": "incident_report",
+ "sha256": "d0a0f0dd58852f5a2dccf4891e995e50b34680c0e12a2b969deea5c634bb4322",
+ "prompt_version": "extract_incident.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Report No.": "IR-0060",
+  "Date/Time": "2026-11-19 20:07",
+  "Location": "L2 South",
+  "Reported by": "A. Kowalski (Facilities Day Shift)",
+  "Severity": "Low",
+  "Equipment": "one of the level 2 air handlers"
+ },
+ "header_chunk": "DOC-IR-0060#c0",
+ "chunks": [
+  "DOC-IR-0060#c0",
+  "DOC-IR-0060#c1",
+  "DOC-IR-0060#c2"
+ ],
+ "title": "Heating Valve Leak Causing Simultaneous Heating Cooling",
+ "summary": "A level 2 air handler showed simultaneous heating and cooling with abnormal coil water use because the heating coil was still warm with the HW valve commanded to 0%, and the heating coil was isolated and the valve repaired or replaced.",
+ "asset_mentions": [
+  {
+   "text": "one of the level 2 air handlers",
+   "chunk_id": "DOC-IR-0060#c0",
+   "role": "affected",
+   "confidence": 1.0,
+   "from": "header",
+   "span_start": 191,
+   "span_end": 222,
+   "span_match": 1.0
+  },
+  {
+   "text": "one of the level 2 air handlers",
+   "chunk_id": "DOC-IR-0060#c1",
+   "role": "affected",
+   "confidence": 0.85,
+   "span_start": 189,
+   "span_end": 220,
+   "span_match": 1.0
+  },
+  {
+   "text": "The HW valve",
+   "chunk_id": "DOC-IR-0060#c1",
+   "role": "affected",
+   "confidence": 0.8,
+   "span_start": 319,
+   "span_end": 331,
+   "span_match": 1.0
+  },
+  {
+   "text": "the heating coil",
+   "chunk_id": "DOC-IR-0060#c2",
+   "role": "affected",
+   "confidence": 0.6,
+   "span_start": 188,
+   "span_end": 204,
+   "span_match": 1.0
+  }
+ ],
+ "symptoms": [
+  {
+   "symptom_id": "SYM-ZONE-HOT",
+   "text": "Zone temps crept up to 78-79\u00b0F over the evening",
+   "chunk_id": "DOC-IR-0060#c1",
+   "confidence": 0.9,
+   "span_start": 88,
+   "span_end": 135,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-SIMUL",
+   "text": "The BMS flagged simultaneous heating and cooling",
+   "chunk_id": "DOC-IR-0060#c1",
+   "confidence": 0.95,
+   "span_start": 137,
+   "span_end": 185,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-ENERGY",
+   "text": "the meter showed abnormal coil water consumption",
+   "chunk_id": "DOC-IR-0060#c1",
+   "confidence": 0.85,
+   "span_start": 226,
+   "span_end": 274,
+   "span_match": 1.0
+  }
+ ],
+ "root_cause": {
+  "status": "implied",
+  "failure_mode_id": "FM-HCV-LEAK",
+  "text": "The HW valve was commanded to 0% but the air leaving the heating coil was still warm.",
+  "chunk_id": "DOC-IR-0060#c1",
+  "confidence": 0.8,
+  "span_start": 319,
+  "span_end": 404,
+  "span_match": 1.0
+ },
+ "wo_references": [
+  {
+   "wo_id": "WO-10280",
+   "text": "WO-10280",
+   "chunk_id": "DOC-IR-0060#c2",
+   "span_start": 540,
+   "span_end": 548,
+   "span_match": 1.0
+  }
+ ],
+ "actions": [
+  {
+   "text": "Acknowledged the alarm and recorded the heating valve command and coil leaving air temperature.",
+   "chunk_id": "DOC-IR-0060#c2",
+   "span_start": 19,
+   "span_end": 114,
+   "span_match": 1.0
+  },
+  {
+   "text": "Commanded the HW valve to 0% and checked for a temperature rise across the heating coil.",
+   "chunk_id": "DOC-IR-0060#c2",
+   "span_start": 117,
+   "span_end": 205,
+   "span_match": 1.0
+  },
+  {
+   "text": "Isolated the heating coil after the rise exceeded 3\u00b0F.",
+   "chunk_id": "DOC-IR-0060#c2",
+   "span_start": 208,
+   "span_end": 262,
+   "span_match": 1.0
+  },
+  {
+   "text": "Applied lockout/tagout.",
+   "chunk_id": "DOC-IR-0060#c2",
+   "span_start": 265,
+   "span_end": 288,
+   "span_match": 1.0
+  },
+  {
+   "text": "Rebuilt the valve seat or replaced the valve.",
+   "chunk_id": "DOC-IR-0060#c2",
+   "span_start": 291,
+   "span_end": 336,
+   "span_match": 1.0
+  },
+  {
+   "text": "Confirmed no temperature rise at 0% command and no simultaneous heating and cooling.",
+   "chunk_id": "DOC-IR-0060#c2",
+   "span_start": 339,
+   "span_end": 423,
+   "span_match": 1.0
+  },
+  {
+   "text": "Raised a CM work order and closed the incident.",
+   "chunk_id": "DOC-IR-0060#c2",
+   "span_start": 426,
+   "span_end": 473,
+   "span_match": 1.0
+  }
+ ]
+}

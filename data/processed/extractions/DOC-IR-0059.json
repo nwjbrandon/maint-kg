@@ -1,0 +1,125 @@
+{
+ "doc_id": "DOC-IR-0059",
+ "type": "incident_report",
+ "sha256": "9e2091672f03c944a3f20ac82ea3f398dcc4a5e7fd426a24cb7424a60e5112f2",
+ "prompt_version": "extract_incident.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Report No.": "IR-0059",
+  "Date/Time": "2026-10-29 19:13",
+  "Location": "Food Court 1E, L1 East",
+  "Reported by": "R. Mendes (Terminal Ops)",
+  "Severity": "Low"
+ },
+ "header_chunk": "DOC-IR-0059#c0",
+ "chunks": [
+  "DOC-IR-0059#c0",
+  "DOC-IR-0059#c1"
+ ],
+ "title": "Food Court 1E Supply Air Sensor Bias",
+ "summary": "A discharge air temperature sensor reading about 5\u00b0F off on the L1 north AHU caused a BMS/handheld mismatch and elevated chilled/hot water use in Food Court 1E, and the sensor was recalibrated or replaced.",
+ "asset_mentions": [
+  {
+   "text": "The L1 north AHU",
+   "chunk_id": "DOC-IR-0059#c0",
+   "role": "affected",
+   "confidence": 0.9,
+   "span_start": 281,
+   "span_end": 297,
+   "span_match": 1.0
+  },
+  {
+   "text": "the unit",
+   "chunk_id": "DOC-IR-0059#c0",
+   "role": "affected",
+   "confidence": 0.5,
+   "span_start": 596,
+   "span_end": 604,
+   "span_match": 1.0
+  }
+ ],
+ "symptoms": [
+  {
+   "symptom_id": "SYM-SENSOR",
+   "text": "The BMS reading disagreed with a handheld thermometer by a few degrees",
+   "chunk_id": "DOC-IR-0059#c0",
+   "confidence": 0.9,
+   "span_start": 317,
+   "span_end": 387,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-ENERGY",
+   "text": "chilled/hot water use jumped compared with normal for this time of evening",
+   "chunk_id": "DOC-IR-0059#c0",
+   "confidence": 0.85,
+   "span_start": 488,
+   "span_end": 562,
+   "span_match": 1.0
+  }
+ ],
+ "root_cause": {
+  "status": "stated",
+  "failure_mode_id": "FM-SAT-BIAS",
+  "text": "The cause was a discharge air temperature sensor reading roughly 5\u00b0F off.",
+  "chunk_id": "DOC-IR-0059#c1",
+  "confidence": 0.95,
+  "span_start": 480,
+  "span_end": 553,
+  "span_match": 1.0
+ },
+ "wo_references": [
+  {
+   "wo_id": "WO-10274",
+   "text": "WO-10274",
+   "chunk_id": "DOC-IR-0059#c1",
+   "span_start": 590,
+   "span_end": 598,
+   "span_match": 1.0
+  }
+ ],
+ "actions": [
+  {
+   "text": "Acknowledged the alarm and trended supply air temperature against setpoint for the last 24 hours.",
+   "chunk_id": "DOC-IR-0059#c1",
+   "span_start": 19,
+   "span_end": 116,
+   "span_match": 1.0
+  },
+  {
+   "text": "Measured discharge air temperature with a calibrated probe at the sensor location.",
+   "chunk_id": "DOC-IR-0059#c1",
+   "span_start": 119,
+   "span_end": 201,
+   "span_match": 1.0
+  },
+  {
+   "text": "Applied lockout/tagout before opening the duct access panel.",
+   "chunk_id": "DOC-IR-0059#c1",
+   "span_start": 204,
+   "span_end": 264,
+   "span_match": 1.0
+  },
+  {
+   "text": "Recalibrated or replaced the sensor and recorded as-found/as-left values.",
+   "chunk_id": "DOC-IR-0059#c1",
+   "span_start": 267,
+   "span_end": 340,
+   "span_match": 1.0
+  },
+  {
+   "text": "Restored automatic control and confirmed SAT held setpoint within \u00b11\u00b0C.",
+   "chunk_id": "DOC-IR-0059#c1",
+   "span_start": 343,
+   "span_end": 414,
+   "span_match": 1.0
+  },
+  {
+   "text": "Raised a CM work order and closed the incident.",
+   "chunk_id": "DOC-IR-0059#c1",
+   "span_start": 417,
+   "span_end": 464,
+   "span_match": 1.0
+  }
+ ]
+}

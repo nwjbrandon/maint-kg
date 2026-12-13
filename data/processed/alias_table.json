@@ -1,0 +1,886 @@
+{
+ "CH-01": {
+  "canonical": "Chiller 1",
+  "brick_class": "Chiller",
+  "brick_label": null,
+  "aliases": [
+   "CH-01",
+   "CH1",
+   "Chiller 1"
+  ]
+ },
+ "BLR-01": {
+  "canonical": "Boiler 1",
+  "brick_class": "Boiler",
+  "brick_label": null,
+  "aliases": [
+   "B1",
+   "BLR-01",
+   "Boiler 1"
+  ]
+ },
+ "AHU-01": {
+  "canonical": "Air Handling Unit 1",
+  "brick_class": "AHU",
+  "brick_label": "AHU",
+  "aliases": [
+   "AHU 01",
+   "AHU 1",
+   "AHU-01",
+   "AHU-1",
+   "AHU1",
+   "Air Handling Unit 01",
+   "Air Handling Unit 1"
+  ]
+ },
+ "AHU-01-SF": {
+  "canonical": "AHU-01 Supply Fan",
+  "brick_class": "Supply_Fan",
+  "brick_label": null,
+  "aliases": [
+   "AHU 1 supply fan",
+   "AHU-01 Supply Fan",
+   "AHU-01-SF"
+  ]
+ },
+ "AHU-01-RF": {
+  "canonical": "AHU-01 Return Fan",
+  "brick_class": "Return_Fan",
+  "brick_label": null,
+  "aliases": [
+   "AHU 1 return fan",
+   "AHU-01 Return Fan",
+   "AHU-01-RF"
+  ]
+ },
+ "AHU-01-CC": {
+  "canonical": "AHU-01 Cooling Coil",
+  "brick_class": "Chilled_Water_Coil",
+  "brick_label": null,
+  "aliases": [
+   "AHU 1 cooling coil",
+   "AHU-01 Cooling Coil",
+   "AHU-01-CC"
+  ]
+ },
+ "AHU-01-HC": {
+  "canonical": "AHU-01 Heating Coil",
+  "brick_class": "Hot_Water_Coil",
+  "brick_label": null,
+  "aliases": [
+   "AHU 1 heating coil",
+   "AHU-01 Heating Coil",
+   "AHU-01-HC"
+  ]
+ },
+ "AHU-01-OAD": {
+  "canonical": "AHU-01 Outdoor Air Damper",
+  "brick_class": "Outside_Damper",
+  "brick_label": null,
+  "aliases": [
+   "AHU 1 outdoor air damper",
+   "AHU-01 Outdoor Air Damper",
+   "AHU-01-OAD"
+  ]
+ },
+ "AHU-01-RAD": {
+  "canonical": "AHU-01 Return Air Damper",
+  "brick_class": "Return_Damper",
+  "brick_label": null,
+  "aliases": [
+   "AHU 1 return air damper",
+   "AHU-01 Return Air Damper",
+   "AHU-01-RAD"
+  ]
+ },
+ "AHU-01-FLT": {
+  "canonical": "AHU-01 Filter Bank",
+  "brick_class": "Filter",
+  "brick_label": null,
+  "aliases": [
+   "AHU 1 filter bank",
+   "AHU-01 Filter Bank",
+   "AHU-01-FLT"
+  ]
+ },
+ "AHU-01-OATS": {
+  "canonical": "AHU-01 OA Temperature Sensor",
+  "brick_class": "Outside_Air_Temperature_Sensor",
+  "brick_label": null,
+  "aliases": [
+   "AHU 1 oa temperature sensor",
+   "AHU-01 OA Temperature Sensor",
+   "AHU-01-OATS"
+  ]
+ },
+ "AHU-01-SATS": {
+  "canonical": "AHU-01 SA Temperature Sensor",
+  "brick_class": "Supply_Air_Temperature_Sensor",
+  "brick_label": null,
+  "aliases": [
+   "AHU 1 sa temperature sensor",
+   "AHU-01 SA Temperature Sensor",
+   "AHU-01-SATS"
+  ]
+ },
+ "VAV-01-1": {
+  "canonical": "VAV 01-1",
+  "brick_class": "VAV",
+  "brick_label": null,
+  "aliases": [
+   "VAV 01-1",
+   "VAV box 01-1",
+   "VAV-01-1"
+  ]
+ },
+ "VAV-01-2": {
+  "canonical": "VAV 01-2",
+  "brick_class": "VAV",
+  "brick_label": null,
+  "aliases": [
+   "VAV 01-2",
+   "VAV box 01-2",
+   "VAV-01-2"
+  ]
+ },
+ "VAV-01-3": {
+  "canonical": "VAV 01-3",
+  "brick_class": "VAV",
+  "brick_label": null,
+  "aliases": [
+   "VAV 01-3",
+   "VAV box 01-3",
+   "VAV-01-3"
+  ]
+ },
+ "VAV-01-4": {
+  "canonical": "VAV 01-4",
+  "brick_class": "VAV",
+  "brick_label": null,
+  "aliases": [
+   "VAV 01-4",
+   "VAV box 01-4",
+   "VAV-01-4"
+  ]
+ },
+ "AHU-02": {
+  "canonical": "Air Handling Unit 2",
+  "brick_class": "AHU",
+  "brick_label": "DDAHU",
+  "aliases": [
+   "AHU 02",
+   "AHU 2",
+   "AHU-02",
+   "AHU-2",
+   "AHU2",
+   "Air Handling Unit 02",
+   "Air Handling Unit 2"
+  ]
+ },
+ "AHU-02-SF": {
+  "canonical": "AHU-02 Supply Fan",
+  "brick_class": "Supply_Fan",
+  "brick_label": null,
+  "aliases": [
+   "AHU 2 supply fan",
+   "AHU-02 Supply Fan",
+   "AHU-02-SF"
+  ]
+ },
+ "AHU-02-RF": {
+  "canonical": "AHU-02 Return Fan",
+  "brick_class": "Return_Fan",
+  "brick_label": null,
+  "aliases": [
+   "AHU 2 return fan",
+   "AHU-02 Return Fan",
+   "AHU-02-RF"
+  ]
+ },
+ "AHU-02-CC": {
+  "canonical": "AHU-02 Cooling Coil",
+  "brick_class": "Chilled_Water_Coil",
+  "brick_label": null,
+  "aliases": [
+   "AHU 2 cooling coil",
+   "AHU-02 Cooling Coil",
+   "AHU-02-CC"
+  ]
+ },
+ "AHU-02-HC": {
+  "canonical": "AHU-02 Heating Coil",
+  "brick_class": "Hot_Water_Coil",
+  "brick_label": null,
+  "aliases": [
+   "AHU 2 heating coil",
+   "AHU-02 Heating Coil",
+   "AHU-02-HC"
+  ]
+ },
+ "AHU-02-OAD": {
+  "canonical": "AHU-02 Outdoor Air Damper",
+  "brick_class": "Outside_Damper",
+  "brick_label": null,
+  "aliases": [
+   "AHU 2 outdoor air damper",
+   "AHU-02 Outdoor Air Damper",
+   "AHU-02-OAD"
+  ]
+ },
+ "AHU-02-RAD": {
+  "canonical": "AHU-02 Return Air Damper",
+  "brick_class": "Return_Damper",
+  "brick_label": null,
+  "aliases": [
+   "AHU 2 return air damper",
+   "AHU-02 Return Air Damper",
+   "AHU-02-RAD"
+  ]
+ },
+ "AHU-02-FLT": {
+  "canonical": "AHU-02 Filter Bank",
+  "brick_class": "Filter",
+  "brick_label": null,
+  "aliases": [
+   "AHU 2 filter bank",
+   "AHU-02 Filter Bank",
+   "AHU-02-FLT"
+  ]
+ },
+ "AHU-02-OATS": {
+  "canonical": "AHU-02 OA Temperature Sensor",
+  "brick_class": "Outside_Air_Temperature_Sensor",
+  "brick_label": null,
+  "aliases": [
+   "AHU 2 oa temperature sensor",
+   "AHU-02 OA Temperature Sensor",
+   "AHU-02-OATS"
+  ]
+ },
+ "AHU-02-SATS": {
+  "canonical": "AHU-02 SA Temperature Sensor",
+  "brick_class": "Supply_Air_Temperature_Sensor",
+  "brick_label": null,
+  "aliases": [
+   "AHU 2 sa temperature sensor",
+   "AHU-02 SA Temperature Sensor",
+   "AHU-02-SATS"
+  ]
+ },
+ "VAV-02-1": {
+  "canonical": "VAV 02-1",
+  "brick_class": "VAV",
+  "brick_label": null,
+  "aliases": [
+   "VAV 02-1",
+   "VAV box 02-1",
+   "VAV-02-1"
+  ]
+ },
+ "VAV-02-2": {
+  "canonical": "VAV 02-2",
+  "brick_class": "VAV",
+  "brick_label": null,
+  "aliases": [
+   "VAV 02-2",
+   "VAV box 02-2",
+   "VAV-02-2"
+  ]
+ },
+ "VAV-02-3": {
+  "canonical": "VAV 02-3",
+  "brick_class": "VAV",
+  "brick_label": null,
+  "aliases": [
+   "VAV 02-3",
+   "VAV box 02-3",
+   "VAV-02-3"
+  ]
+ },
+ "VAV-02-4": {
+  "canonical": "VAV 02-4",
+  "brick_class": "VAV",
+  "brick_label": null,
+  "aliases": [
+   "VAV 02-4",
+   "VAV box 02-4",
+   "VAV-02-4"
+  ]
+ },
+ "AHU-03": {
+  "canonical": "Air Handling Unit 3",
+  "brick_class": "AHU",
+  "brick_label": "AHU",
+  "aliases": [
+   "AHU 03",
+   "AHU 3",
+   "AHU-03",
+   "AHU-3",
+   "AHU3",
+   "Air Handling Unit 03",
+   "Air Handling Unit 3"
+  ]
+ },
+ "AHU-03-SF": {
+  "canonical": "AHU-03 Supply Fan",
+  "brick_class": "Supply_Fan",
+  "brick_label": null,
+  "aliases": [
+   "AHU 3 supply fan",
+   "AHU-03 Supply Fan",
+   "AHU-03-SF"
+  ]
+ },
+ "AHU-03-RF": {
+  "canonical": "AHU-03 Return Fan",
+  "brick_class": "Return_Fan",
+  "brick_label": null,
+  "aliases": [
+   "AHU 3 return fan",
+   "AHU-03 Return Fan",
+   "AHU-03-RF"
+  ]
+ },
+ "AHU-03-CC": {
+  "canonical": "AHU-03 Cooling Coil",
+  "brick_class": "Chilled_Water_Coil",
+  "brick_label": null,
+  "aliases": [
+   "AHU 3 cooling coil",
+   "AHU-03 Cooling Coil",
+   "AHU-03-CC"
+  ]
+ },
+ "AHU-03-HC": {
+  "canonical": "AHU-03 Heating Coil",
+  "brick_class": "Hot_Water_Coil",
+  "brick_label": null,
+  "aliases": [
+   "AHU 3 heating coil",
+   "AHU-03 Heating Coil",
+   "AHU-03-HC"
+  ]
+ },
+ "AHU-03-OAD": {
+  "canonical": "AHU-03 Outdoor Air Damper",
+  "brick_class": "Outside_Damper",
+  "brick_label": null,
+  "aliases": [
+   "AHU 3 outdoor air damper",
+   "AHU-03 Outdoor Air Damper",
+   "AHU-03-OAD"
+  ]
+ },
+ "AHU-03-RAD": {
+  "canonical": "AHU-03 Return Air Damper",
+  "brick_class": "Return_Damper",
+  "brick_label": null,
+  "aliases": [
+   "AHU 3 return air damper",
+   "AHU-03 Return Air Damper",
+   "AHU-03-RAD"
+  ]
+ },
+ "AHU-03-FLT": {
+  "canonical": "AHU-03 Filter Bank",
+  "brick_class": "Filter",
+  "brick_label": null,
+  "aliases": [
+   "AHU 3 filter bank",
+   "AHU-03 Filter Bank",
+   "AHU-03-FLT"
+  ]
+ },
+ "AHU-03-OATS": {
+  "canonical": "AHU-03 OA Temperature Sensor",
+  "brick_class": "Outside_Air_Temperature_Sensor",
+  "brick_label": null,
+  "aliases": [
+   "AHU 3 oa temperature sensor",
+   "AHU-03 OA Temperature Sensor",
+   "AHU-03-OATS"
+  ]
+ },
+ "AHU-03-SATS": {
+  "canonical": "AHU-03 SA Temperature Sensor",
+  "brick_class": "Supply_Air_Temperature_Sensor",
+  "brick_label": null,
+  "aliases": [
+   "AHU 3 sa temperature sensor",
+   "AHU-03 SA Temperature Sensor",
+   "AHU-03-SATS"
+  ]
+ },
+ "VAV-03-1": {
+  "canonical": "VAV 03-1",
+  "brick_class": "VAV",
+  "brick_label": null,
+  "aliases": [
+   "VAV 03-1",
+   "VAV box 03-1",
+   "VAV-03-1"
+  ]
+ },
+ "VAV-03-2": {
+  "canonical": "VAV 03-2",
+  "brick_class": "VAV",
+  "brick_label": null,
+  "aliases": [
+   "VAV 03-2",
+   "VAV box 03-2",
+   "VAV-03-2"
+  ]
+ },
+ "VAV-03-3": {
+  "canonical": "VAV 03-3",
+  "brick_class": "VAV",
+  "brick_label": null,
+  "aliases": [
+   "VAV 03-3",
+   "VAV box 03-3",
+   "VAV-03-3"
+  ]
+ },
+ "VAV-03-4": {
+  "canonical": "VAV 03-4",
+  "brick_class": "VAV",
+  "brick_label": null,
+  "aliases": [
+   "VAV 03-4",
+   "VAV box 03-4",
+   "VAV-03-4"
+  ]
+ },
+ "AHU-04": {
+  "canonical": "Air Handling Unit 4",
+  "brick_class": "AHU",
+  "brick_label": "AHU",
+  "aliases": [
+   "AHU 04",
+   "AHU 4",
+   "AHU-04",
+   "AHU-4",
+   "AHU4",
+   "Air Handling Unit 04",
+   "Air Handling Unit 4"
+  ]
+ },
+ "AHU-04-SF": {
+  "canonical": "AHU-04 Supply Fan",
+  "brick_class": "Supply_Fan",
+  "brick_label": null,
+  "aliases": [
+   "AHU 4 supply fan",
+   "AHU-04 Supply Fan",
+   "AHU-04-SF"
+  ]
+ },
+ "AHU-04-RF": {
+  "canonical": "AHU-04 Return Fan",
+  "brick_class": "Return_Fan",
+  "brick_label": null,
+  "aliases": [
+   "AHU 4 return fan",
+   "AHU-04 Return Fan",
+   "AHU-04-RF"
+  ]
+ },
+ "AHU-04-CC": {
+  "canonical": "AHU-04 Cooling Coil",
+  "brick_class": "Chilled_Water_Coil",
+  "brick_label": null,
+  "aliases": [
+   "AHU 4 cooling coil",
+   "AHU-04 Cooling Coil",
+   "AHU-04-CC"
+  ]
+ },
+ "AHU-04-HC": {
+  "canonical": "AHU-04 Heating Coil",
+  "brick_class": "Hot_Water_Coil",
+  "brick_label": null,
+  "aliases": [
+   "AHU 4 heating coil",
+   "AHU-04 Heating Coil",
+   "AHU-04-HC"
+  ]
+ },
+ "AHU-04-OAD": {
+  "canonical": "AHU-04 Outdoor Air Damper",
+  "brick_class": "Outside_Damper",
+  "brick_label": null,
+  "aliases": [
+   "AHU 4 outdoor air damper",
+   "AHU-04 Outdoor Air Damper",
+   "AHU-04-OAD"
+  ]
+ },
+ "AHU-04-RAD": {
+  "canonical": "AHU-04 Return Air Damper",
+  "brick_class": "Return_Damper",
+  "brick_label": null,
+  "aliases": [
+   "AHU 4 return air damper",
+   "AHU-04 Return Air Damper",
+   "AHU-04-RAD"
+  ]
+ },
+ "AHU-04-FLT": {
+  "canonical": "AHU-04 Filter Bank",
+  "brick_class": "Filter",
+  "brick_label": null,
+  "aliases": [
+   "AHU 4 filter bank",
+   "AHU-04 Filter Bank",
+   "AHU-04-FLT"
+  ]
+ },
+ "AHU-04-OATS": {
+  "canonical": "AHU-04 OA Temperature Sensor",
+  "brick_class": "Outside_Air_Temperature_Sensor",
+  "brick_label": null,
+  "aliases": [
+   "AHU 4 oa temperature sensor",
+   "AHU-04 OA Temperature Sensor",
+   "AHU-04-OATS"
+  ]
+ },
+ "AHU-04-SATS": {
+  "canonical": "AHU-04 SA Temperature Sensor",
+  "brick_class": "Supply_Air_Temperature_Sensor",
+  "brick_label": null,
+  "aliases": [
+   "AHU 4 sa temperature sensor",
+   "AHU-04 SA Temperature Sensor",
+   "AHU-04-SATS"
+  ]
+ },
+ "VAV-04-1": {
+  "canonical": "VAV 04-1",
+  "brick_class": "VAV",
+  "brick_label": null,
+  "aliases": [
+   "VAV 04-1",
+   "VAV box 04-1",
+   "VAV-04-1"
+  ]
+ },
+ "VAV-04-2": {
+  "canonical": "VAV 04-2",
+  "brick_class": "VAV",
+  "brick_label": null,
+  "aliases": [
+   "VAV 04-2",
+   "VAV box 04-2",
+   "VAV-04-2"
+  ]
+ },
+ "VAV-04-3": {
+  "canonical": "VAV 04-3",
+  "brick_class": "VAV",
+  "brick_label": null,
+  "aliases": [
+   "VAV 04-3",
+   "VAV box 04-3",
+   "VAV-04-3"
+  ]
+ },
+ "VAV-04-4": {
+  "canonical": "VAV 04-4",
+  "brick_class": "VAV",
+  "brick_label": null,
+  "aliases": [
+   "VAV 04-4",
+   "VAV box 04-4",
+   "VAV-04-4"
+  ]
+ },
+ "AHU-05": {
+  "canonical": "Air Handling Unit 5",
+  "brick_class": "AHU",
+  "brick_label": "DDAHU",
+  "aliases": [
+   "AHU 05",
+   "AHU 5",
+   "AHU-05",
+   "AHU-5",
+   "AHU5",
+   "Air Handling Unit 05",
+   "Air Handling Unit 5"
+  ]
+ },
+ "AHU-05-SF": {
+  "canonical": "AHU-05 Supply Fan",
+  "brick_class": "Supply_Fan",
+  "brick_label": null,
+  "aliases": [
+   "AHU 5 supply fan",
+   "AHU-05 Supply Fan",
+   "AHU-05-SF"
+  ]
+ },
+ "AHU-05-RF": {
+  "canonical": "AHU-05 Return Fan",
+  "brick_class": "Return_Fan",
+  "brick_label": null,
+  "aliases": [
+   "AHU 5 return fan",
+   "AHU-05 Return Fan",
+   "AHU-05-RF"
+  ]
+ },
+ "AHU-05-CC": {
+  "canonical": "AHU-05 Cooling Coil",
+  "brick_class": "Chilled_Water_Coil",
+  "brick_label": null,
+  "aliases": [
+   "AHU 5 cooling coil",
+   "AHU-05 Cooling Coil",
+   "AHU-05-CC"
+  ]
+ },
+ "AHU-05-HC": {
+  "canonical": "AHU-05 Heating Coil",
+  "brick_class": "Hot_Water_Coil",
+  "brick_label": null,
+  "aliases": [
+   "AHU 5 heating coil",
+   "AHU-05 Heating Coil",
+   "AHU-05-HC"
+  ]
+ },
+ "AHU-05-OAD": {
+  "canonical": "AHU-05 Outdoor Air Damper",
+  "brick_class": "Outside_Damper",
+  "brick_label": null,
+  "aliases": [
+   "AHU 5 outdoor air damper",
+   "AHU-05 Outdoor Air Damper",
+   "AHU-05-OAD"
+  ]
+ },
+ "AHU-05-RAD": {
+  "canonical": "AHU-05 Return Air Damper",
+  "brick_class": "Return_Damper",
+  "brick_label": null,
+  "aliases": [
+   "AHU 5 return air damper",
+   "AHU-05 Return Air Damper",
+   "AHU-05-RAD"
+  ]
+ },
+ "AHU-05-FLT": {
+  "canonical": "AHU-05 Filter Bank",
+  "brick_class": "Filter",
+  "brick_label": null,
+  "aliases": [
+   "AHU 5 filter bank",
+   "AHU-05 Filter Bank",
+   "AHU-05-FLT"
+  ]
+ },
+ "AHU-05-OATS": {
+  "canonical": "AHU-05 OA Temperature Sensor",
+  "brick_class": "Outside_Air_Temperature_Sensor",
+  "brick_label": null,
+  "aliases": [
+   "AHU 5 oa temperature sensor",
+   "AHU-05 OA Temperature Sensor",
+   "AHU-05-OATS"
+  ]
+ },
+ "AHU-05-SATS": {
+  "canonical": "AHU-05 SA Temperature Sensor",
+  "brick_class": "Supply_Air_Temperature_Sensor",
+  "brick_label": null,
+  "aliases": [
+   "AHU 5 sa temperature sensor",
+   "AHU-05 SA Temperature Sensor",
+   "AHU-05-SATS"
+  ]
+ },
+ "VAV-05-1": {
+  "canonical": "VAV 05-1",
+  "brick_class": "VAV",
+  "brick_label": null,
+  "aliases": [
+   "VAV 05-1",
+   "VAV box 05-1",
+   "VAV-05-1"
+  ]
+ },
+ "VAV-05-2": {
+  "canonical": "VAV 05-2",
+  "brick_class": "VAV",
+  "brick_label": null,
+  "aliases": [
+   "VAV 05-2",
+   "VAV box 05-2",
+   "VAV-05-2"
+  ]
+ },
+ "VAV-05-3": {
+  "canonical": "VAV 05-3",
+  "brick_class": "VAV",
+  "brick_label": null,
+  "aliases": [
+   "VAV 05-3",
+   "VAV box 05-3",
+   "VAV-05-3"
+  ]
+ },
+ "VAV-05-4": {
+  "canonical": "VAV 05-4",
+  "brick_class": "VAV",
+  "brick_label": null,
+  "aliases": [
+   "VAV 05-4",
+   "VAV box 05-4",
+   "VAV-05-4"
+  ]
+ },
+ "AHU-06": {
+  "canonical": "Air Handling Unit 6",
+  "brick_class": "AHU",
+  "brick_label": "AHU",
+  "aliases": [
+   "AHU 06",
+   "AHU 6",
+   "AHU-06",
+   "AHU-6",
+   "AHU6",
+   "Air Handling Unit 06",
+   "Air Handling Unit 6"
+  ]
+ },
+ "AHU-06-SF": {
+  "canonical": "AHU-06 Supply Fan",
+  "brick_class": "Supply_Fan",
+  "brick_label": null,
+  "aliases": [
+   "AHU 6 supply fan",
+   "AHU-06 Supply Fan",
+   "AHU-06-SF"
+  ]
+ },
+ "AHU-06-RF": {
+  "canonical": "AHU-06 Return Fan",
+  "brick_class": "Return_Fan",
+  "brick_label": null,
+  "aliases": [
+   "AHU 6 return fan",
+   "AHU-06 Return Fan",
+   "AHU-06-RF"
+  ]
+ },
+ "AHU-06-CC": {
+  "canonical": "AHU-06 Cooling Coil",
+  "brick_class": "Chilled_Water_Coil",
+  "brick_label": null,
+  "aliases": [
+   "AHU 6 cooling coil",
+   "AHU-06 Cooling Coil",
+   "AHU-06-CC"
+  ]
+ },
+ "AHU-06-HC": {
+  "canonical": "AHU-06 Heating Coil",
+  "brick_class": "Hot_Water_Coil",
+  "brick_label": null,
+  "aliases": [
+   "AHU 6 heating coil",
+   "AHU-06 Heating Coil",
+   "AHU-06-HC"
+  ]
+ },
+ "AHU-06-OAD": {
+  "canonical": "AHU-06 Outdoor Air Damper",
+  "brick_class": "Outside_Damper",
+  "brick_label": null,
+  "aliases": [
+   "AHU 6 outdoor air damper",
+   "AHU-06 Outdoor Air Damper",
+   "AHU-06-OAD"
+  ]
+ },
+ "AHU-06-RAD": {
+  "canonical": "AHU-06 Return Air Damper",
+  "brick_class": "Return_Damper",
+  "brick_label": null,
+  "aliases": [
+   "AHU 6 return air damper",
+   "AHU-06 Return Air Damper",
+   "AHU-06-RAD"
+  ]
+ },
+ "AHU-06-FLT": {
+  "canonical": "AHU-06 Filter Bank",
+  "brick_class": "Filter",
+  "brick_label": null,
+  "aliases": [
+   "AHU 6 filter bank",
+   "AHU-06 Filter Bank",
+   "AHU-06-FLT"
+  ]
+ },
+ "AHU-06-OATS": {
+  "canonical": "AHU-06 OA Temperature Sensor",
+  "brick_class": "Outside_Air_Temperature_Sensor",
+  "brick_label": null,
+  "aliases": [
+   "AHU 6 oa temperature sensor",
+   "AHU-06 OA Temperature Sensor",
+   "AHU-06-OATS"
+  ]
+ },
+ "AHU-06-SATS": {
+  "canonical": "AHU-06 SA Temperature Sensor",
+  "brick_class": "Supply_Air_Temperature_Sensor",
+  "brick_label": null,
+  "aliases": [
+   "AHU 6 sa temperature sensor",
+   "AHU-06 SA Temperature Sensor",
+   "AHU-06-SATS"
+  ]
+ },
+ "VAV-06-1": {
+  "canonical": "VAV 06-1",
+  "brick_class": "VAV",
+  "brick_label": null,
+  "aliases": [
+   "VAV 06-1",
+   "VAV box 06-1",
+   "VAV-06-1"
+  ]
+ },
+ "VAV-06-2": {
+  "canonical": "VAV 06-2",
+  "brick_class": "VAV",
+  "brick_label": null,
+  "aliases": [
+   "VAV 06-2",
+   "VAV box 06-2",
+   "VAV-06-2"
+  ]
+ },
+ "VAV-06-3": {
+  "canonical": "VAV 06-3",
+  "brick_class": "VAV",
+  "brick_label": null,
+  "aliases": [
+   "VAV 06-3",
+   "VAV box 06-3",
+   "VAV-06-3"
+  ]
+ },
+ "VAV-06-4": {
+  "canonical": "VAV 06-4",
+  "brick_class": "VAV",
+  "brick_label": null,
+  "aliases": [
+   "VAV 06-4",
+   "VAV box 06-4",
+   "VAV-06-4"
+  ]
+ }
+}

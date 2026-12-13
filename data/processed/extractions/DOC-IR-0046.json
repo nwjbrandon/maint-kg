@@ -1,0 +1,152 @@
+{
+ "doc_id": "DOC-IR-0046",
+ "type": "incident_report",
+ "sha256": "d036a8b7a5542e8e962fdda0fcc2c4d9a62c8be5990a99f57c121f97b8e60d96:pdf2",
+ "prompt_version": "extract_incident.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Report No.": "IR-0046",
+  "Date/Time": "2026-05-12 09:03",
+  "Location": "Level 2 - South side",
+  "Reported by": "L. Fischer (Terminal Ops)",
+  "Severity": "Low"
+ },
+ "header_chunk": "DOC-IR-0046#c0",
+ "chunks": [
+  "DOC-IR-0046#c0",
+  "DOC-IR-0046#c1"
+ ],
+ "title": "AHU 04 Cooling Coil Valve Leaking Through",
+ "summary": "AHU 04 on Level 2 South had low supply air temperature, abnormal coil water use and cold complaints, caused by a cooling coil valve leaking through at about 25%.",
+ "asset_mentions": [
+  {
+   "text": "AHU 04, Level 2 South",
+   "chunk_id": "DOC-IR-0046#c0",
+   "role": "affected",
+   "confidence": 0.95,
+   "span_start": 197,
+   "span_end": 218,
+   "span_match": 1.0
+  },
+  {
+   "text": "AHU 04",
+   "chunk_id": "DOC-IR-0046#c0",
+   "role": "affected",
+   "confidence": 0.9,
+   "span_start": 197,
+   "span_end": 203,
+   "span_match": 1.0
+  },
+  {
+   "text": "The cooling coil valve",
+   "chunk_id": "DOC-IR-0046#c1",
+   "role": "other",
+   "confidence": 0.5,
+   "span_start": 514,
+   "span_end": 536,
+   "span_match": 1.0
+  },
+  {
+   "text": "the CHW valve",
+   "chunk_id": "DOC-IR-0046#c1",
+   "role": "other",
+   "confidence": 0.5,
+   "span_start": 135,
+   "span_end": 148,
+   "span_match": 1.0
+  }
+ ],
+ "symptoms": [
+  {
+   "symptom_id": "SYM-SAT-LOW",
+   "text": "SAT had pulled down to about\n50\u00b0F",
+   "chunk_id": "DOC-IR-0046#c0",
+   "confidence": 0.9,
+   "span_start": 235,
+   "span_end": 268,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-ENERGY",
+   "text": "The meter showed abnormal coil water consumption",
+   "chunk_id": "DOC-IR-0046#c0",
+   "confidence": 0.85,
+   "span_start": 309,
+   "span_end": 357,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-ZONE-COLD",
+   "text": "cold complaints",
+   "chunk_id": "DOC-IR-0046#c0",
+   "confidence": 0.85,
+   "span_start": 432,
+   "span_end": 447,
+   "span_match": 1.0
+  }
+ ],
+ "root_cause": {
+  "status": "stated",
+  "failure_mode_id": "FM-CCV-LEAK",
+  "text": "The cooling coil valve was not seating and was leaking through at about 25%.",
+  "chunk_id": "DOC-IR-0046#c1",
+  "confidence": 0.96,
+  "span_start": 514,
+  "span_end": 590,
+  "span_match": 1.0
+ },
+ "wo_references": [
+  {
+   "wo_id": "WO-10210",
+   "text": "WO-10210",
+   "chunk_id": "DOC-IR-0046#c1",
+   "span_start": 627,
+   "span_end": 635,
+   "span_match": 1.0
+  }
+ ],
+ "actions": [
+  {
+   "text": "Acknowledged the alarm and recorded valve command, feedback and coil entering/leaving air temperatures.",
+   "chunk_id": "DOC-IR-0046#c1",
+   "span_start": 19,
+   "span_end": 122,
+   "span_match": 1.0
+  },
+  {
+   "text": "Commanded the CHW valve to 0% and measured the air temperature drop across the coil.",
+   "chunk_id": "DOC-IR-0046#c1",
+   "span_start": 125,
+   "span_end": 209,
+   "span_match": 1.0
+  },
+  {
+   "text": "Isolated the coil using the manual isolation valves after the drop exceeded 3\u00b0F with the valve closed.",
+   "chunk_id": "DOC-IR-0046#c1",
+   "span_start": 212,
+   "span_end": 314,
+   "span_match": 1.0
+  },
+  {
+   "text": "Applied lockout/tagout and drained the coil section as required.",
+   "chunk_id": "DOC-IR-0046#c1",
+   "span_start": 317,
+   "span_end": 381,
+   "span_match": 1.0
+  },
+  {
+   "text": "Inspected and rebuilt the valve seat or replaced the valve body.",
+   "chunk_id": "DOC-IR-0046#c1",
+   "span_start": 384,
+   "span_end": 448,
+   "span_match": 1.0
+  },
+  {
+   "text": "Raised a CM work order and closed the incident.",
+   "chunk_id": "DOC-IR-0046#c1",
+   "span_start": 451,
+   "span_end": 498,
+   "span_match": 1.0
+  }
+ ]
+}

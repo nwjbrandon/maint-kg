@@ -1,0 +1,164 @@
+{
+ "doc_id": "DOC-IR-0011",
+ "type": "incident_report",
+ "sha256": "cf927283b7c27bb92d622f22e4d42e239fac9f54de5d99d12e3ab4ec808e0a03",
+ "prompt_version": "extract_incident.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Report No.": "IR-0011",
+  "Date/Time": "2025-04-02 21:15",
+  "Location": "Level 1 - North side",
+  "Reported by": "P. Haddad (Terminal Ops)",
+  "Severity": "Critical",
+  "Equipment": "air handler #1"
+ },
+ "header_chunk": "DOC-IR-0011#c0",
+ "chunks": [
+  "DOC-IR-0011#c0",
+  "DOC-IR-0011#c1",
+  "DOC-IR-0011#c2"
+ ],
+ "title": "Seized OA Damper Actuator on Level 1 North AHU",
+ "summary": "Stale air and economiser misbehaviour near Gate 1N-1 were traced to a seized OA damper actuator that left the damper jammed at about 75% open.",
+ "asset_mentions": [
+  {
+   "text": "air handler #1",
+   "chunk_id": "DOC-IR-0011#c0",
+   "role": "affected",
+   "confidence": 1.0,
+   "from": "header",
+   "span_start": 198,
+   "span_end": 212,
+   "span_match": 1.0
+  },
+  {
+   "text": "the air handler feeding Level 1 North",
+   "chunk_id": "DOC-IR-0011#c0",
+   "role": "affected",
+   "confidence": 0.9,
+   "span_start": 380,
+   "span_end": 417,
+   "span_match": 1.0
+  },
+  {
+   "text": "the AHU",
+   "chunk_id": "DOC-IR-0011#c1",
+   "role": "affected",
+   "confidence": 0.7,
+   "span_start": 183,
+   "span_end": 190,
+   "span_match": 1.0
+  },
+  {
+   "text": "OA damper",
+   "chunk_id": "DOC-IR-0011#c1",
+   "role": "affected",
+   "confidence": 0.8,
+   "span_start": 98,
+   "span_end": 107,
+   "span_match": 1.0
+  },
+  {
+   "text": "OA damper actuator",
+   "chunk_id": "DOC-IR-0011#c2",
+   "role": "affected",
+   "confidence": 0.85,
+   "span_start": 37,
+   "span_end": 55,
+   "span_match": 1.0
+  }
+ ],
+ "symptoms": [
+  {
+   "symptom_id": "SYM-CO2",
+   "text": "the air felt stale, as if little fresh air was coming in",
+   "chunk_id": "DOC-IR-0011#c0",
+   "confidence": 0.8,
+   "span_start": 292,
+   "span_end": 348,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-ECON",
+   "text": "The economiser was not behaving as expected",
+   "chunk_id": "DOC-IR-0011#c0",
+   "confidence": 0.9,
+   "span_start": 419,
+   "span_end": 462,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-SENSOR",
+   "text": "the readings did not line up with what the system was commanding",
+   "chunk_id": "DOC-IR-0011#c0",
+   "confidence": 0.6,
+   "span_start": 467,
+   "span_end": 531,
+   "span_match": 1.0
+  }
+ ],
+ "root_cause": {
+  "status": "stated",
+  "failure_mode_id": "FM-OAD-STUCK",
+  "text": "The cause was a seized OA damper actuator, which left the damper jammed at about 75% open.",
+  "chunk_id": "DOC-IR-0011#c2",
+  "confidence": 0.95,
+  "span_start": 14,
+  "span_end": 104,
+  "span_match": 1.0
+ },
+ "wo_references": [
+  {
+   "wo_id": "WO-10048",
+   "text": "WO-10048",
+   "chunk_id": "DOC-IR-0011#c2",
+   "span_start": 141,
+   "span_end": 149,
+   "span_match": 1.0
+  }
+ ],
+ "actions": [
+  {
+   "text": "Acknowledged the alarm and recorded damper command and feedback.",
+   "chunk_id": "DOC-IR-0011#c1",
+   "span_start": 19,
+   "span_end": 83,
+   "span_match": 1.0
+  },
+  {
+   "text": "Stroked the OA damper 0-100% from the BMS and observed the feedback.",
+   "chunk_id": "DOC-IR-0011#c1",
+   "span_start": 86,
+   "span_end": 154,
+   "span_match": 1.0
+  },
+  {
+   "text": "Applied lockout/tagout on the AHU before accessing the damper.",
+   "chunk_id": "DOC-IR-0011#c1",
+   "span_start": 157,
+   "span_end": 219,
+   "span_match": 1.0
+  },
+  {
+   "text": "Inspected the actuator, linkage and blades, and freed and lubricated the linkage where possible.",
+   "chunk_id": "DOC-IR-0011#c1",
+   "span_start": 222,
+   "span_end": 318,
+   "span_match": 1.0
+  },
+  {
+   "text": "Verified minimum outdoor airflow and CO2 levels in served zones after repair.",
+   "chunk_id": "DOC-IR-0011#c1",
+   "span_start": 321,
+   "span_end": 398,
+   "span_match": 1.0
+  },
+  {
+   "text": "Raised a CM work order and closed the incident.",
+   "chunk_id": "DOC-IR-0011#c1",
+   "span_start": 401,
+   "span_end": 448,
+   "span_match": 1.0
+  }
+ ]
+}

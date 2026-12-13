@@ -1,0 +1,125 @@
+{
+ "doc_id": "DOC-IR-0056",
+ "type": "incident_report",
+ "sha256": "4622319d04a609947b51dfcacb9340ae61f5801bf5429d0e84b12c89ef5ec9a4",
+ "prompt_version": "extract_incident.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Report No.": "IR-0056",
+  "Date/Time": "2026-10-14 11:03",
+  "Location": "Level 1 South",
+  "Reported by": "R. Mendes (Facilities Night Shift)",
+  "Severity": "Low"
+ },
+ "header_chunk": "DOC-IR-0056#c0",
+ "chunks": [
+  "DOC-IR-0056#c0",
+  "DOC-IR-0056#c1"
+ ],
+ "title": "Level 1 South AHU High Supply Air Temperature",
+ "summary": "The AHU serving Level 1 South alarmed with high supply air temperature, abnormal coil water use and simultaneous heating and cooling, and no component fault was identified before the unit was reset and put on watch.",
+ "asset_mentions": [
+  {
+   "text": "the AHU on level 1 that serves the South side",
+   "chunk_id": "DOC-IR-0056#c0",
+   "role": "affected",
+   "confidence": 0.95,
+   "span_start": 292,
+   "span_end": 337,
+   "span_match": 1.0
+  }
+ ],
+ "symptoms": [
+  {
+   "symptom_id": "SYM-ZONE-HOT",
+   "text": "the space being warm and stuffy",
+   "chunk_id": "DOC-IR-0056#c0",
+   "confidence": 0.85,
+   "span_start": 239,
+   "span_end": 270,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-SAT-HIGH",
+   "text": "Supply air temp (SAT) sat well above setpoint and stayed there",
+   "chunk_id": "DOC-IR-0056#c0",
+   "confidence": 0.95,
+   "span_start": 352,
+   "span_end": 414,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-ENERGY",
+   "text": "The meter showed abnormal coil water consumption",
+   "chunk_id": "DOC-IR-0056#c0",
+   "confidence": 0.9,
+   "span_start": 416,
+   "span_end": 464,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-SIMUL",
+   "text": "Heating and cooling were both active at the same time",
+   "chunk_id": "DOC-IR-0056#c0",
+   "confidence": 0.95,
+   "span_start": 466,
+   "span_end": 519,
+   "span_match": 1.0
+  }
+ ],
+ "root_cause": {
+  "status": "unknown",
+  "failure_mode_id": "UNKNOWN",
+  "text": "Under investigation. Nothing obvious found on site.",
+  "chunk_id": "DOC-IR-0056#c1",
+  "confidence": 0.9,
+  "span_start": 395,
+  "span_end": 446,
+  "span_match": 1.0
+ },
+ "wo_references": [],
+ "actions": [
+  {
+   "text": "Acknowledged the alarm in the BMS within 15 minutes.",
+   "chunk_id": "DOC-IR-0056#c1",
+   "span_start": 19,
+   "span_end": 71,
+   "span_match": 1.0
+  },
+  {
+   "text": "Checked the AHU status, mode and recent trends.",
+   "chunk_id": "DOC-IR-0056#c1",
+   "span_start": 74,
+   "span_end": 121,
+   "span_match": 1.0
+  },
+  {
+   "text": "Walked the served zones and recorded occupant complaints.",
+   "chunk_id": "DOC-IR-0056#c1",
+   "span_start": 124,
+   "span_end": 181,
+   "span_match": 1.0
+  },
+  {
+   "text": "Escalated to the relevant fault procedure if a component fault was identified.",
+   "chunk_id": "DOC-IR-0056#c1",
+   "span_start": 184,
+   "span_end": 262,
+   "span_match": 1.0
+  },
+  {
+   "text": "Reset the unit and monitored it for 24 hours since no fault was found.",
+   "chunk_id": "DOC-IR-0056#c1",
+   "span_start": 265,
+   "span_end": 335,
+   "span_match": 1.0
+  },
+  {
+   "text": "Recorded findings in the incident report.",
+   "chunk_id": "DOC-IR-0056#c1",
+   "span_start": 338,
+   "span_end": 379,
+   "span_match": 1.0
+  }
+ ]
+}

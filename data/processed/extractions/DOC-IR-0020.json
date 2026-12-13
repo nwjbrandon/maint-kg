@@ -1,0 +1,124 @@
+{
+ "doc_id": "DOC-IR-0020",
+ "type": "incident_report",
+ "sha256": "4513daa67e2f56a4a5ed8b443f00d7558b066b42db90c81b7b7b460ca62e4042",
+ "prompt_version": "extract_incident.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Report No.": "IR-0020",
+  "Date/Time": "2025-07-01 13:04",
+  "Location": "Level 1 North",
+  "Reported by": "A. Kowalski (Facilities Day Shift)",
+  "Severity": "Low"
+ },
+ "header_chunk": "DOC-IR-0020#c0",
+ "chunks": [
+  "DOC-IR-0020#c0",
+  "DOC-IR-0020#c1",
+  "DOC-IR-0020#c2"
+ ],
+ "title": "AHU 1 supply air sensor bias causing warm gate",
+ "summary": "Warm, stuffy conditions at Gate 1N-1 were traced to A.H.U. 1's supply air temperature sensor reading 2\u00b0C high, and the sensor was recalibrated or replaced.",
+ "asset_mentions": [
+  {
+   "text": "A.H.U. 1",
+   "chunk_id": "DOC-IR-0020#c0",
+   "role": "affected",
+   "confidence": 0.95,
+   "span_start": 313,
+   "span_end": 321,
+   "span_match": 1.0
+  }
+ ],
+ "symptoms": [
+  {
+   "symptom_id": "SYM-ZONE-HOT",
+   "text": "zone temps crept up to 78-79\u00b0F",
+   "chunk_id": "DOC-IR-0020#c0",
+   "confidence": 0.9,
+   "span_start": 474,
+   "span_end": 504,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-SENSOR",
+   "text": "the BMS reading disagreed with a handheld thermometer by a few degrees",
+   "chunk_id": "DOC-IR-0020#c0",
+   "confidence": 0.85,
+   "span_start": 380,
+   "span_end": 450,
+   "span_match": 1.0
+  }
+ ],
+ "root_cause": {
+  "status": "stated",
+  "failure_mode_id": "FM-SAT-BIAS",
+  "text": "The supply air temperature sensor was biased by +2\u00b0C, so the controls were working from an incorrect reading.",
+  "chunk_id": "DOC-IR-0020#c2",
+  "confidence": 0.97,
+  "span_start": 14,
+  "span_end": 123,
+  "span_match": 1.0
+ },
+ "wo_references": [
+  {
+   "wo_id": "WO-10085",
+   "text": "WO-10085",
+   "chunk_id": "DOC-IR-0020#c2",
+   "span_start": 160,
+   "span_end": 168,
+   "span_match": 1.0
+  }
+ ],
+ "actions": [
+  {
+   "text": "Acknowledged the alarm and trended supply air temperature against setpoint for the last 24 hours.",
+   "chunk_id": "DOC-IR-0020#c1",
+   "span_start": 19,
+   "span_end": 116,
+   "span_match": 1.0
+  },
+  {
+   "text": "Measured discharge air temperature with a calibrated probe at the sensor location.",
+   "chunk_id": "DOC-IR-0020#c1",
+   "span_start": 119,
+   "span_end": 201,
+   "span_match": 1.0
+  },
+  {
+   "text": "Switched the cooling valve loop to a fixed position under supervision, since the difference exceeded 1\u00b0C.",
+   "chunk_id": "DOC-IR-0020#c1",
+   "span_start": 204,
+   "span_end": 309,
+   "span_match": 1.0
+  },
+  {
+   "text": "Applied lockout/tagout before opening the duct access panel.",
+   "chunk_id": "DOC-IR-0020#c1",
+   "span_start": 312,
+   "span_end": 372,
+   "span_match": 1.0
+  },
+  {
+   "text": "Recalibrated or replaced the sensor and recorded as-found/as-left values.",
+   "chunk_id": "DOC-IR-0020#c1",
+   "span_start": 375,
+   "span_end": 448,
+   "span_match": 1.0
+  },
+  {
+   "text": "Restored automatic control and confirmed SAT held setpoint within \u00b11\u00b0C.",
+   "chunk_id": "DOC-IR-0020#c1",
+   "span_start": 451,
+   "span_end": 522,
+   "span_match": 1.0
+  },
+  {
+   "text": "Raised a CM work order and closed the incident.",
+   "chunk_id": "DOC-IR-0020#c1",
+   "span_start": 525,
+   "span_end": 572,
+   "span_match": 1.0
+  }
+ ]
+}

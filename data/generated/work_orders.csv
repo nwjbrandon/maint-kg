@@ -1,0 +1,283 @@
+wo_id,asset_id,wo_type,opened,closed,assigned_to,assigned_name,priority,status,text
+WO-10001,AHU-01-FLT,PM,2024-12-02 14:45,2024-12-02 16:45,TEAM-DAY,Facilities Day Shift,P4,CLOSED,pm qtr filt chg ok
+WO-10002,AHU-03-FLT,PM,2024-12-08 07:45,2024-12-08 12:10,TEAM-DAY,Facilities Day Shift,P4,CLOSED,pm qtr filt chg ok
+WO-10003,AHU-04-FLT,PM,2024-12-15 13:45,2024-12-15 17:07,TEAM-DAY,Facilities Day Shift,P4,CLOSED,"flt chg, dp ok after"
+WO-10004,AHU-02-SF,CM,2024-12-15 17:01,2024-12-16 15:18,TEAM-NIGHT,Facilities Night Shift,P3,CLOSED,sf belt squeal - rplc belt
+WO-10005,AHU-06-FLT,PM,2024-12-22 10:00,2024-12-22 15:52,TEAM-DAY,Facilities Day Shift,P4,CLOSED,replaced pre filt + bag filt
+WO-10006,AHU-04,CM,2024-12-23 22:21,2024-12-26 12:41,TEAM-NIGHT,Facilities Night Shift,P1,CLOSED,"cal sat sensor, offset corrected"
+WO-10007,AHU-05-FLT,PM,2024-12-26 10:00,2024-12-26 13:03,VEN-01,Coolair Mechanical Services,P4,CLOSED,"flt chg, dp ok after"
+WO-10008,AHU-02-FLT,PM,2024-12-27 07:45,2024-12-27 09:49,TEAM-DAY,Facilities Day Shift,P4,CLOSED,rplc filt
+WO-10009,AHU-06,INSP,2025-01-12 07:15,2025-01-12 08:24,TEAM-NIGHT,Facilities Night Shift,P4,CLOSED,"belt tension chk, ok"
+WO-10010,AHU-02,INSP,2025-01-12 08:00,2025-01-12 09:46,TEAM-DAY,Facilities Day Shift,P4,CLOSED,insp ahu - no defects
+WO-10011,AHU-01,INSP,2025-01-12 10:00,2025-01-12 11:56,TEAM-NIGHT,Facilities Night Shift,P4,CLOSED,"monthly insp ahu, minor noise sf"
+WO-10012,AHU-05,INSP,2025-01-12 14:30,2025-01-12 16:05,TEAM-NIGHT,Facilities Night Shift,P4,CLOSED,insp ahu - no defects
+WO-10013,AHU-04,INSP,2025-01-15 09:15,2025-01-15 11:13,TEAM-DAY,Facilities Day Shift,P4,CLOSED,insp ahu - drain pan ok
+WO-10014,AHU-03,INSP,2025-01-25 13:45,2025-01-25 15:12,TEAM-NIGHT,Facilities Night Shift,P4,CLOSED,"monthly insp ahu, minor noise sf"
+WO-10015,AHU-06-CC,PM,2025-01-29 16:57,2025-01-29 19:02,VEN-02,Brightline HVAC Ltd,P4,CLOSED,"exercise ccv/hcv, chk actr"
+WO-10016,AHU-06-OATS,PM,2025-02-03 15:12,2025-02-03 16:22,VEN-02,Brightline HVAC Ltd,P4,CLOSED,chk oat sensor vs ref
+WO-10017,AHU-03-OAD,CM,2025-02-03 19:10,2025-02-05 04:10,VEN-02,Brightline HVAC Ltd,P3,CLOSED,"chk ahu op after complaint, no fault found"
+WO-10018,AHU-06-OAD,PM,2025-02-04 09:30,2025-02-04 11:50,VEN-02,Brightline HVAC Ltd,P4,CLOSED,pm dampers - stroke test ok
+WO-10019,AHU-06,CM,2025-02-05 09:29,2025-02-08 01:20,VEN-01,Coolair Mechanical Services,P3,CLOSED,ccv passing @0% - rplc valve seat
+WO-10020,AHU-03-CC,PM,2025-02-05 15:21,2025-02-05 18:08,VEN-03,Polar Controls Pte,P4,CLOSED,valve actr pm - stroke ok
+WO-10021,AHU-02-HC,CM,2025-02-05 20:01,2025-02-06 17:07,VEN-01,Coolair Mechanical Services,P3,CLOSED,"attend ahu alarm, nff"
+WO-10022,AHU-02-OAD,PM,2025-02-08 08:00,2025-02-08 11:51,VEN-02,Brightline HVAC Ltd,P4,CLOSED,"chk oa dmpr actr, lube linkage"
+WO-10023,AHU-04-OAD,PM,2025-02-08 10:00,2025-02-08 12:57,VEN-02,Brightline HVAC Ltd,P4,CLOSED,pm dampers - stroke test ok
+WO-10024,AHU-02,CM,2025-02-12 15:48,2025-02-17 07:44,VEN-01,Coolair Mechanical Services,P1,CLOSED,hw valve jammed freed + exercised
+WO-10025,AHU-03-CC,CM,2025-02-13 01:14,2025-02-15 00:43,VEN-01,Coolair Mechanical Services,P2,CLOSED,chw valve actr seized rplc
+WO-10026,AHU-06,CM,2025-02-13 14:42,2025-02-14 10:39,VEN-03,Polar Controls Pte,P3,CLOSED,"chk oat sensor vs ref, adj offset"
+WO-10027,AHU-03-OAD,PM,2025-02-19 10:30,2025-02-19 14:12,VEN-02,Brightline HVAC Ltd,P4,CLOSED,"chk oa dmpr actr, lube linkage"
+WO-10028,AHU-01-OAD,PM,2025-02-22 07:30,2025-02-22 11:01,VEN-02,Brightline HVAC Ltd,P4,CLOSED,"insp oa/ra dmpr, adj linkage"
+WO-10029,AHU-05-OAD,PM,2025-02-22 08:45,2025-02-22 10:49,VEN-02,Brightline HVAC Ltd,P4,CLOSED,"insp oa/ra dmpr, adj linkage"
+WO-10030,AHU-06,CM,2025-02-23 23:06,2025-02-26 09:31,VEN-02,Brightline HVAC Ltd,P2,CLOSED,oat snsr reading off - rplc snsr
+WO-10031,AHU-02-FLT,PM,2025-03-05 10:00,2025-03-05 14:15,VEN-01,Coolair Mechanical Services,P4,CLOSED,"flt chg, dp ok after"
+WO-10032,AHU-01,INSP,2025-03-07 10:45,2025-03-07 12:25,TEAM-DAY,Facilities Day Shift,P4,CLOSED,"monthly insp ahu, minor noise sf"
+WO-10033,AHU-03,CM,2025-03-08 01:28,2025-03-10 21:08,VEN-01,Coolair Mechanical Services,P3,CLOSED,ccv stuck - freed + exercised
+WO-10034,AHU-03,INSP,2025-03-09 14:00,2025-03-09 15:09,TEAM-DAY,Facilities Day Shift,P4,CLOSED,insp ahu - no defects
+WO-10035,VAV-06-1,CM,2025-03-10 22:27,2025-03-12 21:18,TEAM-NIGHT,Facilities Night Shift,P3,CLOSED,vav dmpr actr fail rplc
+WO-10036,AHU-05-FLT,PM,2025-03-11 13:15,2025-03-11 17:50,TEAM-DAY,Facilities Day Shift,P4,CLOSED,"flt chg, dp ok after"
+WO-10037,AHU-01-FLT,PM,2025-03-14 09:45,2025-03-14 14:32,TEAM-DAY,Facilities Day Shift,P4,CLOSED,pm qtr filt chg ok
+WO-10038,AHU-04,INSP,2025-03-16 07:15,2025-03-16 08:45,TEAM-NIGHT,Facilities Night Shift,P4,CLOSED,insp ahu - no defects
+WO-10039,AHU-01-SF,CM,2025-03-17 10:32,2025-03-18 21:22,TEAM-NIGHT,Facilities Night Shift,P3,CLOSED,sf belt squeal - rplc belt
+WO-10040,AHU-06-FLT,PM,2025-03-19 08:45,2025-03-19 14:07,TEAM-DAY,Facilities Day Shift,P4,CLOSED,rplc filt
+WO-10041,AHU-03-FLT,PM,2025-03-20 14:00,2025-03-20 19:47,VEN-01,Coolair Mechanical Services,P4,CLOSED,pm qtr filt chg ok
+WO-10042,AHU-06,INSP,2025-03-20 14:30,2025-03-20 15:31,TEAM-NIGHT,Facilities Night Shift,P4,CLOSED,"monthly insp ahu, minor noise sf"
+WO-10043,AHU-02,INSP,2025-03-23 09:30,2025-03-23 10:40,TEAM-DAY,Facilities Day Shift,P4,CLOSED,"belt tension chk, ok"
+WO-10044,AHU-05,INSP,2025-03-23 09:45,2025-03-23 10:52,TEAM-DAY,Facilities Day Shift,P4,CLOSED,insp ahu - no defects
+WO-10045,AHU-04-FLT,PM,2025-03-23 10:45,2025-03-23 16:42,TEAM-DAY,Facilities Day Shift,P4,CLOSED,pm qtr filt chg ok
+WO-10046,AHU-03-SATS,CM,2025-03-24 22:24,2025-03-25 16:32,VEN-02,Brightline HVAC Ltd,P3,CLOSED,"attend ahu alarm, nff"
+WO-10047,AHU-01-OAD,PM,2025-03-29 00:52,2025-03-29 04:07,VEN-02,Brightline HVAC Ltd,P4,CLOSED,"insp oa/ra dmpr, adj linkage"
+WO-10048,AHU-01,CM,2025-04-03 01:30,2025-04-07 14:30,VEN-02,Brightline HVAC Ltd,P1,CLOSED,oa dmpr stuck - rplc actr
+WO-10049,AHU-03-CC,PM,2025-04-06 07:45,2025-04-06 14:00,VEN-01,Coolair Mechanical Services,P4,CLOSED,"chem clean cooling coil, drain pan cln"
+WO-10050,AHU-02-CC,PM,2025-04-10 07:00,2025-04-10 15:38,VEN-01,Coolair Mechanical Services,P4,CLOSED,"chem clean cooling coil, drain pan cln"
+WO-10051,AHU-05-CC,PM,2025-04-10 10:00,2025-04-10 14:29,VEN-01,Coolair Mechanical Services,P4,CLOSED,"chem clean cooling coil, drain pan cln"
+WO-10052,AHU-06-CC,PM,2025-04-11 09:00,2025-04-11 13:54,VEN-01,Coolair Mechanical Services,P4,CLOSED,cln cc fins
+WO-10053,AHU-01-CC,PM,2025-04-13 13:00,2025-04-13 18:31,VEN-01,Coolair Mechanical Services,P4,CLOSED,cln cc fins
+WO-10054,AHU-04-CC,PM,2025-04-15 07:45,2025-04-15 11:49,VEN-01,Coolair Mechanical Services,P4,CLOSED,cln cc fins
+WO-10055,AHU-04-CC,PM,2025-04-17 11:34,2025-04-17 12:50,VEN-02,Brightline HVAC Ltd,P4,CLOSED,"chk chw valve actr, adj"
+WO-10056,AHU-04-CC,CM,2025-04-29 16:30,2025-05-01 06:17,VEN-01,Coolair Mechanical Services,P1,CLOSED,ccv stuck - freed + exercised
+WO-10057,AHU-06-OATS,PM,2025-05-03 08:00,2025-05-03 09:11,VEN-02,Brightline HVAC Ltd,P4,CLOSED,chk oat sensor vs ref
+WO-10058,AHU-01,INSP,2025-05-07 13:45,2025-05-07 15:32,TEAM-DAY,Facilities Day Shift,P4,CLOSED,insp ahu - no defects
+WO-10059,AHU-03-OATS,PM,2025-05-10 07:15,2025-05-10 08:49,VEN-03,Polar Controls Pte,P4,CLOSED,sensor cal - sat/oat ok
+WO-10060,AHU-05-OAD,PM,2025-05-13 02:33,2025-05-13 05:51,VEN-02,Brightline HVAC Ltd,P4,CLOSED,"chk oa dmpr actr, lube linkage"
+WO-10061,AHU-05-SATS,PM,2025-05-13 10:30,2025-05-13 12:50,VEN-03,Polar Controls Pte,P4,CLOSED,sensor cal - sat/oat ok
+WO-10062,AHU-02-OATS,PM,2025-05-13 14:15,2025-05-13 15:24,VEN-02,Brightline HVAC Ltd,P4,CLOSED,cal sat snsr
+WO-10063,AHU-03-CC,CM,2025-05-13 14:30,2025-05-14 04:26,VEN-01,Coolair Mechanical Services,P3,CLOSED,ccv passing @0% - rplc valve seat
+WO-10064,AHU-06,INSP,2025-05-14 10:30,2025-05-14 11:39,TEAM-NIGHT,Facilities Night Shift,P4,CLOSED,"monthly insp ahu, minor noise sf"
+WO-10065,AHU-03,INSP,2025-05-15 07:15,2025-05-15 09:10,TEAM-DAY,Facilities Day Shift,P4,CLOSED,insp ahu - drain pan ok
+WO-10066,AHU-03-OATS,CM,2025-05-18 11:18,2025-05-20 12:35,VEN-02,Brightline HVAC Ltd,P3,CLOSED,oa temp sensor faulty rplc + cal
+WO-10067,AHU-05,CM,2025-05-18 13:27,2025-05-22 12:55,TEAM-NIGHT,Facilities Night Shift,P2,CLOSED,"chk ahu op after complaint, no fault found"
+WO-10068,AHU-04,INSP,2025-05-20 14:45,2025-05-20 16:23,TEAM-NIGHT,Facilities Night Shift,P4,CLOSED,insp ahu - drain pan ok
+WO-10069,AHU-04-OATS,PM,2025-05-21 08:00,2025-05-21 09:56,VEN-03,Polar Controls Pte,P4,CLOSED,chk oat sensor vs ref
+WO-10070,AHU-02,INSP,2025-05-23 09:00,2025-05-23 10:47,TEAM-DAY,Facilities Day Shift,P4,CLOSED,"monthly insp ahu, minor noise sf"
+WO-10071,AHU-05,INSP,2025-05-24 14:15,2025-05-24 16:08,TEAM-DAY,Facilities Day Shift,P4,CLOSED,insp ahu - drain pan ok
+WO-10072,AHU-01-OATS,PM,2025-05-26 13:30,2025-05-26 15:25,VEN-03,Polar Controls Pte,P4,CLOSED,sensor cal - sat/oat ok
+WO-10073,AHU-03-FLT,PM,2025-06-04 13:15,2025-06-04 17:50,VEN-01,Coolair Mechanical Services,P4,CLOSED,pm qtr filt chg ok
+WO-10074,AHU-01,CM,2025-06-06 21:30,2025-06-08 16:04,VEN-02,Brightline HVAC Ltd,P2,CLOSED,"oad actuator fail rplc, stroke test ok"
+WO-10075,AHU-06-FLT,CM,2025-06-07 02:52,2025-06-07 06:19,VEN-01,Coolair Mechanical Services,P3,CLOSED,flt dp hi - chg early
+WO-10076,AHU-01-FLT,PM,2025-06-10 13:30,2025-06-10 15:52,VEN-01,Coolair Mechanical Services,P4,CLOSED,replaced pre filt + bag filt
+WO-10077,AHU-03-OAD,CM,2025-06-10 22:58,2025-06-14 11:38,TEAM-DAY,Facilities Day Shift,P3,CLOSED,"oad actuator fail rplc, stroke test ok"
+WO-10078,AHU-04-FLT,PM,2025-06-11 14:45,2025-06-11 20:14,VEN-01,Coolair Mechanical Services,P4,CLOSED,rplc filt
+WO-10079,AHU-02-FLT,PM,2025-06-18 10:30,2025-06-18 12:46,TEAM-DAY,Facilities Day Shift,P4,CLOSED,replaced pre filt + bag filt
+WO-10080,AHU-05-FLT,PM,2025-06-20 10:30,2025-06-20 12:37,VEN-01,Coolair Mechanical Services,P4,CLOSED,pm qtr filt chg ok
+WO-10081,AHU-05,CM,2025-06-23 16:19,2025-06-24 19:42,VEN-02,Brightline HVAC Ltd,P2,CLOSED,"oa dmpr linkage seized, freed + lube"
+WO-10082,AHU-06-FLT,PM,2025-06-25 13:00,2025-06-25 18:32,VEN-01,Coolair Mechanical Services,P4,CLOSED,pm qtr filt chg ok
+WO-10083,AHU-02-SATS,PM,2025-06-30 19:07,2025-06-30 21:07,VEN-02,Brightline HVAC Ltd,P4,CLOSED,cal sat snsr
+WO-10084,AHU-02,INSP,2025-07-01 10:45,2025-07-01 11:51,TEAM-NIGHT,Facilities Night Shift,P4,CLOSED,insp ahu - drain pan ok
+WO-10085,AHU-01,CM,2025-07-02 07:46,2025-07-07 06:30,VEN-02,Brightline HVAC Ltd,P3,CLOSED,"cal sat sensor, offset corrected"
+WO-10086,AHU-03,INSP,2025-07-03 07:15,2025-07-03 09:02,TEAM-NIGHT,Facilities Night Shift,P4,CLOSED,insp ahu - drain pan ok
+WO-10087,AHU-03-CC,CM,2025-07-03 21:31,2025-07-07 20:06,TEAM-DAY,Facilities Day Shift,P2,CLOSED,"chw valve leak by, rplc valve"
+WO-10088,AHU-01,INSP,2025-07-08 08:15,2025-07-08 09:16,TEAM-DAY,Facilities Day Shift,P4,CLOSED,insp ahu - drain pan ok
+WO-10089,AHU-04,INSP,2025-07-08 14:30,2025-07-08 16:29,TEAM-DAY,Facilities Day Shift,P4,CLOSED,insp ahu - drain pan ok
+WO-10090,AHU-05,INSP,2025-07-15 10:15,2025-07-15 12:06,TEAM-DAY,Facilities Day Shift,P4,CLOSED,"monthly insp ahu, minor noise sf"
+WO-10091,AHU-06-OAD,CM,2025-07-16 20:58,2025-07-21 08:45,VEN-02,Brightline HVAC Ltd,P3,CLOSED,"oa dmpr linkage seized, freed + lube"
+WO-10092,AHU-06,INSP,2025-07-25 13:00,2025-07-25 14:40,TEAM-NIGHT,Facilities Night Shift,P4,CLOSED,insp ahu - drain pan ok
+WO-10093,AHU-03-OAD,PM,2025-08-04 10:30,2025-08-04 14:35,VEN-02,Brightline HVAC Ltd,P4,CLOSED,pm dampers - stroke test ok
+WO-10094,AHU-04-OAD,PM,2025-08-04 14:00,2025-08-04 17:19,VEN-02,Brightline HVAC Ltd,P4,CLOSED,"insp oa/ra dmpr, adj linkage"
+WO-10095,AHU-05-RF,CM,2025-08-05 09:49,2025-08-05 19:18,VEN-01,Coolair Mechanical Services,P3,CLOSED,rf vfd fault reset
+WO-10096,AHU-03-CC,PM,2025-08-16 09:18,2025-08-16 13:12,VEN-01,Coolair Mechanical Services,P4,CLOSED,"exercise ccv/hcv, chk actr"
+WO-10097,AHU-05-OAD,PM,2025-08-18 14:30,2025-08-18 16:40,VEN-02,Brightline HVAC Ltd,P4,CLOSED,pm dampers - stroke test ok
+WO-10098,AHU-01-OAD,PM,2025-08-20 07:45,2025-08-20 10:59,VEN-02,Brightline HVAC Ltd,P4,CLOSED,"insp oa/ra dmpr, adj linkage"
+WO-10099,AHU-03,CM,2025-08-21 08:07,2025-08-25 08:36,VEN-01,Coolair Mechanical Services,P3,CLOSED,"chw valve leak by, rplc valve"
+WO-10100,AHU-04-SATS,CM,2025-08-22 04:51,2025-08-26 08:14,VEN-02,Brightline HVAC Ltd,P3,CLOSED,"cal sat sensor, offset corrected"
+WO-10101,AHU-06-OAD,PM,2025-08-22 10:45,2025-08-22 14:34,VEN-02,Brightline HVAC Ltd,P4,CLOSED,pm dampers - stroke test ok
+WO-10102,AHU-02-OAD,PM,2025-08-23 08:45,2025-08-23 11:16,VEN-02,Brightline HVAC Ltd,P4,CLOSED,"insp oa/ra dmpr, adj linkage"
+WO-10103,AHU-05,INSP,2025-09-02 09:15,2025-09-02 11:14,TEAM-DAY,Facilities Day Shift,P4,CLOSED,insp ahu - no defects
+WO-10104,AHU-03-HC,CM,2025-09-03 19:23,2025-09-06 03:06,VEN-01,Coolair Mechanical Services,P3,CLOSED,"chk ahu op after complaint, no fault found"
+WO-10105,AHU-05-FLT,PM,2025-09-07 07:45,2025-09-07 10:07,VEN-01,Coolair Mechanical Services,P4,CLOSED,rplc filt
+WO-10106,AHU-06-FLT,PM,2025-09-09 08:00,2025-09-09 11:22,VEN-01,Coolair Mechanical Services,P4,CLOSED,replaced pre filt + bag filt
+WO-10107,AHU-01-OAD,CM,2025-09-09 08:26,2025-09-13 17:21,VEN-02,Brightline HVAC Ltd,P3,CLOSED,"oa dmpr linkage seized, freed + lube"
+WO-10108,AHU-04-FLT,PM,2025-09-10 07:00,2025-09-10 10:17,VEN-01,Coolair Mechanical Services,P4,CLOSED,replaced pre filt + bag filt
+WO-10109,AHU-02,INSP,2025-09-11 08:00,2025-09-11 09:16,TEAM-NIGHT,Facilities Night Shift,P4,CLOSED,"belt tension chk, ok"
+WO-10110,AHU-04,INSP,2025-09-12 09:45,2025-09-12 10:53,TEAM-NIGHT,Facilities Night Shift,P4,CLOSED,"belt tension chk, ok"
+WO-10111,CH-01,INSP,2025-09-13 09:46,2025-09-13 15:05,VEN-01,Coolair Mechanical Services,P4,CLOSED,chiller insp - ok
+WO-10112,AHU-03,INSP,2025-09-14 14:30,2025-09-14 16:06,TEAM-DAY,Facilities Day Shift,P4,CLOSED,insp ahu - no defects
+WO-10113,AHU-03-FLT,PM,2025-09-17 13:45,2025-09-17 17:30,TEAM-DAY,Facilities Day Shift,P4,CLOSED,rplc filt
+WO-10114,AHU-01-FLT,PM,2025-09-19 08:45,2025-09-19 12:43,VEN-01,Coolair Mechanical Services,P4,CLOSED,pm qtr filt chg ok
+WO-10115,AHU-02-FLT,PM,2025-09-21 09:45,2025-09-21 13:36,TEAM-DAY,Facilities Day Shift,P4,CLOSED,replaced pre filt + bag filt
+WO-10116,AHU-01,INSP,2025-09-21 14:00,2025-09-21 15:53,TEAM-DAY,Facilities Day Shift,P4,CLOSED,insp ahu - drain pan ok
+WO-10117,AHU-06,INSP,2025-09-22 14:45,2025-09-22 16:16,TEAM-NIGHT,Facilities Night Shift,P4,CLOSED,insp ahu - no defects
+WO-10118,AHU-05,CM,2025-09-28 18:13,2025-10-02 00:10,VEN-01,Coolair Mechanical Services,P3,CLOSED,ccv passing @0% - rplc valve seat
+WO-10119,AHU-04-CC,PM,2025-10-06 08:00,2025-10-06 15:02,VEN-01,Coolair Mechanical Services,P4,CLOSED,coil wash cc + hc
+WO-10120,AHU-01-CC,PM,2025-10-08 08:45,2025-10-08 13:00,VEN-01,Coolair Mechanical Services,P4,CLOSED,cln cc fins
+WO-10121,AHU-06-CC,PM,2025-10-08 10:00,2025-10-08 14:02,VEN-01,Coolair Mechanical Services,P4,CLOSED,coil wash cc + hc
+WO-10122,AHU-03-CC,PM,2025-10-08 14:00,2025-10-08 22:59,VEN-01,Coolair Mechanical Services,P4,CLOSED,"chem clean cooling coil, drain pan cln"
+WO-10123,AHU-03-HC,PM,2025-10-23 23:22,2025-10-24 01:13,VEN-02,Brightline HVAC Ltd,P4,CLOSED,valve actr pm - stroke ok
+WO-10124,AHU-02-CC,PM,2025-10-25 10:45,2025-10-25 16:25,VEN-01,Coolair Mechanical Services,P4,CLOSED,coil wash cc + hc
+WO-10125,AHU-05-CC,PM,2025-10-27 13:15,2025-10-27 20:10,VEN-01,Coolair Mechanical Services,P4,CLOSED,cln cc fins
+WO-10126,AHU-03,CM,2025-10-29 22:15,2025-11-02 00:43,VEN-01,Coolair Mechanical Services,P3,CLOSED,hcv letting by - rplc seat
+WO-10127,AHU-06-OATS,CM,2025-11-02 10:53,2025-11-04 11:17,VEN-02,Brightline HVAC Ltd,P3,CLOSED,oa temp sensor faulty rplc + cal
+WO-10128,AHU-02,CM,2025-11-03 01:41,2025-11-06 22:12,VEN-01,Coolair Mechanical Services,P3,CLOSED,hw valve passing rplc
+WO-10129,AHU-01,INSP,2025-11-04 10:15,2025-11-04 12:03,TEAM-NIGHT,Facilities Night Shift,P4,CLOSED,insp ahu - drain pan ok
+WO-10130,AHU-06,INSP,2025-11-07 08:30,2025-11-07 09:47,TEAM-DAY,Facilities Day Shift,P4,CLOSED,insp ahu - no defects
+WO-10131,AHU-04-SATS,PM,2025-11-08 05:21,2025-11-08 08:17,VEN-02,Brightline HVAC Ltd,P4,CLOSED,cal sat snsr
+WO-10132,AHU-05,INSP,2025-11-11 08:00,2025-11-11 09:16,TEAM-DAY,Facilities Day Shift,P4,CLOSED,"belt tension chk, ok"
+WO-10133,AHU-02,INSP,2025-11-11 08:45,2025-11-11 09:57,TEAM-NIGHT,Facilities Night Shift,P4,CLOSED,"monthly insp ahu, minor noise sf"
+WO-10134,AHU-03-CC,CM,2025-11-15 07:24,2025-11-20 02:50,VEN-01,Coolair Mechanical Services,P2,CLOSED,cc valve stuck part open rplc actr
+WO-10135,AHU-04-SATS,CM,2025-11-15 23:59,2025-11-19 21:53,VEN-02,Brightline HVAC Ltd,P2,CLOSED,"chk ahu op after complaint, no fault found"
+WO-10136,AHU-04,INSP,2025-11-20 14:15,2025-11-20 15:44,TEAM-DAY,Facilities Day Shift,P4,CLOSED,"belt tension chk, ok"
+WO-10137,CH-01,INSP,2025-11-24 15:30,2025-11-24 19:18,VEN-01,Coolair Mechanical Services,P4,CLOSED,chiller insp - ok
+WO-10138,BLR-01,INSP,2025-11-25 09:34,2025-11-25 13:53,VEN-01,Coolair Mechanical Services,P4,CLOSED,plant rounds - no issue
+WO-10139,AHU-03,INSP,2025-11-27 09:00,2025-11-27 10:45,TEAM-DAY,Facilities Day Shift,P4,CLOSED,insp ahu - drain pan ok
+WO-10140,AHU-03-HC,PM,2025-11-28 16:02,2025-11-28 17:32,VEN-01,Coolair Mechanical Services,P4,CLOSED,"chk chw valve actr, adj"
+WO-10141,BLR-01,INSP,2025-12-05 10:22,2025-12-05 14:22,VEN-01,Coolair Mechanical Services,P4,CLOSED,chiller insp - ok
+WO-10142,AHU-03-HC,CM,2025-12-05 19:28,2025-12-08 08:27,VEN-01,Coolair Mechanical Services,P3,CLOSED,htg coil valve leak rebuild
+WO-10143,AHU-02-FLT,PM,2025-12-09 13:30,2025-12-09 17:43,TEAM-DAY,Facilities Day Shift,P4,CLOSED,pm qtr filt chg ok
+WO-10144,AHU-04-FLT,PM,2025-12-15 14:30,2025-12-15 18:20,TEAM-DAY,Facilities Day Shift,P4,CLOSED,rplc filt
+WO-10145,AHU-06-FLT,PM,2025-12-16 14:45,2025-12-16 17:27,VEN-01,Coolair Mechanical Services,P4,CLOSED,pm qtr filt chg ok
+WO-10146,AHU-03-FLT,PM,2025-12-17 14:45,2025-12-17 20:24,VEN-01,Coolair Mechanical Services,P4,CLOSED,"flt chg, dp ok after"
+WO-10147,AHU-05-FLT,PM,2025-12-18 09:15,2025-12-18 11:41,VEN-01,Coolair Mechanical Services,P4,CLOSED,pm qtr filt chg ok
+WO-10148,AHU-01-FLT,PM,2025-12-20 14:45,2025-12-20 20:04,TEAM-DAY,Facilities Day Shift,P4,CLOSED,"flt chg, dp ok after"
+WO-10149,VAV-03-3,CM,2025-12-30 01:02,2025-12-31 17:08,VEN-01,Coolair Mechanical Services,P3,CLOSED,vav reheat valve stuck freed
+WO-10150,AHU-05-FLT,CM,2025-12-31 10:43,2026-01-01 07:11,TEAM-DAY,Facilities Day Shift,P3,CLOSED,flt dp hi - chg early
+WO-10151,AHU-05,INSP,2026-01-01 09:15,2026-01-01 10:50,TEAM-DAY,Facilities Day Shift,P4,CLOSED,"belt tension chk, ok"
+WO-10152,AHU-05,CM,2026-01-03 04:46,2026-01-03 18:57,VEN-02,Brightline HVAC Ltd,P2,CLOSED,oa temp sensor faulty rplc + cal
+WO-10153,AHU-02,INSP,2026-01-03 08:45,2026-01-03 10:14,TEAM-DAY,Facilities Day Shift,P4,CLOSED,insp ahu - drain pan ok
+WO-10154,AHU-02,CM,2026-01-05 07:45,2026-01-08 03:33,VEN-01,Coolair Mechanical Services,P1,CLOSED,chw valve actr seized rplc
+WO-10155,AHU-01,INSP,2026-01-06 14:45,2026-01-06 16:12,TEAM-DAY,Facilities Day Shift,P4,CLOSED,"monthly insp ahu, minor noise sf"
+WO-10156,AHU-06,INSP,2026-01-17 13:30,2026-01-17 14:34,TEAM-DAY,Facilities Day Shift,P4,CLOSED,insp ahu - drain pan ok
+WO-10157,AHU-04-OAD,CM,2026-01-20 18:18,2026-01-24 00:17,VEN-02,Brightline HVAC Ltd,P1,CLOSED,"oad actuator fail rplc, stroke test ok"
+WO-10158,AHU-03,INSP,2026-01-21 10:00,2026-01-21 11:28,TEAM-NIGHT,Facilities Night Shift,P4,CLOSED,"monthly insp ahu, minor noise sf"
+WO-10159,AHU-04,INSP,2026-01-26 10:30,2026-01-26 12:10,TEAM-DAY,Facilities Day Shift,P4,CLOSED,insp ahu - no defects
+WO-10160,AHU-06-OAD,PM,2026-02-01 10:00,2026-02-01 14:35,VEN-02,Brightline HVAC Ltd,P4,CLOSED,"insp oa/ra dmpr, adj linkage"
+WO-10161,AHU-03-RF,CM,2026-02-07 06:44,2026-02-09 03:55,TEAM-DAY,Facilities Day Shift,P3,CLOSED,rf vfd fault reset
+WO-10162,AHU-05-OAD,PM,2026-02-09 07:15,2026-02-09 11:28,VEN-02,Brightline HVAC Ltd,P4,CLOSED,"insp oa/ra dmpr, adj linkage"
+WO-10163,AHU-06-SF,CM,2026-02-11 05:40,2026-02-11 21:27,TEAM-DAY,Facilities Day Shift,P3,CLOSED,sf bearing noise - grease
+WO-10164,AHU-03-OAD,PM,2026-02-11 14:00,2026-02-11 18:34,VEN-02,Brightline HVAC Ltd,P4,CLOSED,pm dampers - stroke test ok
+WO-10165,AHU-04-HC,CM,2026-02-13 17:20,2026-02-15 00:47,VEN-01,Coolair Mechanical Services,P2,CLOSED,hcv stuck - rplc actr
+WO-10166,AHU-04-OAD,PM,2026-02-15 09:30,2026-02-15 13:25,VEN-02,Brightline HVAC Ltd,P4,CLOSED,pm dampers - stroke test ok
+WO-10167,AHU-02-OAD,PM,2026-02-21 14:45,2026-02-21 18:05,VEN-02,Brightline HVAC Ltd,P4,CLOSED,"chk oa dmpr actr, lube linkage"
+WO-10168,AHU-01-OAD,PM,2026-02-25 13:45,2026-02-25 17:37,VEN-02,Brightline HVAC Ltd,P4,CLOSED,pm dampers - stroke test ok
+WO-10169,AHU-03-CC,CM,2026-02-25 18:37,2026-02-28 14:36,VEN-01,Coolair Mechanical Services,P2,CLOSED,chw valve actr seized rplc
+WO-10170,AHU-06-HC,PM,2026-02-28 16:40,2026-02-28 19:49,VEN-03,Polar Controls Pte,P4,CLOSED,"chk chw valve actr, adj"
+WO-10171,AHU-02-FLT,PM,2026-03-03 09:15,2026-03-03 12:52,VEN-01,Coolair Mechanical Services,P4,CLOSED,replaced pre filt + bag filt
+WO-10172,AHU-06,INSP,2026-03-04 10:00,2026-03-04 11:57,TEAM-DAY,Facilities Day Shift,P4,CLOSED,insp ahu - drain pan ok
+WO-10173,AHU-05-FLT,PM,2026-03-04 14:00,2026-03-04 17:54,VEN-01,Coolair Mechanical Services,P4,CLOSED,rplc filt
+WO-10174,AHU-06-HC,CM,2026-03-07 10:03,2026-03-10 03:02,VEN-01,Coolair Mechanical Services,P3,CLOSED,"chk ahu op after complaint, no fault found"
+WO-10175,VAV-03-1,CM,2026-03-09 15:12,2026-03-10 15:01,VEN-01,Coolair Mechanical Services,P3,CLOSED,vav dmpr actr fail rplc
+WO-10176,AHU-05-CC,PM,2026-03-11 04:42,2026-03-11 08:12,VEN-02,Brightline HVAC Ltd,P4,CLOSED,"chk chw valve actr, adj"
+WO-10177,AHU-06-FLT,PM,2026-03-14 13:45,2026-03-14 18:35,VEN-01,Coolair Mechanical Services,P4,CLOSED,replaced pre filt + bag filt
+WO-10178,AHU-03-FLT,PM,2026-03-14 14:45,2026-03-14 17:54,VEN-01,Coolair Mechanical Services,P4,CLOSED,rplc filt
+WO-10179,AHU-01-FLT,PM,2026-03-15 07:30,2026-03-15 10:26,VEN-01,Coolair Mechanical Services,P4,CLOSED,replaced pre filt + bag filt
+WO-10180,AHU-03,INSP,2026-03-15 07:30,2026-03-15 08:45,TEAM-DAY,Facilities Day Shift,P4,CLOSED,insp ahu - drain pan ok
+WO-10181,AHU-05,INSP,2026-03-15 13:15,2026-03-15 15:11,TEAM-DAY,Facilities Day Shift,P4,CLOSED,"monthly insp ahu, minor noise sf"
+WO-10182,AHU-04,INSP,2026-03-16 07:15,2026-03-16 08:37,TEAM-NIGHT,Facilities Night Shift,P4,CLOSED,"monthly insp ahu, minor noise sf"
+WO-10183,VAV-04-2,CM,2026-03-16 21:30,2026-03-18 16:35,TEAM-DAY,Facilities Day Shift,P3,CLOSED,vav dmpr actr fail rplc
+WO-10184,AHU-01,INSP,2026-03-18 07:15,2026-03-18 08:24,TEAM-NIGHT,Facilities Night Shift,P4,CLOSED,"belt tension chk, ok"
+WO-10185,AHU-02,CM,2026-03-20 16:13,2026-03-23 00:25,VEN-02,Brightline HVAC Ltd,P2,CLOSED,"oa dmpr linkage seized, freed + lube"
+WO-10186,AHU-05-CC,CM,2026-03-20 18:49,2026-03-24 15:53,VEN-03,Polar Controls Pte,P2,CLOSED,cc valve stuck part open rplc actr
+WO-10187,AHU-02,INSP,2026-03-22 13:30,2026-03-22 14:58,TEAM-NIGHT,Facilities Night Shift,P4,CLOSED,insp ahu - drain pan ok
+WO-10188,AHU-04-FLT,PM,2026-03-23 09:45,2026-03-23 15:07,VEN-01,Coolair Mechanical Services,P4,CLOSED,"flt chg, dp ok after"
+WO-10189,CH-01,INSP,2026-03-23 16:35,2026-03-23 20:57,VEN-01,Coolair Mechanical Services,P4,CLOSED,"boiler insp, burner cln"
+WO-10190,AHU-06-OAD,CM,2026-03-27 13:25,2026-03-28 12:31,TEAM-DAY,Facilities Day Shift,P3,CLOSED,"oad actuator fail rplc, stroke test ok"
+WO-10191,AHU-05-FLT,CM,2026-04-03 13:52,2026-04-05 01:03,TEAM-NIGHT,Facilities Night Shift,P3,CLOSED,flt dp hi - chg early
+WO-10192,AHU-05-CC,PM,2026-04-15 14:00,2026-04-15 18:18,VEN-01,Coolair Mechanical Services,P4,CLOSED,coil wash cc + hc
+WO-10193,CH-01,INSP,2026-04-15 17:27,2026-04-15 22:54,VEN-01,Coolair Mechanical Services,P4,CLOSED,chiller insp - ok
+WO-10194,AHU-03-CC,PM,2026-04-17 07:45,2026-04-17 13:48,VEN-01,Coolair Mechanical Services,P4,CLOSED,cln cc fins
+WO-10195,BLR-01,INSP,2026-04-21 07:07,2026-04-21 09:53,VEN-01,Coolair Mechanical Services,P4,CLOSED,plant rounds - no issue
+WO-10196,AHU-01-CC,PM,2026-04-23 08:00,2026-04-23 14:04,VEN-01,Coolair Mechanical Services,P4,CLOSED,coil wash cc + hc
+WO-10197,AHU-04-CC,PM,2026-04-23 09:00,2026-04-23 17:53,VEN-01,Coolair Mechanical Services,P4,CLOSED,"chem clean cooling coil, drain pan cln"
+WO-10198,AHU-02-CC,PM,2026-04-24 13:30,2026-04-24 19:15,VEN-01,Coolair Mechanical Services,P4,CLOSED,coil wash cc + hc
+WO-10199,AHU-06-CC,PM,2026-04-27 14:30,2026-04-27 18:56,VEN-01,Coolair Mechanical Services,P4,CLOSED,cln cc fins
+WO-10200,AHU-03-OATS,PM,2026-05-01 03:55,2026-05-01 05:25,VEN-02,Brightline HVAC Ltd,P4,CLOSED,chk oat sensor vs ref
+WO-10201,AHU-04-CC,PM,2026-05-01 05:02,2026-05-01 06:58,VEN-02,Brightline HVAC Ltd,P4,CLOSED,"chk chw valve actr, adj"
+WO-10202,AHU-05,INSP,2026-05-03 09:15,2026-05-03 10:18,TEAM-NIGHT,Facilities Night Shift,P4,CLOSED,"monthly insp ahu, minor noise sf"
+WO-10203,AHU-02,INSP,2026-05-04 14:15,2026-05-04 15:26,TEAM-NIGHT,Facilities Night Shift,P4,CLOSED,"monthly insp ahu, minor noise sf"
+WO-10204,AHU-03-RF,CM,2026-05-08 08:39,2026-05-08 15:42,TEAM-NIGHT,Facilities Night Shift,P3,CLOSED,rf vfd fault reset
+WO-10205,AHU-01-CC,PM,2026-05-09 06:44,2026-05-09 10:21,VEN-02,Brightline HVAC Ltd,P4,CLOSED,"chk chw valve actr, adj"
+WO-10206,AHU-04-OATS,PM,2026-05-09 07:00,2026-05-09 09:49,VEN-03,Polar Controls Pte,P4,CLOSED,chk oat sensor vs ref
+WO-10207,AHU-02-OATS,PM,2026-05-10 09:15,2026-05-10 10:29,VEN-02,Brightline HVAC Ltd,P4,CLOSED,chk oat sensor vs ref
+WO-10208,AHU-01,CM,2026-05-11 01:43,2026-05-15 07:50,VEN-01,Coolair Mechanical Services,P3,CLOSED,cc valve not seating - rebuild
+WO-10209,AHU-03,CM,2026-05-12 04:42,2026-05-15 07:58,VEN-02,Brightline HVAC Ltd,P2,CLOSED,oat snsr reading off - rplc snsr
+WO-10210,AHU-04,CM,2026-05-12 14:51,2026-05-15 23:16,VEN-01,Coolair Mechanical Services,P3,CLOSED,cc valve not seating - rebuild
+WO-10211,AHU-01-OATS,PM,2026-05-14 07:15,2026-05-14 09:54,VEN-03,Polar Controls Pte,P4,CLOSED,sensor cal - sat/oat ok
+WO-10212,AHU-06-SATS,PM,2026-05-14 13:45,2026-05-14 15:47,VEN-03,Polar Controls Pte,P4,CLOSED,chk oat sensor vs ref
+WO-10213,AHU-05-OATS,PM,2026-05-14 14:00,2026-05-14 15:58,VEN-03,Polar Controls Pte,P4,CLOSED,cal sat snsr
+WO-10214,AHU-03,INSP,2026-05-18 08:30,2026-05-18 09:56,TEAM-NIGHT,Facilities Night Shift,P4,CLOSED,insp ahu - no defects
+WO-10215,AHU-01,CM,2026-05-19 03:21,2026-05-19 10:38,VEN-03,Polar Controls Pte,P3,CLOSED,ccv stuck - freed + exercised
+WO-10216,AHU-03-OATS,PM,2026-05-20 10:45,2026-05-20 13:16,VEN-02,Brightline HVAC Ltd,P4,CLOSED,chk oat sensor vs ref
+WO-10217,AHU-04-FLT,CM,2026-05-21 07:51,2026-05-21 19:14,VEN-01,Coolair Mechanical Services,P3,CLOSED,flt dp hi - chg early
+WO-10218,AHU-01,INSP,2026-05-23 07:45,2026-05-23 09:13,TEAM-NIGHT,Facilities Night Shift,P4,CLOSED,"monthly insp ahu, minor noise sf"
+WO-10219,AHU-06,INSP,2026-05-24 09:15,2026-05-24 10:34,TEAM-DAY,Facilities Day Shift,P4,CLOSED,insp ahu - no defects
+WO-10220,AHU-04,INSP,2026-05-25 08:30,2026-05-25 09:43,TEAM-DAY,Facilities Day Shift,P4,CLOSED,"monthly insp ahu, minor noise sf"
+WO-10221,AHU-03,CM,2026-05-26 23:19,2026-05-29 21:41,VEN-01,Coolair Mechanical Services,P3,CLOSED,cc valve stuck part open rplc actr
+WO-10222,AHU-03-FLT,PM,2026-06-01 14:15,2026-06-01 19:05,VEN-01,Coolair Mechanical Services,P4,CLOSED,rplc filt
+WO-10223,VAV-04-1,CM,2026-06-02 04:36,2026-06-02 12:57,TEAM-DAY,Facilities Day Shift,P3,CLOSED,vav dmpr actr fail rplc
+WO-10224,AHU-05-FLT,PM,2026-06-13 13:30,2026-06-13 17:18,TEAM-DAY,Facilities Day Shift,P4,CLOSED,"flt chg, dp ok after"
+WO-10225,VAV-05-2,CM,2026-06-14 07:52,2026-06-14 12:14,TEAM-NIGHT,Facilities Night Shift,P3,CLOSED,vav dmpr actr fail rplc
+WO-10226,AHU-06-FLT,PM,2026-06-17 14:00,2026-06-17 18:07,VEN-01,Coolair Mechanical Services,P4,CLOSED,replaced pre filt + bag filt
+WO-10227,AHU-04-FLT,PM,2026-06-22 14:15,2026-06-22 18:45,TEAM-DAY,Facilities Day Shift,P4,CLOSED,rplc filt
+WO-10228,AHU-05-OATS,CM,2026-06-24 06:27,2026-06-25 21:30,VEN-03,Polar Controls Pte,P3,CLOSED,"chk oat sensor vs ref, adj offset"
+WO-10229,AHU-02-FLT,PM,2026-06-24 13:30,2026-06-24 19:25,VEN-01,Coolair Mechanical Services,P4,CLOSED,replaced pre filt + bag filt
+WO-10230,AHU-01-FLT,PM,2026-06-25 10:45,2026-06-25 14:54,TEAM-DAY,Facilities Day Shift,P4,CLOSED,pm qtr filt chg ok
+WO-10231,AHU-04,CM,2026-06-30 19:10,2026-07-01 06:07,VEN-01,Coolair Mechanical Services,P2,CLOSED,"chw valve leak by, rplc valve"
+WO-10232,AHU-05,INSP,2026-07-04 14:00,2026-07-04 15:51,TEAM-DAY,Facilities Day Shift,P4,CLOSED,insp ahu - drain pan ok
+WO-10233,AHU-02,INSP,2026-07-08 09:15,2026-07-08 10:33,TEAM-DAY,Facilities Day Shift,P4,CLOSED,"monthly insp ahu, minor noise sf"
+WO-10234,AHU-04,INSP,2026-07-10 10:00,2026-07-10 11:34,TEAM-DAY,Facilities Day Shift,P4,CLOSED,insp ahu - no defects
+WO-10235,AHU-06,INSP,2026-07-12 14:15,2026-07-12 15:29,TEAM-DAY,Facilities Day Shift,P4,CLOSED,"monthly insp ahu, minor noise sf"
+WO-10236,AHU-01-CC,CM,2026-07-13 03:18,2026-07-17 11:14,VEN-01,Coolair Mechanical Services,P3,CLOSED,cc valve not seating - rebuild
+WO-10237,AHU-01,INSP,2026-07-16 08:30,2026-07-16 09:56,TEAM-DAY,Facilities Day Shift,P4,CLOSED,insp ahu - drain pan ok
+WO-10238,AHU-03,INSP,2026-07-18 10:00,2026-07-18 11:13,TEAM-DAY,Facilities Day Shift,P4,CLOSED,insp ahu - drain pan ok
+WO-10239,AHU-06-OATS,PM,2026-07-26 21:21,2026-07-26 22:38,VEN-02,Brightline HVAC Ltd,P4,CLOSED,chk oat sensor vs ref
+WO-10240,AHU-06,CM,2026-07-29 18:08,2026-07-31 17:07,VEN-02,Brightline HVAC Ltd,P3,CLOSED,"chk oat sensor vs ref, adj offset"
+WO-10241,AHU-02-OAD,PM,2026-08-02 07:30,2026-08-02 11:35,VEN-02,Brightline HVAC Ltd,P4,CLOSED,"chk oa dmpr actr, lube linkage"
+WO-10242,AHU-03-OAD,PM,2026-08-04 14:15,2026-08-04 17:44,VEN-02,Brightline HVAC Ltd,P4,CLOSED,"insp oa/ra dmpr, adj linkage"
+WO-10243,AHU-06-OAD,PM,2026-08-07 08:15,2026-08-07 12:31,VEN-02,Brightline HVAC Ltd,P4,CLOSED,"insp oa/ra dmpr, adj linkage"
+WO-10244,AHU-04-OAD,PM,2026-08-10 09:45,2026-08-10 12:16,VEN-02,Brightline HVAC Ltd,P4,CLOSED,"chk oa dmpr actr, lube linkage"
+WO-10245,AHU-01-OAD,PM,2026-08-11 14:45,2026-08-11 18:55,VEN-02,Brightline HVAC Ltd,P4,CLOSED,pm dampers - stroke test ok
+WO-10246,AHU-05-OAD,PM,2026-08-15 08:45,2026-08-15 11:46,VEN-02,Brightline HVAC Ltd,P4,CLOSED,pm dampers - stroke test ok
+WO-10247,AHU-02-SATS,PM,2026-08-18 09:23,2026-08-18 12:56,VEN-03,Polar Controls Pte,P4,CLOSED,sensor cal - sat/oat ok
+WO-10248,AHU-01-CC,CM,2026-08-23 12:39,2026-08-24 08:59,VEN-01,Coolair Mechanical Services,P1,CLOSED,"attend ahu alarm, nff"
+WO-10249,AHU-02,CM,2026-08-24 08:32,2026-08-28 21:12,TEAM-NIGHT,Facilities Night Shift,P2,CLOSED,sat snsr drift - rplc
+WO-10250,AHU-06-FLT,PM,2026-09-03 08:45,2026-09-03 12:36,TEAM-DAY,Facilities Day Shift,P4,CLOSED,"flt chg, dp ok after"
+WO-10251,AHU-01,INSP,2026-09-03 14:45,2026-09-03 15:53,TEAM-NIGHT,Facilities Night Shift,P4,CLOSED,"belt tension chk, ok"
+WO-10252,AHU-01-FLT,PM,2026-09-05 13:00,2026-09-05 18:37,TEAM-DAY,Facilities Day Shift,P4,CLOSED,rplc filt
+WO-10253,AHU-02-OAD,PM,2026-09-05 19:52,2026-09-05 21:45,VEN-01,Coolair Mechanical Services,P4,CLOSED,"insp oa/ra dmpr, adj linkage"
+WO-10254,AHU-03,INSP,2026-09-08 10:15,2026-09-08 11:38,TEAM-DAY,Facilities Day Shift,P4,CLOSED,insp ahu - no defects
+WO-10255,AHU-04,INSP,2026-09-09 10:30,2026-09-09 12:14,TEAM-NIGHT,Facilities Night Shift,P4,CLOSED,insp ahu - no defects
+WO-10256,AHU-02,CM,2026-09-10 03:08,2026-09-12 18:51,TEAM-DAY,Facilities Day Shift,P3,CLOSED,oa dmpr stuck - rplc actr
+WO-10257,AHU-03-FLT,PM,2026-09-10 13:30,2026-09-10 17:09,VEN-01,Coolair Mechanical Services,P4,CLOSED,"flt chg, dp ok after"
+WO-10258,AHU-05,INSP,2026-09-12 08:45,2026-09-12 09:49,TEAM-DAY,Facilities Day Shift,P4,CLOSED,insp ahu - no defects
+WO-10259,AHU-05-FLT,PM,2026-09-13 10:00,2026-09-13 13:15,VEN-01,Coolair Mechanical Services,P4,CLOSED,replaced pre filt + bag filt
+WO-10260,AHU-02,INSP,2026-09-16 10:45,2026-09-16 12:05,TEAM-DAY,Facilities Day Shift,P4,CLOSED,"monthly insp ahu, minor noise sf"
+WO-10261,AHU-02-FLT,PM,2026-09-21 10:00,2026-09-21 15:29,TEAM-DAY,Facilities Day Shift,P4,CLOSED,replaced pre filt + bag filt
+WO-10262,AHU-06,INSP,2026-09-22 13:30,2026-09-22 15:21,TEAM-NIGHT,Facilities Night Shift,P4,CLOSED,"belt tension chk, ok"
+WO-10263,AHU-04-FLT,PM,2026-09-26 13:30,2026-09-26 17:37,VEN-01,Coolair Mechanical Services,P4,CLOSED,pm qtr filt chg ok
+WO-10264,AHU-01-CC,PM,2026-10-02 09:45,2026-10-02 15:23,VEN-01,Coolair Mechanical Services,P4,CLOSED,coil wash cc + hc
+WO-10265,AHU-03-CC,PM,2026-10-09 10:30,2026-10-09 19:10,VEN-01,Coolair Mechanical Services,P4,CLOSED,"chem clean cooling coil, drain pan cln"
+WO-10266,AHU-05-CC,PM,2026-10-14 07:30,2026-10-14 15:33,VEN-01,Coolair Mechanical Services,P4,CLOSED,"chem clean cooling coil, drain pan cln"
+WO-10267,AHU-02-HC,CM,2026-10-15 05:23,2026-10-20 01:31,VEN-01,Coolair Mechanical Services,P3,CLOSED,"attend ahu alarm, nff"
+WO-10268,AHU-04-CC,PM,2026-10-15 07:15,2026-10-15 15:01,VEN-01,Coolair Mechanical Services,P4,CLOSED,cln cc fins
+WO-10269,AHU-06-CC,PM,2026-10-15 07:45,2026-10-15 13:57,VEN-01,Coolair Mechanical Services,P4,CLOSED,coil wash cc + hc
+WO-10270,AHU-02-CC,PM,2026-10-16 07:00,2026-10-16 13:00,VEN-01,Coolair Mechanical Services,P4,CLOSED,cln cc fins
+WO-10271,AHU-05-HC,CM,2026-10-22 06:53,2026-10-26 12:39,VEN-01,Coolair Mechanical Services,P3,CLOSED,hw valve jammed freed + exercised
+WO-10272,AHU-01-SATS,CM,2026-10-22 23:24,2026-10-27 09:45,VEN-02,Brightline HVAC Ltd,P3,CLOSED,sat snsr drift - rplc
+WO-10273,BLR-01,INSP,2026-10-27 20:21,2026-10-27 22:31,VEN-01,Coolair Mechanical Services,P4,CLOSED,plant rounds - no issue
+WO-10274,AHU-01,CM,2026-10-29 21:21,2026-11-01 18:31,VEN-02,Brightline HVAC Ltd,P3,CLOSED,"cal sat sensor, offset corrected"
+WO-10275,AHU-05,INSP,2026-11-02 13:30,2026-11-02 15:10,TEAM-NIGHT,Facilities Night Shift,P4,CLOSED,"monthly insp ahu, minor noise sf"
+WO-10276,AHU-03,INSP,2026-11-09 07:30,2026-11-09 09:13,TEAM-NIGHT,Facilities Night Shift,P4,CLOSED,"belt tension chk, ok"
+WO-10277,AHU-04-HC,PM,2026-11-10 03:06,2026-11-10 06:37,VEN-01,Coolair Mechanical Services,P4,CLOSED,"exercise ccv/hcv, chk actr"
+WO-10278,AHU-01,INSP,2026-11-11 09:45,2026-11-11 11:01,TEAM-NIGHT,Facilities Night Shift,P4,CLOSED,"monthly insp ahu, minor noise sf"
+WO-10279,AHU-02,INSP,2026-11-19 14:00,2026-11-19 15:09,TEAM-NIGHT,Facilities Night Shift,P4,CLOSED,insp ahu - no defects
+WO-10280,AHU-04-HC,CM,2026-11-20 23:42,2026-11-22 12:09,VEN-01,Coolair Mechanical Services,P3,CLOSED,hw valve passing rplc
+WO-10281,AHU-04,INSP,2026-11-22 14:45,2026-11-22 16:43,TEAM-NIGHT,Facilities Night Shift,P4,CLOSED,insp ahu - no defects
+WO-10282,AHU-06,INSP,2026-11-26 09:00,2026-11-26 10:21,TEAM-DAY,Facilities Day Shift,P4,CLOSED,"monthly insp ahu, minor noise sf"

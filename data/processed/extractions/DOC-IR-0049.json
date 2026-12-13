@@ -1,0 +1,146 @@
+{
+ "doc_id": "DOC-IR-0049",
+ "type": "incident_report",
+ "sha256": "39bc46092e6beb24783a00df18918671ada62cf9a2dd609fdd8f536146157378",
+ "prompt_version": "extract_incident.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Report No.": "IR-0049",
+  "Date/Time": "2026-06-23 07:14",
+  "Location": "Level 3 - North side",
+  "Reported by": "K. Lim (Facilities Night Shift)",
+  "Severity": "Medium",
+  "Equipment": "AHU-05"
+ },
+ "header_chunk": "DOC-IR-0049#c0",
+ "chunks": [
+  "DOC-IR-0049#c0",
+  "DOC-IR-0049#c1",
+  "DOC-IR-0049#c2"
+ ],
+ "title": "AHU 5 OA Temperature Sensor Fault Economiser Issue",
+ "summary": "AHU 5 serving North Holdroom 3 had economiser misbehaviour and warm, stuffy zone conditions caused by an outside air temperature sensor out of calibration by +4\u00b0C.",
+ "asset_mentions": [
+  {
+   "text": "AHU-05",
+   "chunk_id": "DOC-IR-0049#c0",
+   "role": "affected",
+   "confidence": 1.0,
+   "from": "header",
+   "span_start": 203,
+   "span_end": 209,
+   "span_match": 1.0
+  },
+  {
+   "text": "AHU 5",
+   "chunk_id": "DOC-IR-0049#c0",
+   "role": "affected",
+   "confidence": 0.97,
+   "span_start": 253,
+   "span_end": 258,
+   "span_match": 1.0
+  },
+  {
+   "text": "the unit",
+   "chunk_id": "DOC-IR-0049#c0",
+   "role": "affected",
+   "confidence": 0.5,
+   "span_start": 308,
+   "span_end": 316,
+   "span_match": 1.0
+  }
+ ],
+ "symptoms": [
+  {
+   "symptom_id": "SYM-ECON",
+   "text": "Mixed air temp did not track outside air the way it should, especially as the sun came up and the economiser kept modulating",
+   "chunk_id": "DOC-IR-0049#c0",
+   "confidence": 0.85,
+   "span_start": 337,
+   "span_end": 461,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-ZONE-HOT",
+   "text": "Zone temps crept up to 78-79\u00b0F in the holdroom",
+   "chunk_id": "DOC-IR-0049#c0",
+   "confidence": 0.9,
+   "span_start": 463,
+   "span_end": 509,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-SENSOR",
+   "text": "Dampers were moving but the numbers did not make sense against what the unit was actually doing",
+   "chunk_id": "DOC-IR-0049#c0",
+   "confidence": 0.6,
+   "span_start": 608,
+   "span_end": 703,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-CO2",
+   "text": "gate staff were already complaining about it being stuffy",
+   "chunk_id": "DOC-IR-0049#c0",
+   "confidence": 0.35,
+   "span_start": 514,
+   "span_end": 571,
+   "span_match": 1.0
+  }
+ ],
+ "root_cause": {
+  "status": "stated",
+  "failure_mode_id": "FM-OAT-BIAS",
+  "text": "The outside air temperature sensor was faulty and out of calibration by +4\u00b0C, which fed bad data to the economiser control.",
+  "chunk_id": "DOC-IR-0049#c2",
+  "confidence": 0.97,
+  "span_start": 14,
+  "span_end": 137,
+  "span_match": 1.0
+ },
+ "wo_references": [],
+ "actions": [
+  {
+   "text": "Acknowledged the BMS alarm and recorded OA temperature, mixed air temperature and damper positions.",
+   "chunk_id": "DOC-IR-0049#c1",
+   "span_start": 19,
+   "span_end": 118,
+   "span_match": 1.0
+  },
+  {
+   "text": "Placed the economiser in fixed minimum-OA mode because the difference exceeded 1.0\u00b0C, and notified the BMS contractor.",
+   "chunk_id": "DOC-IR-0049#c1",
+   "span_start": 121,
+   "span_end": 239,
+   "span_match": 1.0
+  },
+  {
+   "text": "Inspected sensor wiring, housing and radiation shield for damage or direct sun exposure.",
+   "chunk_id": "DOC-IR-0049#c1",
+   "span_start": 242,
+   "span_end": 330,
+   "span_match": 1.0
+  },
+  {
+   "text": "Recalibrated or replaced the sensor and recorded the as-found and as-left readings.",
+   "chunk_id": "DOC-IR-0049#c1",
+   "span_start": 333,
+   "span_end": 416,
+   "span_match": 1.0
+  },
+  {
+   "text": "Returned the economiser to auto and verified mixed air temperature control for 30 minutes.",
+   "chunk_id": "DOC-IR-0049#c1",
+   "span_start": 419,
+   "span_end": 509,
+   "span_match": 1.0
+  },
+  {
+   "text": "Raised a CM work order and closed the incident with readings attached.",
+   "chunk_id": "DOC-IR-0049#c1",
+   "span_start": 512,
+   "span_end": 582,
+   "span_match": 1.0
+  }
+ ]
+}

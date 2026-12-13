@@ -1,0 +1,170 @@
+{
+ "doc_id": "DOC-IR-0017",
+ "type": "incident_report",
+ "sha256": "b076adec5bf4787dff5c48a0ef24837db89c37ea3c46ccd280f4ddc0d985bd9e",
+ "prompt_version": "extract_incident.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Report No.": "IR-0017",
+  "Date/Time": "2025-06-05 18:57",
+  "Location": "Level 1 North",
+  "Reported by": "S. Rahman (Terminal Ops)",
+  "Severity": "High",
+  "Equipment": "AHU1"
+ },
+ "header_chunk": "DOC-IR-0017#c0",
+ "chunks": [
+  "DOC-IR-0017#c0",
+  "DOC-IR-0017#c1"
+ ],
+ "title": "AHU 1 Outdoor Air Damper Stuck",
+ "summary": "AHU 1 serving Gate 1N-1 showed an economiser fault, high CO2 and increased water use because the OA damper feedback did not move when stroked 0-100%.",
+ "asset_mentions": [
+  {
+   "text": "AHU1",
+   "chunk_id": "DOC-IR-0017#c0",
+   "role": "affected",
+   "confidence": 1.0,
+   "from": "header",
+   "span_start": 187,
+   "span_end": 191,
+   "span_match": 1.0
+  },
+  {
+   "text": "AHU 1",
+   "chunk_id": "DOC-IR-0017#c0",
+   "role": "affected",
+   "confidence": 0.97,
+   "span_start": 269,
+   "span_end": 274,
+   "span_match": 1.0
+  },
+  {
+   "text": "OA damper",
+   "chunk_id": "DOC-IR-0017#c0",
+   "role": "affected",
+   "confidence": 0.8,
+   "span_start": 537,
+   "span_end": 546,
+   "span_match": 1.0
+  },
+  {
+   "text": "AHU 1",
+   "chunk_id": "DOC-IR-0017#c1",
+   "role": "affected",
+   "confidence": 0.95,
+   "span_start": 183,
+   "span_end": 188,
+   "span_match": 1.0
+  },
+  {
+   "text": "OA damper",
+   "chunk_id": "DOC-IR-0017#c1",
+   "role": "affected",
+   "confidence": 0.8,
+   "span_start": 98,
+   "span_end": 107,
+   "span_match": 1.0
+  }
+ ],
+ "symptoms": [
+  {
+   "symptom_id": "SYM-ECON",
+   "text": "The economiser was not behaving as expected.",
+   "chunk_id": "DOC-IR-0017#c0",
+   "confidence": 0.9,
+   "span_start": 300,
+   "span_end": 344,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-ENERGY",
+   "text": "chilled/hot water use jumped noticeably",
+   "chunk_id": "DOC-IR-0017#c0",
+   "confidence": 0.85,
+   "span_start": 370,
+   "span_end": 409,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-CO2",
+   "text": "CO2 was elevated",
+   "chunk_id": "DOC-IR-0017#c0",
+   "confidence": 0.92,
+   "span_start": 448,
+   "span_end": 464,
+   "span_match": 1.0
+  }
+ ],
+ "root_cause": {
+  "status": "implied",
+  "failure_mode_id": "FM-OAD-STUCK",
+  "text": "I stroked the OA damper from 0 to 100% and the position feedback did not move at all.",
+  "chunk_id": "DOC-IR-0017#c0",
+  "confidence": 0.7,
+  "span_start": 523,
+  "span_end": 608,
+  "span_match": 1.0
+ },
+ "wo_references": [
+  {
+   "wo_id": "WO-10074",
+   "text": "WO-10074",
+   "chunk_id": "DOC-IR-0017#c1",
+   "span_start": 586,
+   "span_end": 594,
+   "span_match": 1.0
+  }
+ ],
+ "actions": [
+  {
+   "text": "Acknowledged the alarm and recorded damper command and feedback.",
+   "chunk_id": "DOC-IR-0017#c1",
+   "span_start": 19,
+   "span_end": 83,
+   "span_match": 1.0
+  },
+  {
+   "text": "Stroked the OA damper 0-100% from the BMS and observed the feedback.",
+   "chunk_id": "DOC-IR-0017#c1",
+   "span_start": 86,
+   "span_end": 154,
+   "span_match": 1.0
+  },
+  {
+   "text": "Applied lockout/tagout on AHU 1 before accessing the damper.",
+   "chunk_id": "DOC-IR-0017#c1",
+   "span_start": 157,
+   "span_end": 217,
+   "span_match": 1.0
+  },
+  {
+   "text": "Inspected actuator, linkage and blades; freed and lubricated the linkage where possible.",
+   "chunk_id": "DOC-IR-0017#c1",
+   "span_start": 220,
+   "span_end": 308,
+   "span_match": 1.0
+  },
+  {
+   "text": "Replaced the actuator where it did not respond to a direct signal.",
+   "chunk_id": "DOC-IR-0017#c1",
+   "span_start": 311,
+   "span_end": 377,
+   "span_match": 1.0
+  },
+  {
+   "text": "Verified minimum outdoor airflow and CO2 levels in served zones after repair.",
+   "chunk_id": "DOC-IR-0017#c1",
+   "span_start": 380,
+   "span_end": 457,
+   "span_match": 1.0
+  },
+  {
+   "text": "Raised a CM work order and closed the incident.",
+   "chunk_id": "DOC-IR-0017#c1",
+   "span_start": 460,
+   "span_end": 507,
+   "span_match": 1.0
+  }
+ ]
+}

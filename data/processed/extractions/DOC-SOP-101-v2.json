@@ -1,0 +1,79 @@
+{
+ "doc_id": "DOC-SOP-101-v2",
+ "type": "sop",
+ "sha256": "bca9bc2eb66a801e89d58435c3fb333b0ae38b2b40db9ddfeca3848a7ab57f92",
+ "prompt_version": "extract_sop.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Document ID": "SOP-101",
+  "Version": "2",
+  "Effective date": "2025-07-01",
+  "Supersedes": "SOP-101 version 1",
+  "Applicable equipment": "All air handling units at Terminal X (AHU-01 to AHU-06) and their components",
+  "Applies to fault": "Outdoor air temperature sensor bias",
+  "Owner": "Facilities Engineering"
+ },
+ "header_chunk": "DOC-SOP-101-v2#c0",
+ "title": "SOP-101: Response to Outdoor Air Temperature Sensor Fault",
+ "steps": [
+  {
+   "n": 1,
+   "text": "Acknowledge the BMS alarm and record OA temperature, mixed air temperature and damper positions.",
+   "chunk_id": "DOC-SOP-101-v2#c2",
+   "span_start": 19,
+   "span_end": 115
+  },
+  {
+   "n": 2,
+   "text": "Compare the BMS OA temperature with the site weather station or a calibrated handheld probe.",
+   "chunk_id": "DOC-SOP-101-v2#c2",
+   "span_start": 119,
+   "span_end": 211
+  },
+  {
+   "n": 3,
+   "text": "If the difference exceeds 1.0\u00b0C, place the economiser in fixed minimum-OA mode and notify the BMS contractor.",
+   "chunk_id": "DOC-SOP-101-v2#c2",
+   "span_start": 215,
+   "span_end": 324
+  },
+  {
+   "n": 4,
+   "text": "Inspect sensor wiring, housing and radiation shield for damage or direct sun exposure.",
+   "chunk_id": "DOC-SOP-101-v2#c2",
+   "span_start": 328,
+   "span_end": 414
+  },
+  {
+   "n": 5,
+   "text": "Recalibrate or replace the sensor; record the as-found and as-left readings.",
+   "chunk_id": "DOC-SOP-101-v2#c2",
+   "span_start": 418,
+   "span_end": 494
+  },
+  {
+   "n": 6,
+   "text": "Return the economiser to auto and verify mixed air temperature control for 30 minutes.",
+   "chunk_id": "DOC-SOP-101-v2#c2",
+   "span_start": 498,
+   "span_end": 584
+  },
+  {
+   "n": 7,
+   "text": "Raise a CM work order and close the incident with readings attached.",
+   "chunk_id": "DOC-SOP-101-v2#c2",
+   "span_start": 588,
+   "span_end": 656
+  }
+ ],
+ "applies_to": {
+  "failure_mode_id": "FM-OAT-BIAS",
+  "confidence": 0.98,
+  "text": "**Applies to fault:** Outdoor air temperature sensor bias",
+  "chunk_id": "DOC-SOP-101-v2#c0",
+  "span_start": 269,
+  "span_end": 326,
+  "span_match": 1.0
+ },
+ "applicable_equipment": "All air handling units at Terminal X (AHU-01 to AHU-06) and their components"
+}

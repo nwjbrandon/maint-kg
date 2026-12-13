@@ -1,0 +1,117 @@
+{
+ "doc_id": "DOC-IR-0058",
+ "type": "incident_report",
+ "sha256": "1954530a439a8ada00d1bc48f71165962cade19f49fec7da08b430608f58d9fe:pdf2",
+ "prompt_version": "extract_incident.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Report No.": "IR-0058",
+  "Date/Time": "2026-10-22 07:43",
+  "Location": "Level 1 North",
+  "Reported by": "K. Lim (Facilities Day Shift)",
+  "Severity": "Medium"
+ },
+ "header_chunk": "DOC-IR-0058#c0",
+ "chunks": [
+  "DOC-IR-0058#c0",
+  "DOC-IR-0058#c1",
+  "DOC-IR-0058#c2"
+ ],
+ "title": "AHU1 Supply Air Sensor Bias Causing Cold Holdroom",
+ "summary": "Cold complaints in North Holdroom 1 were traced to a supply air temperature sensor on AHU1 that was biased by -2\u00b0C, and it was recalibrated or replaced under work order WO-10272.",
+ "asset_mentions": [
+  {
+   "text": "AHU1",
+   "chunk_id": "DOC-IR-0058#c0",
+   "role": "affected",
+   "confidence": 0.97,
+   "span_start": 339,
+   "span_end": 343,
+   "span_match": 1.0
+  }
+ ],
+ "symptoms": [
+  {
+   "symptom_id": "SYM-ZONE-COLD",
+   "text": "cold complaints from North Holdroom 1",
+   "chunk_id": "DOC-IR-0058#c0",
+   "confidence": 0.95,
+   "span_start": 215,
+   "span_end": 252,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-SENSOR",
+   "text": "the sensor value did not match the spot check",
+   "chunk_id": "DOC-IR-0058#c0",
+   "confidence": 0.95,
+   "span_start": 471,
+   "span_end": 516,
+   "span_match": 1.0
+  }
+ ],
+ "root_cause": {
+  "status": "stated",
+  "failure_mode_id": "FM-SAT-BIAS",
+  "text": "The supply air temperature sensor was biased by -2\u00b0C",
+  "chunk_id": "DOC-IR-0058#c2",
+  "confidence": 0.97,
+  "span_start": 14,
+  "span_end": 66,
+  "span_match": 1.0
+ },
+ "wo_references": [
+  {
+   "wo_id": "WO-10272",
+   "text": "WO-10272",
+   "chunk_id": "DOC-IR-0058#c2",
+   "span_start": 168,
+   "span_end": 176,
+   "span_match": 1.0
+  }
+ ],
+ "actions": [
+  {
+   "text": "Acknowledged the alarm and trended supply air temperature against setpoint for the last 24 hours.",
+   "chunk_id": "DOC-IR-0058#c1",
+   "span_start": 19,
+   "span_end": 116,
+   "span_match": 1.0
+  },
+  {
+   "text": "Where the difference exceeded 1\u00b0C, switched the cooling valve loop to a fixed position under supervision.",
+   "chunk_id": "DOC-IR-0058#c1",
+   "span_start": 119,
+   "span_end": 224,
+   "span_match": 1.0
+  },
+  {
+   "text": "Applied lockout/tagout before opening the duct access panel.",
+   "chunk_id": "DOC-IR-0058#c1",
+   "span_start": 227,
+   "span_end": 287,
+   "span_match": 1.0
+  },
+  {
+   "text": "Recalibrated or replaced the sensor and recorded as-found/as-left values.",
+   "chunk_id": "DOC-IR-0058#c1",
+   "span_start": 290,
+   "span_end": 363,
+   "span_match": 1.0
+  },
+  {
+   "text": "Restored automatic control and confirmed supply air temperature held setpoint within \u00b11\u00b0C.",
+   "chunk_id": "DOC-IR-0058#c1",
+   "span_start": 366,
+   "span_end": 456,
+   "span_match": 1.0
+  },
+  {
+   "text": "Raised a CM work order and closed the incident.",
+   "chunk_id": "DOC-IR-0058#c1",
+   "span_start": 459,
+   "span_end": 506,
+   "span_match": 1.0
+  }
+ ]
+}

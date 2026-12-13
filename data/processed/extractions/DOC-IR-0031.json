@@ -1,0 +1,162 @@
+{
+ "doc_id": "DOC-IR-0031",
+ "type": "incident_report",
+ "sha256": "b6580be6024359341bc42f0e345e29058cf8f9e466663d076e99f28257318b44:pdf2",
+ "prompt_version": "extract_incident.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Report No.": "IR-0031",
+  "Date/Time": "2025-11-02 12:06",
+  "Location": "L1 South",
+  "Reported by": "L. Fischer (BMS Operator)",
+  "Severity": "Medium"
+ },
+ "header_chunk": "DOC-IR-0031#c0",
+ "chunks": [
+  "DOC-IR-0031#c0",
+  "DOC-IR-0031#c1",
+  "DOC-IR-0031#c2"
+ ],
+ "title": "Leaking heating coil valve causing simultaneous heating and cooling",
+ "summary": "Hot spaces and simultaneous heating and cooling on the L1 south AHU were traced to a heating coil valve leaking hot water when closed, and the heating coil was isolated pending corrective work order WO-10128.",
+ "asset_mentions": [
+  {
+   "text": "the L1 south AHU",
+   "chunk_id": "DOC-IR-0031#c0",
+   "role": "affected",
+   "confidence": 0.9,
+   "span_start": 468,
+   "span_end": 484,
+   "span_match": 1.0
+  },
+  {
+   "text": "the unit",
+   "chunk_id": "DOC-IR-0031#c0",
+   "role": "affected",
+   "confidence": 0.5,
+   "span_start": 286,
+   "span_end": 294,
+   "span_match": 1.0
+  },
+  {
+   "text": "HW valve",
+   "chunk_id": "DOC-IR-0031#c1",
+   "role": "affected",
+   "confidence": 0.6,
+   "span_start": 127,
+   "span_end": 135,
+   "span_match": 1.0
+  },
+  {
+   "text": "heating coil",
+   "chunk_id": "DOC-IR-0031#c1",
+   "role": "affected",
+   "confidence": 0.6,
+   "span_start": 188,
+   "span_end": 200,
+   "span_match": 1.0
+  },
+  {
+   "text": "The heating coil valve",
+   "chunk_id": "DOC-IR-0031#c2",
+   "role": "affected",
+   "confidence": 0.85,
+   "span_start": 14,
+   "span_end": 36,
+   "span_match": 1.0
+  }
+ ],
+ "symptoms": [
+  {
+   "symptom_id": "SYM-ZONE-HOT",
+   "text": "Zone temps crept\nup to 78-79\u00b0F",
+   "chunk_id": "DOC-IR-0031#c0",
+   "confidence": 0.9,
+   "span_start": 243,
+   "span_end": 273,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-ENERGY",
+   "text": "chilled/hot water use\njumped with no change in load or schedule",
+   "chunk_id": "DOC-IR-0031#c0",
+   "confidence": 0.85,
+   "span_start": 333,
+   "span_end": 396,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-SIMUL",
+   "text": "simultaneous heating\nand cooling on the L1 south AHU",
+   "chunk_id": "DOC-IR-0031#c0",
+   "confidence": 0.95,
+   "span_start": 432,
+   "span_end": 484,
+   "span_match": 1.0
+  }
+ ],
+ "root_cause": {
+  "status": "stated",
+  "failure_mode_id": "FM-HCV-LEAK",
+  "text": "The heating coil valve was leaking through, passing roughly 0.4 GPM of hot water even when\nclosed.",
+  "chunk_id": "DOC-IR-0031#c2",
+  "confidence": 0.97,
+  "span_start": 14,
+  "span_end": 112,
+  "span_match": 1.0
+ },
+ "wo_references": [
+  {
+   "wo_id": "WO-10128",
+   "text": "WO-10128",
+   "chunk_id": "DOC-IR-0031#c2",
+   "span_start": 149,
+   "span_end": 157,
+   "span_match": 1.0
+  }
+ ],
+ "actions": [
+  {
+   "text": "Acknowledged the alarm and recorded heating valve command and coil leaving air temperature.",
+   "chunk_id": "DOC-IR-0031#c1",
+   "span_start": 19,
+   "span_end": 110,
+   "span_match": 1.0
+  },
+  {
+   "text": "Commanded the HW valve to 0% and checked for a temperature rise across the heating coil.",
+   "chunk_id": "DOC-IR-0031#c1",
+   "span_start": 113,
+   "span_end": 201,
+   "span_match": 1.0
+  },
+  {
+   "text": "Isolated the heating coil since the rise exceeded 3\u00b0F.",
+   "chunk_id": "DOC-IR-0031#c1",
+   "span_start": 204,
+   "span_end": 258,
+   "span_match": 1.0
+  },
+  {
+   "text": "Rebuilt the valve seat or replaced the valve.",
+   "chunk_id": "DOC-IR-0031#c1",
+   "span_start": 261,
+   "span_end": 306,
+   "span_match": 1.0
+  },
+  {
+   "text": "Confirmed no temperature rise at 0% command and no simultaneous heating and cooling.",
+   "chunk_id": "DOC-IR-0031#c1",
+   "span_start": 309,
+   "span_end": 393,
+   "span_match": 1.0
+  },
+  {
+   "text": "Raised a CM work order and closed the incident.",
+   "chunk_id": "DOC-IR-0031#c1",
+   "span_start": 396,
+   "span_end": 443,
+   "span_match": 1.0
+  }
+ ]
+}

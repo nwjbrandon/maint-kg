@@ -1,0 +1,159 @@
+{
+ "doc_id": "DOC-IR-0055",
+ "type": "incident_report",
+ "sha256": "b6787b575165afceeed18fe40701383fab29938177ed9c0a6744b98cfdacf7a7",
+ "prompt_version": "extract_incident.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Report No.": "IR-0055",
+  "Date/Time": "2026-09-09 09:03",
+  "Location": "Level 1 South",
+  "Reported by": "K. Lim (Facilities Day Shift)",
+  "Severity": "Low"
+ },
+ "header_chunk": "DOC-IR-0055#c0",
+ "chunks": [
+  "DOC-IR-0055#c0",
+  "DOC-IR-0055#c1"
+ ],
+ "title": "L1 South AHU OA Damper Stuck",
+ "summary": "The L1 south AHU's outdoor air damper feedback did not move when commanded, causing stale air in Retail 1S-A, and the actuator was replaced.",
+ "asset_mentions": [
+  {
+   "text": "the L1 south AHU",
+   "chunk_id": "DOC-IR-0055#c0",
+   "role": "affected",
+   "confidence": 0.95,
+   "span_start": 331,
+   "span_end": 347,
+   "span_match": 1.0
+  },
+  {
+   "text": "the OA damper",
+   "chunk_id": "DOC-IR-0055#c0",
+   "role": "affected",
+   "confidence": 0.8,
+   "span_start": 484,
+   "span_end": 497,
+   "span_match": 1.0
+  },
+  {
+   "text": "the L1 south AHU",
+   "chunk_id": "DOC-IR-0055#c1",
+   "role": "affected",
+   "confidence": 0.95,
+   "span_start": 183,
+   "span_end": 199,
+   "span_match": 1.0
+  },
+  {
+   "text": "the damper",
+   "chunk_id": "DOC-IR-0055#c1",
+   "role": "affected",
+   "confidence": 0.6,
+   "span_start": 217,
+   "span_end": 227,
+   "span_match": 1.0
+  }
+ ],
+ "symptoms": [
+  {
+   "symptom_id": "SYM-CO2",
+   "text": "The air felt stale, as if little fresh air was coming in",
+   "chunk_id": "DOC-IR-0055#c0",
+   "confidence": 0.8,
+   "span_start": 261,
+   "span_end": 317,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-ECON",
+   "text": "mixed air temp that did not track outside air the way it should",
+   "chunk_id": "DOC-IR-0055#c0",
+   "confidence": 0.7,
+   "span_start": 355,
+   "span_end": 418,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-ENERGY",
+   "text": "The meter showed abnormal coil water consumption too",
+   "chunk_id": "DOC-IR-0055#c0",
+   "confidence": 0.75,
+   "span_start": 420,
+   "span_end": 472,
+   "span_match": 1.0
+  }
+ ],
+ "root_cause": {
+  "status": "implied",
+  "failure_mode_id": "FM-OAD-STUCK",
+  "text": "The position feedback did not move at all, even though the command changed.",
+  "chunk_id": "DOC-IR-0055#c0",
+  "confidence": 0.7,
+  "span_start": 527,
+  "span_end": 602,
+  "span_match": 1.0
+ },
+ "wo_references": [
+  {
+   "wo_id": "WO-10256",
+   "text": "WO-10256",
+   "chunk_id": "DOC-IR-0055#c1",
+   "span_start": 636,
+   "span_end": 644,
+   "span_match": 1.0
+  }
+ ],
+ "actions": [
+  {
+   "text": "Acknowledged the alarm and recorded damper command and feedback.",
+   "chunk_id": "DOC-IR-0055#c1",
+   "span_start": 19,
+   "span_end": 83,
+   "span_match": 1.0
+  },
+  {
+   "text": "Stroked the OA damper 0-100% from the BMS and observed the feedback.",
+   "chunk_id": "DOC-IR-0055#c1",
+   "span_start": 86,
+   "span_end": 154,
+   "span_match": 1.0
+  },
+  {
+   "text": "Applied lockout/tagout on the L1 south AHU before accessing the damper.",
+   "chunk_id": "DOC-IR-0055#c1",
+   "span_start": 157,
+   "span_end": 228,
+   "span_match": 1.0
+  },
+  {
+   "text": "Inspected actuator, linkage and blades; freed and lubricated the linkage where possible.",
+   "chunk_id": "DOC-IR-0055#c1",
+   "span_start": 231,
+   "span_end": 319,
+   "span_match": 1.0
+  },
+  {
+   "text": "Replaced the actuator because it did not respond to a direct signal.",
+   "chunk_id": "DOC-IR-0055#c1",
+   "span_start": 322,
+   "span_end": 390,
+   "span_match": 1.0
+  },
+  {
+   "text": "Verified minimum outdoor airflow with a flow hood measurement and CO2 below 1000 ppm in served zones after repair.",
+   "chunk_id": "DOC-IR-0055#c1",
+   "span_start": 393,
+   "span_end": 507,
+   "span_match": 1.0
+  },
+  {
+   "text": "Raised a CM work order and closed the incident.",
+   "chunk_id": "DOC-IR-0055#c1",
+   "span_start": 510,
+   "span_end": 557,
+   "span_match": 1.0
+  }
+ ]
+}

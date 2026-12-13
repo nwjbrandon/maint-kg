@@ -1,0 +1,155 @@
+{
+ "doc_id": "DOC-IR-0057",
+ "type": "incident_report",
+ "sha256": "349bb5bfdde03193b5591b9e133987982669e545fb00cae38d38c693eb8e6963",
+ "prompt_version": "extract_incident.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Report No.": "IR-0057",
+  "Date/Time": "2026-10-21 09:15",
+  "Location": "Restrooms 3E, L3 East",
+  "Reported by": "L. Fischer (BMS Operator)",
+  "Severity": "Medium",
+  "Equipment": "the air handler feeding Level 3 East"
+ },
+ "header_chunk": "DOC-IR-0057#c0",
+ "chunks": [
+  "DOC-IR-0057#c0",
+  "DOC-IR-0057#c1",
+  "DOC-IR-0057#c2"
+ ],
+ "title": "Stuck Open Heating Valve Causing Hot Zone",
+ "summary": "Restrooms 3E ran hot with high supply air temperature and simultaneous heating and cooling because the heating coil valve on the air handler feeding Level 3 East was stuck fully open.",
+ "asset_mentions": [
+  {
+   "text": "the air handler feeding Level 3 East",
+   "chunk_id": "DOC-IR-0057#c0",
+   "role": "affected",
+   "confidence": 1.0,
+   "from": "header",
+   "span_start": 198,
+   "span_end": 234,
+   "span_match": 1.0
+  },
+  {
+   "text": "the air handler feeding Level 3 East",
+   "chunk_id": "DOC-IR-0057#c1",
+   "role": "affected",
+   "confidence": 0.95,
+   "span_start": 119,
+   "span_end": 155,
+   "span_match": 1.0
+  },
+  {
+   "text": "HW valve",
+   "chunk_id": "DOC-IR-0057#c2",
+   "role": "other",
+   "confidence": 0.6,
+   "span_start": 105,
+   "span_end": 113,
+   "span_match": 1.0
+  },
+  {
+   "text": "heating coil valve",
+   "chunk_id": "DOC-IR-0057#c2",
+   "role": "other",
+   "confidence": 0.6,
+   "span_start": 484,
+   "span_end": 502,
+   "span_match": 1.0
+  }
+ ],
+ "symptoms": [
+  {
+   "symptom_id": "SYM-ZONE-HOT",
+   "text": "Restrooms 3E running hot",
+   "chunk_id": "DOC-IR-0057#c1",
+   "confidence": 0.95,
+   "span_start": 38,
+   "span_end": 62,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-SAT-HIGH",
+   "text": "SAT sat well above setpoint and would not come down even with the cooling at full output",
+   "chunk_id": "DOC-IR-0057#c1",
+   "confidence": 0.9,
+   "span_start": 157,
+   "span_end": 245,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-SIMUL",
+   "text": "Heating and cooling were both active at the same time",
+   "chunk_id": "DOC-IR-0057#c1",
+   "confidence": 0.95,
+   "span_start": 247,
+   "span_end": 300,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-ENERGY",
+   "text": "chilled/hot water use jumped on the energy dashboard",
+   "chunk_id": "DOC-IR-0057#c1",
+   "confidence": 0.9,
+   "span_start": 353,
+   "span_end": 405,
+   "span_match": 1.0
+  }
+ ],
+ "root_cause": {
+  "status": "stated",
+  "failure_mode_id": "FM-HCV-STUCK",
+  "text": "The heating coil valve was stuck fully open.",
+  "chunk_id": "DOC-IR-0057#c2",
+  "confidence": 0.95,
+  "span_start": 480,
+  "span_end": 524,
+  "span_match": 1.0
+ },
+ "wo_references": [],
+ "actions": [
+  {
+   "text": "Acknowledged the alarm and recorded heating valve command and feedback.",
+   "chunk_id": "DOC-IR-0057#c2",
+   "span_start": 19,
+   "span_end": 90,
+   "span_match": 1.0
+  },
+  {
+   "text": "Stroked the HW valve from the BMS and observed the feedback.",
+   "chunk_id": "DOC-IR-0057#c2",
+   "span_start": 93,
+   "span_end": 153,
+   "span_match": 1.0
+  },
+  {
+   "text": "Applied lockout/tagout before working on the actuator.",
+   "chunk_id": "DOC-IR-0057#c2",
+   "span_start": 156,
+   "span_end": 210,
+   "span_match": 1.0
+  },
+  {
+   "text": "Freed and exercised the valve; replaced the actuator if it did not drive.",
+   "chunk_id": "DOC-IR-0057#c2",
+   "span_start": 213,
+   "span_end": 286,
+   "span_match": 1.0
+  },
+  {
+   "text": "Confirmed zone temperatures returned to the occupied band (70-75\u00b0F) for two hours, and checked the boiler supply temperature.",
+   "chunk_id": "DOC-IR-0057#c2",
+   "span_start": 289,
+   "span_end": 414,
+   "span_match": 1.0
+  },
+  {
+   "text": "Raised a CM work order and closed the incident.",
+   "chunk_id": "DOC-IR-0057#c2",
+   "span_start": 417,
+   "span_end": 464,
+   "span_match": 1.0
+  }
+ ]
+}

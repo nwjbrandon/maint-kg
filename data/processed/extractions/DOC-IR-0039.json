@@ -1,0 +1,171 @@
+{
+ "doc_id": "DOC-IR-0039",
+ "type": "incident_report",
+ "sha256": "7fe00de1c0d23961a01ffdc06b3da1ce33b4a9278e177ba19a7e8e4472136ffb",
+ "prompt_version": "extract_incident.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Report No.": "IR-0039",
+  "Date/Time": "2026-02-24 13:37",
+  "Location": "Level 2 East",
+  "Reported by": "M. Okafor (Facilities Day Shift)",
+  "Severity": "High",
+  "Equipment": "the air handler feeding Level 2 North"
+ },
+ "header_chunk": "DOC-IR-0039#c0",
+ "chunks": [
+  "DOC-IR-0039#c0",
+  "DOC-IR-0039#c1",
+  "DOC-IR-0039#c2"
+ ],
+ "title": "AHU Supply Air High, CHW Valve Stuck",
+ "summary": "The air handler serving Level 2 East had high supply air temperature and warm zones because the CHW valve feedback stayed near 25% regardless of command, and the actuator was replaced.",
+ "asset_mentions": [
+  {
+   "text": "the air handler feeding Level 2 North",
+   "chunk_id": "DOC-IR-0039#c0",
+   "role": "affected",
+   "confidence": 1.0,
+   "from": "header",
+   "span_start": 194,
+   "span_end": 231,
+   "span_match": 1.0
+  },
+  {
+   "text": "the air handler feeding Level 2 East",
+   "chunk_id": "DOC-IR-0039#c1",
+   "role": "affected",
+   "confidence": 0.95,
+   "span_start": 38,
+   "span_end": 74,
+   "span_match": 1.0
+  },
+  {
+   "text": "CHW valve",
+   "chunk_id": "DOC-IR-0039#c1",
+   "role": "affected",
+   "confidence": 0.8,
+   "span_start": 282,
+   "span_end": 291,
+   "span_match": 1.0
+  },
+  {
+   "text": "the unit",
+   "chunk_id": "DOC-IR-0039#c1",
+   "role": "affected",
+   "confidence": 0.5,
+   "span_start": 410,
+   "span_end": 418,
+   "span_match": 1.0
+  },
+  {
+   "text": "CHW valve",
+   "chunk_id": "DOC-IR-0039#c2",
+   "role": "affected",
+   "confidence": 0.8,
+   "span_start": 97,
+   "span_end": 106,
+   "span_match": 1.0
+  },
+  {
+   "text": "actuator",
+   "chunk_id": "DOC-IR-0039#c2",
+   "role": "affected",
+   "confidence": 0.7,
+   "span_start": 234,
+   "span_end": 242,
+   "span_match": 1.0
+  }
+ ],
+ "symptoms": [
+  {
+   "symptom_id": "SYM-SAT-HIGH",
+   "text": "Supply air temp was running high (~62\u00b0F against a 55\u00b0F setpoint)",
+   "chunk_id": "DOC-IR-0039#c1",
+   "confidence": 0.95,
+   "span_start": 76,
+   "span_end": 140,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-ZONE-HOT",
+   "text": "Zone temps crept up to 78-79\u00b0F",
+   "chunk_id": "DOC-IR-0039#c1",
+   "confidence": 0.9,
+   "span_start": 142,
+   "span_end": 172,
+   "span_match": 1.0
+  },
+  {
+   "symptom_id": "SYM-ZONE-HOT",
+   "text": "Restrooms 2E felt noticeably warm and stuffy",
+   "chunk_id": "DOC-IR-0039#c1",
+   "confidence": 0.7,
+   "span_start": 178,
+   "span_end": 222,
+   "span_match": 1.0
+  }
+ ],
+ "root_cause": {
+  "status": "implied",
+  "failure_mode_id": "FM-CCV-STUCK",
+  "text": "The CHW valve feedback stayed at about 25% no matter what the BMS commanded.",
+  "chunk_id": "DOC-IR-0039#c1",
+  "confidence": 0.7,
+  "span_start": 278,
+  "span_end": 354,
+  "span_match": 1.0
+ },
+ "wo_references": [],
+ "actions": [
+  {
+   "text": "Acknowledged the alarm and recorded valve command and feedback.",
+   "chunk_id": "DOC-IR-0039#c2",
+   "span_start": 19,
+   "span_end": 82,
+   "span_match": 1.0
+  },
+  {
+   "text": "Stroked the CHW valve 0-100% from the BMS and observed the feedback and coil leaving air temperature.",
+   "chunk_id": "DOC-IR-0039#c2",
+   "span_start": 85,
+   "span_end": 186,
+   "span_match": 1.0
+  },
+  {
+   "text": "Applied lockout/tagout before working on the actuator.",
+   "chunk_id": "DOC-IR-0039#c2",
+   "span_start": 189,
+   "span_end": 243,
+   "span_match": 1.0
+  },
+  {
+   "text": "Inspected the actuator and stem; exercised the valve manually through three full strokes and checked for stem scoring.",
+   "chunk_id": "DOC-IR-0039#c2",
+   "span_start": 246,
+   "span_end": 364,
+   "span_match": 1.0
+  },
+  {
+   "text": "Replaced the actuator when it failed to drive the valve.",
+   "chunk_id": "DOC-IR-0039#c2",
+   "span_start": 367,
+   "span_end": 423,
+   "span_match": 1.0
+  },
+  {
+   "text": "Confirmed the supply air temperature returned to setpoint in auto.",
+   "chunk_id": "DOC-IR-0039#c2",
+   "span_start": 426,
+   "span_end": 492,
+   "span_match": 1.0
+  },
+  {
+   "text": "Raised a CM work order and closed the incident.",
+   "chunk_id": "DOC-IR-0039#c2",
+   "span_start": 495,
+   "span_end": 542,
+   "span_match": 1.0
+  }
+ ]
+}

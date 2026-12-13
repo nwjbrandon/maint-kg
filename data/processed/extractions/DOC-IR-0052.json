@@ -1,0 +1,126 @@
+{
+ "doc_id": "DOC-IR-0052",
+ "type": "incident_report",
+ "sha256": "b7869d6adf2202a91997adea793a0af0b98ad60cad1dd6a6edbe58b18de7dac6:pdf2",
+ "prompt_version": "extract_incident.md@1",
+ "extractor": "llm:global.anthropic.claude-sonnet-5-5",
+ "header": {
+  "Report No.": "IR-0052",
+  "Date/Time": "2026-07-29 13:10",
+  "Location": "Retail 3S-A, L3 South",
+  "Reported by": "T. Ng (BMS Operator)",
+  "Severity": "Medium"
+ },
+ "header_chunk": "DOC-IR-0052#c0",
+ "chunks": [
+  "DOC-IR-0052#c0",
+  "DOC-IR-0052#c1",
+  "DOC-IR-0052#c2"
+ ],
+ "title": "AHU 6 outside air temperature sensor fault",
+ "summary": "Tenant temperature complaints at Retail 3S-A were traced to an out-of-calibration outside air temperature sensor on AHU 6, causing wrong economiser control.",
+ "asset_mentions": [
+  {
+   "text": "AHU 6",
+   "chunk_id": "DOC-IR-0052#c0",
+   "role": "affected",
+   "confidence": 0.95,
+   "span_start": 499,
+   "span_end": 504,
+   "span_match": 1.0
+  },
+  {
+   "text": "economiser",
+   "chunk_id": "DOC-IR-0052#c0",
+   "role": "other",
+   "confidence": 0.4,
+   "span_start": 525,
+   "span_end": 535,
+   "span_match": 1.0
+  },
+  {
+   "text": "The outside air temperature sensor",
+   "chunk_id": "DOC-IR-0052#c2",
+   "role": "affected",
+   "confidence": 0.7,
+   "span_start": 14,
+   "span_end": 48,
+   "span_match": 1.0
+  }
+ ],
+ "symptoms": [
+  {
+   "symptom_id": "SYM-SENSOR",
+   "text": "the BMS reading disagreed with the handheld by a few degrees",
+   "chunk_id": "DOC-IR-0052#c0",
+   "confidence": 0.9,
+   "span_start": 331,
+   "span_end": 391,
+   "span_match": 0.98
+  },
+  {
+   "symptom_id": "SYM-ENERGY",
+   "text": "chilled/hot water use jumped on the energy dashboard",
+   "chunk_id": "DOC-IR-0052#c0",
+   "confidence": 0.85,
+   "span_start": 425,
+   "span_end": 477,
+   "span_match": 0.98
+  }
+ ],
+ "root_cause": {
+  "status": "stated",
+  "failure_mode_id": "FM-OAT-BIAS",
+  "text": "The outside air temperature sensor was faulty and out of calibration by about 3 degrees",
+  "chunk_id": "DOC-IR-0052#c2",
+  "confidence": 0.95,
+  "span_start": 14,
+  "span_end": 101,
+  "span_match": 1.0
+ },
+ "wo_references": [],
+ "actions": [
+  {
+   "text": "Acknowledged the BMS alarm and recorded OA temperature, mixed air temperature and damper positions.",
+   "chunk_id": "DOC-IR-0052#c1",
+   "span_start": 19,
+   "span_end": 118,
+   "span_match": 1.0
+  },
+  {
+   "text": "Placed the economiser in fixed minimum-OA mode because the difference exceeded 1.0\u00b0C, and notified the BMS contractor.",
+   "chunk_id": "DOC-IR-0052#c1",
+   "span_start": 121,
+   "span_end": 239,
+   "span_match": 1.0
+  },
+  {
+   "text": "Inspected sensor wiring, housing and radiation shield for damage or direct sun exposure.",
+   "chunk_id": "DOC-IR-0052#c1",
+   "span_start": 242,
+   "span_end": 330,
+   "span_match": 1.0
+  },
+  {
+   "text": "Recalibrated or replaced the sensor and recorded the as-found and as-left readings.",
+   "chunk_id": "DOC-IR-0052#c1",
+   "span_start": 333,
+   "span_end": 416,
+   "span_match": 1.0
+  },
+  {
+   "text": "Returned the economiser to auto and verified mixed air temperature control for 30 minutes.",
+   "chunk_id": "DOC-IR-0052#c1",
+   "span_start": 419,
+   "span_end": 509,
+   "span_match": 1.0
+  },
+  {
+   "text": "Raised a CM work order and closed the incident with readings attached.",
+   "chunk_id": "DOC-IR-0052#c1",
+   "span_start": 512,
+   "span_end": 582,
+   "span_match": 1.0
+  }
+ ]
+}
